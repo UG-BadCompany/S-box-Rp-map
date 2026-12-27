@@ -1,0 +1,30 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "78016Ea 403Babae 3",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "78016ea403babae3",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.cliff_rock_b#440778"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  },
+  "guid": "dc5bd95f-6e9c-4d29-a2c5-f514f868de62"
+}

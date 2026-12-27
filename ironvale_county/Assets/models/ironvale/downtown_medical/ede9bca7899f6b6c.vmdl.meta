@@ -1,0 +1,31 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ede 9Bca 7899F 6B 6C",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ede9bca7899f6b6c",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_dirt_a#440953",
+        "facepunch.pavement_tile_01#441241"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  },
+  "guid": "9e531643-abb1-41d4-a6c1-65a0cd20ed4c"
+}

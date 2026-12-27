@@ -1,0 +1,32 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "2Ac 63E 382A 0809Ad",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "2ac63e382a0809ad",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_asphalt_b#440941",
+        "facepunch.floortilec#440991",
+        "facepunch.wall_brick_d#441045"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  },
+  "guid": "d8e2fa4e-0138-4264-abde-c2fb966c587e"
+}

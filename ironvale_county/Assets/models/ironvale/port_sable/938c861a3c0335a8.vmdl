@@ -1,0 +1,164 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "PhysicsShapeList"
+				children = 
+				[
+					{
+						_class = "PhysicsMeshFromRender"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					{
+						_class = "RenderPrimitiveMesh"
+						physics_hint = "Mesh"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 8
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ -128.053711, 79.425781, -13.385803 ],
+											[ 39.476562, 210.3125, -13.385803 ],
+											[ 284.286133, -103.027344, -13.385803 ],
+											[ 116.756836, -233.917969, -13.385803 ],
+											[ -128.053711, 79.425781, -11.417358 ],
+											[ 116.756836, -233.917969, -11.417358 ],
+											[ 284.286133, -103.027344, -11.417358 ],
+											[ 39.476562, 210.3125, -11.417358 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 24
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ -0.788011, -0.615661, 0.0 ],
+											[ -0.788011, -0.615661, 0.0 ],
+											[ -0.788011, -0.615661, 0.0 ],
+											[ -0.788011, -0.615661, 0.0 ],
+											[ 0.788012, 0.61566, 0.0 ],
+											[ 0.788012, 0.61566, 0.0 ],
+											[ 0.788012, 0.61566, 0.0 ],
+											[ 0.788012, 0.61566, 0.0 ],
+											[ -0.615663, 0.78801, 0.0 ],
+											[ -0.615663, 0.78801, 0.0 ],
+											[ -0.615663, 0.78801, 0.0 ],
+											[ -0.615663, 0.78801, 0.0 ],
+											[ 0.615664, -0.788009, 0.0 ],
+											[ 0.615664, -0.788009, 0.0 ],
+											[ 0.615664, -0.788009, 0.0 ],
+											[ 0.615664, -0.788009, 0.0 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ -2.68, 1.08 ],
+											[ -2.68, -1.08 ],
+											[ 1.36, -1.08 ],
+											[ 1.36, 1.08 ],
+											[ -2.68, 1.08 ],
+											[ 1.36, 1.08 ],
+											[ 1.36, -1.08 ],
+											[ -2.68, -1.08 ],
+											[ -2.68, -4.944 ],
+											[ 1.36, -4.944 ],
+											[ 1.36, -4.964 ],
+											[ -2.68, -4.964 ],
+											[ 1.36, -4.944 ],
+											[ -2.68, -4.944 ],
+											[ -2.68, -4.964 ],
+											[ 1.36, -4.964 ],
+											[ 1.08, -4.944 ],
+											[ -1.08, -4.944 ],
+											[ -1.08, -4.964 ],
+											[ 1.08, -4.964 ],
+											[ -1.08, -4.944 ],
+											[ 1.08, -4.944 ],
+											[ 1.08, -4.964 ],
+											[ -1.08, -4.964 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/generic/metal_painted_c.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 4, 5, 6, 7 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 0, 3, 5, 4 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 2, 1, 7, 6 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 1, 0, 4, 7 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 3, 2, 6, 5 ]
+								},
+							]
+						}
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}

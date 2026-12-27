@@ -1,0 +1,34 @@
+{
+  "guid": "6108119f-4d7a-4f9e-ba5f-8e4ad723c716",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Af 5Ec 510B 5Ee 727E",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "af5ec510b5ee727e",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.decal_asphalt_crack_line#440830",
+        "facepunch.decal_liquid_a#440850",
+        "facepunch.decal_stain_a#440872",
+        "facepunch.decal_tire_mark_a#440885",
+        "facepunch.decal_sewer_plate_a#440865"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

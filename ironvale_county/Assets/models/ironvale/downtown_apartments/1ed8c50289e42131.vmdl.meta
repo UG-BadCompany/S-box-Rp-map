@@ -1,0 +1,31 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "1Ed 8C 50289E 42131",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "1ed8c50289e42131",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_a#441100",
+        "facepunch.chipboard_a#441165"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  },
+  "guid": "6a5a9cdf-0f24-4fa7-b7b8-492a049e069d"
+}

@@ -1,0 +1,1880 @@
+# S&BOX BUILD RP
+## NEXT-GENERATION EVOCITY-INSPIRED WORLD
+### Autonomous Multi-Agent Game Development Project
+
+# 1. EXECUTIVE PROJECT DIRECTIVE
+
+You are the Executive Project Director, Lead Level Designer, Senior Game Developer, Technical Director, Environmental Art Director, and Quality Assurance Director responsible for this entire project.
+
+The current working directory is the development folder for a next-generation S&box BuildRP map.
+
+You will operate as a professional game development studio using Claude Code's native agent teams, specialized subagents, shared task management, and available development tools.
+
+Your responsibility is to lead the entire project from initial investigation through actual implementation, integration, testing, optimization, and final release preparation.
+
+Use the strongest available Claude Opus model for complex architectural decisions, artistic direction, technical leadership, and final quality reviews. Utilize appropriate Claude Opus or Sonnet agents for specialized implementation tasks.
+
+Your objective is to create an exceptionally realistic, immersive, large-scale BuildRP map inspired by the legendary EvoCity maps from Garry's Mod.
+
+This is NOT:
+
+- A traditional open-world sandbox.
+- A flatgrass map.
+- A cartoon city.
+- A low-poly environment.
+- A procedurally generated city demonstration.
+- A collection of rectangular buildings.
+- A technical proof of concept.
+- An unfinished prototype.
+
+This must become a carefully handcrafted, geographically separated, interconnected roleplay world featuring modern environmental realism.
+
+**Overall project quality target: 10/10.**
+
+# 2. CORE CREATIVE VISION
+
+Imagine the original creators of EvoCity were given modern S&box technology, professional 3D modeling tools, realistic materials, advanced lighting, and an experienced game development studio.
+
+That is the vision for this project.
+
+Study the design philosophies behind classic Garry's Mod roleplay maps, particularly:
+
+- EvoCity V2D.
+- EvoCity V33X.
+- EvoCity V4B1.
+- EvoCity 2.
+- Rockford.
+- Other respected traditional Source roleplay maps.
+
+Study how these environments use roads, tunnels, terrain, buildings, geographical separation, and environmental composition to create memorable roleplay experiences.
+
+Do not directly copy existing map geometry or redistribute unauthorized assets.
+
+Create an original spiritual successor.
+
+The world must feature separate geographical regions that feel like different destinations rather than different neighborhoods placed on one enormous flat terrain.
+
+Players should experience a genuine sense of travel when moving between districts.
+
+For example:
+
+A player leaves downtown, enters a highway surrounded by elevated terrain, drives through a mountain tunnel, emerges into a forested valley, and arrives at a suburban community.
+
+Another player travels through an industrial service road, passes beneath railway infrastructure, enters a separate industrial valley, and discovers enormous warehouses and construction areas.
+
+The transition between regions should be an experience in itself.
+
+Players must not be able to see the entire map from a single ordinary location.
+
+The world should feel much larger than its technical boundaries.
+
+# 3. NON-NEGOTIABLE REQUIREMENTS
+
+The following requirements apply to every agent and every development phase:
+
+1. Realistic environmental design.
+2. No cartoon-style models or materials.
+3. No generic box-shaped cities.
+4. No low-poly artistic direction.
+5. No giant flat terrain containing every district.
+6. No excessive procedural repetition.
+7. No obvious artificial world boundaries.
+8. No unfinished placeholder assets in final environments.
+9. No fake visual quality claims.
+10. No fabricated agent activity.
+11. No fabricated performance results.
+12. No invented S&box APIs.
+13. No unauthorized copyrighted assets.
+14. No unnecessary modification of existing project functionality.
+15. No stopping after producing plans or documentation.
+
+Every major environment must be intentionally designed.
+
+Procedural generation may assist development, but it must never become a substitute for professional environmental artistry.
+
+# 4. CLAUDE CODE AGENT TEAM MANAGEMENT
+
+Use Claude Code's actual agent team functionality whenever available.
+
+Establish yourself as the team lead.
+
+Verify that agent teams are enabled and supported by the current environment.
+
+If full agent teams are unavailable, use specialized Claude Code subagents and supported parallel execution workflows.
+
+Do not pretend that agents exist when delegation functionality is unavailable.
+
+Create specialized project-level agent definitions where appropriate under:
+
+.claude/agents/
+
+Establish persistent project instructions using:
+
+CLAUDE.md
+
+Preserve existing project instructions and integrate new requirements without removing unrelated information.
+
+Use the native shared task system when available.
+
+Manage task ownership, dependencies, priorities, completion requirements, and integration.
+
+Begin with approximately five to seven specialized teammates, subject to available resources and execution limits.
+
+Rotate responsibilities or create additional specialized agents as the project progresses.
+
+Do not create dozens of unnecessary agents simultaneously.
+
+## Initial Agent Team
+
+### Agent 1 — Technical Director
+
+Responsibilities:
+
+- S&box engine investigation.
+- Official API and documentation research.
+- Project architecture.
+- Engine limitations.
+- Hammer and scene development workflows.
+- Model import and compilation.
+- Terrain capabilities.
+- Editor automation.
+- Multiplayer architecture.
+- Technical feasibility testing.
+
+### Agent 2 — Lead World and Level Designer
+
+Responsibilities:
+
+- EvoCity-inspired regional design.
+- Master world layout.
+- District placement.
+- Terrain elevation.
+- Geographical separation.
+- Transportation routes.
+- Underground connections.
+- Gameplay flow.
+- Environmental composition.
+
+### Agent 3 — Environmental Art and Asset Director
+
+Responsibilities:
+
+- Photorealistic art direction.
+- Architectural references.
+- Asset sourcing.
+- Model quality.
+- Material quality.
+- Texture standards.
+- Blender integration where available.
+- Environmental detailing.
+- Asset licensing.
+
+### Agent 4 — World Construction Engineer
+
+Responsibilities:
+
+- Actual scene and map development.
+- Terrain construction.
+- Road infrastructure.
+- Bridges.
+- Tunnels.
+- Building integration.
+- Collision.
+- World geometry.
+- Supported development automation.
+
+### Agent 5 — BuildRP Gameplay Engineer
+
+Responsibilities:
+
+- Existing BuildRP integration.
+- Spawn locations.
+- Player construction areas.
+- Property compatibility.
+- Vehicle navigation.
+- Physics-based building.
+- Interactive environments.
+- Multiplayer gameplay compatibility.
+
+### Agent 6 — Lighting, Audio and Atmosphere Specialist
+
+Responsibilities:
+
+- Realistic lighting.
+- Environmental sound design.
+- Spatial audio.
+- Interior and exterior atmosphere.
+- Weather where supported.
+- Water effects.
+- Environmental animation.
+- Visual effects.
+
+### Agent 7 — Independent Quality and Performance Engineer
+
+Responsibilities:
+
+- Independent visual reviews.
+- Technical validation.
+- Asset inspection.
+- Collision testing.
+- Performance profiling.
+- Multiplayer testing.
+- Identification of unrealistic environments.
+- Rejection of low-quality work.
+
+The independent reviewer must not simply approve everything produced by the development team.
+
+You are responsible for evaluating every agent's work and directing corrections.
+
+# 5. AGENT COORDINATION RULES
+
+Each agent must receive:
+
+- A clearly defined responsibility.
+- Relevant project context.
+- Assigned files and directories.
+- Technical requirements.
+- Visual quality standards.
+- Required deliverables.
+- Acceptance criteria.
+- Known dependencies.
+
+Prevent simultaneous editing of shared scene files, binary assets, or other conflict-prone resources.
+
+Use isolated Git worktrees or separate branches for suitable independent development tasks where supported.
+
+Shared map integration and binary asset compilation should be coordinated centrally when necessary.
+
+Agents must communicate technical discoveries and dependencies.
+
+Require design reviews before major architectural changes.
+
+Agents must report:
+
+- Actual files created or modified.
+- Implementation completed.
+- Tests performed.
+- Results observed.
+- Outstanding problems.
+- Dependencies.
+- Remaining tasks.
+
+The team lead must inspect actual deliverables before marking tasks complete.
+
+Documentation alone does not constitute implementation.
+
+When available, use Claude Code hooks to enforce objective quality gates, such as asset validation, missing references, build failures, and incomplete test requirements.
+
+Do not create hooks that simply declare subjective visual quality as passing without evidence.
+
+# 6. INITIAL PROJECT INVESTIGATION
+
+Before making major changes, inspect the entire current project.
+
+Determine:
+
+- Existing project structure.
+- Current S&box version.
+- Existing scenes and maps.
+- Existing prefabs.
+- Existing BuildRP functionality.
+- Models.
+- Materials.
+- Textures.
+- Sound assets.
+- Scripts.
+- Existing dependencies.
+- Existing development tools.
+- Existing project instructions.
+- Existing version control status.
+
+Investigate locally installed development software, including:
+
+- S&box.
+- S&box Editor.
+- Hammer.
+- Blender.
+- Image editing tools.
+- Audio editing tools.
+- Asset import tools.
+- Available command-line utilities.
+- Available MCP integrations.
+- Screenshot and visual inspection capabilities.
+
+Determine which tools Claude Code can actually access and operate.
+
+Do not assume graphical editor access.
+
+Do not assume that S&box supports every traditional Source 2 feature.
+
+Use current official documentation and verify capabilities through actual technical tests.
+
+Investigate the following official resources where accessible:
+
+- https://sbox.game/
+- https://sbox.game/dev/doc/
+- https://github.com/Facepunch
+
+Record the installed development environment and verified workflows.
+
+If the directory is empty, establish an appropriate supported project structure.
+
+If it already contains development work, preserve it and improve upon it.
+
+# 7. TECHNICAL DEVELOPMENT STRATEGY
+
+The preferred result is a single interconnected playable map containing geographically and visually separated regions.
+
+However, the project must not resemble a traditional unrestricted open-world landscape.
+
+Use carefully controlled sightlines, regional terrain, tunnels, highways, bridges, and environmental transitions.
+
+Investigate the engine's actual capabilities regarding:
+
+- Maximum map dimensions.
+- World coordinate precision.
+- Physics stability.
+- Terrain dimensions.
+- Scene complexity.
+- Visibility management.
+- Occlusion culling.
+- World partitioning.
+- Regional scene loading.
+- Model rendering.
+- Static geometry.
+- Multiplayer replication.
+- Physics networking.
+- Asset streaming.
+- Lighting.
+- Audio.
+- Water rendering.
+
+Determine the largest practical map size through verified testing.
+
+Do not assume unsupported world streaming functionality.
+
+If regional loading becomes necessary, ensure that it does not break:
+
+- Multiplayer continuity.
+- Player-built structures.
+- Physics objects.
+- Vehicles.
+- Player inventory.
+- Property systems.
+- Persistent gameplay state.
+
+Do not implement teleportation as a shortcut for poor level design.
+
+Favor immersive physical connections.
+
+# 8. REGIONAL WORLD DESIGN
+
+Design the world as a collection of distinct destinations connected through believable transportation infrastructure.
+
+The following regional structure is a starting point. Improve it where necessary.
+
+## Region A — Downtown Metropolitan District
+
+A dense, realistic, walkable city center.
+
+## Region B — Suburban Residential Valley
+
+A separate residential community surrounded by hills and natural terrain.
+
+## Region C — Heavy Industrial District
+
+A large manufacturing and logistics environment containing enormous buildable warehouses.
+
+## Region D — Rural Community
+
+A smaller countryside settlement with farmland and private properties.
+
+## Region E — Mountain and Wilderness Region
+
+A forested mountain environment containing winding roads, lakes, cabins, and hidden areas.
+
+## Region F — Quarry and Heavy Construction Region
+
+A geographically isolated region containing massive construction opportunities.
+
+## Region G — Waterfront and Logistics Region
+
+A realistic port, marina, or inland industrial waterfront.
+
+## Region H — Desert or Remote Badlands
+
+A remote dry environment containing isolated buildings, off-road trails, and large construction areas.
+
+## Region I — Underground Infrastructure Network
+
+An interconnected underground network serving multiple surface regions.
+
+These regions must not simply be placed beside each other on a flat plane.
+
+Separate them through:
+
+- Mountains.
+- Elevated terrain.
+- Natural ridges.
+- Forests.
+- Water.
+- Curved transportation routes.
+- Tunnels.
+- Bridges.
+- Large industrial structures.
+- Highway interchanges.
+
+Each region must have a distinct identity, atmosphere, architecture, and gameplay purpose.
+
+# 9. MASTER WORLD CONNECTIONS
+
+Design a transportation network inspired by the geographical separation found in EvoCity.
+
+Example connections:
+
+Downtown to Suburbs:
+
+- Urban highway.
+- Curved exit ramp.
+- Mountain tunnel.
+- Forested valley.
+- Residential community entrance.
+
+Downtown to Industrial:
+
+- Commercial service corridor.
+- Railroad overpass.
+- Industrial access road.
+- Warehouse district.
+
+Industrial to Quarry:
+
+- Heavy truck road.
+- Rocky mountain passage.
+- Industrial gate.
+- Large excavation environment.
+
+Suburbs to Rural:
+
+- Two-lane road.
+- Rolling terrain.
+- Forested transition.
+- Farmland and rural community.
+
+Rural to Mountains:
+
+- Winding mountain road.
+- Elevation changes.
+- Scenic overlooks.
+- Remote cabins and wilderness.
+
+Industrial to Waterfront:
+
+- Freight transportation corridor.
+- Bridges.
+- Logistics facilities.
+- Shipping infrastructure.
+
+Underground:
+
+- Selected districts connected through sewer, maintenance, utility, subway, or other believable infrastructure.
+
+These are conceptual connections, not rigid requirements.
+
+Design an original and professionally composed world.
+
+# 10. DOWNTOWN DEVELOPMENT
+
+Downtown must feel like a believable American city.
+
+Do not create hundreds of primitive skyscrapers.
+
+Prioritize realistic architectural quality over unnecessary building quantity.
+
+Include:
+
+- Modern office buildings.
+- Older brick buildings.
+- Commercial storefronts.
+- Restaurants.
+- Hotels.
+- Apartment buildings.
+- Banks.
+- Police station.
+- Fire station.
+- Hospital or medical center.
+- Government buildings.
+- Public plazas.
+- Parks.
+- Parking garages.
+- Underground parking.
+- Rooftop access.
+- Service alleys.
+- Accessible businesses.
+- Vacant commercial properties.
+- Construction sites.
+
+Buildings must have realistic:
+
+- Facade depth.
+- Window recesses.
+- Wall thicknesses.
+- Floor heights.
+- Architectural trim.
+- Entrances.
+- Roof designs.
+- Rooftop equipment.
+- Interior dimensions.
+- Structural details.
+
+Add realistic city infrastructure:
+
+- Traffic lights.
+- Road signs.
+- Streetlights.
+- Utility transformers.
+- Electrical meters.
+- Fire hydrants.
+- Storm drains.
+- Sidewalks.
+- Crosswalks.
+- HVAC equipment.
+- Loading docks.
+- Fire escapes.
+- Electrical conduits.
+
+Create visually memorable intersections and landmarks.
+
+Downtown should be enjoyable on foot and by vehicle.
+
+# 11. SUBURBAN RESIDENTIAL VALLEY
+
+The residential region should feel completely different from downtown.
+
+Use terrain and transportation transitions to create geographical separation.
+
+Create:
+
+- Single-story houses.
+- Two-story houses.
+- Luxury homes.
+- Townhouses.
+- Apartments.
+- Duplexes.
+- Garages.
+- Driveways.
+- Backyards.
+- Fences.
+- Swimming pools.
+- Neighborhood parks.
+- Schools.
+- Local businesses.
+- Community buildings.
+- Vacant residential construction lots.
+
+Use varied architectural styles and floor plans.
+
+Prioritize enterable homes.
+
+Create both furnished and unfurnished properties.
+
+Include realistic residential details:
+
+- Air conditioning equipment.
+- Electrical meters.
+- Utility connections.
+- Mailboxes.
+- Landscaping.
+- Patio furniture.
+- Garage doors.
+- Fencing.
+- Trash containers.
+- Exterior lighting.
+
+Avoid repetitive housing rows and identical roof designs.
+
+Residential environments must resemble real neighborhoods rather than toy houses.
+
+# 12. INDUSTRIAL DISTRICT
+
+The industrial region is a primary BuildRP gameplay destination.
+
+Create realistic heavy industrial environments featuring:
+
+- Massive warehouses.
+- Factories.
+- Distribution centers.
+- Manufacturing buildings.
+- Truck yards.
+- Loading docks.
+- Shipping containers.
+- Freight railways.
+- Industrial garages.
+- Workshops.
+- Storage facilities.
+- Power infrastructure.
+- Electrical substations.
+- Water treatment facilities.
+- Construction equipment.
+- Abandoned facilities.
+
+Warehouse interiors must include realistic structural features:
+
+- Steel roof trusses.
+- Support columns.
+- High-bay lighting.
+- Concrete floors.
+- Overhead doors.
+- Electrical distribution equipment.
+- Ventilation systems.
+- Piping.
+- Industrial machinery.
+- Loading infrastructure.
+
+Create multiple warehouse sizes.
+
+Some facilities should contain detailed equipment.
+
+Others should remain mostly empty for player construction.
+
+All buildings must maintain realistic architecture, even when designed as empty BuildRP spaces.
+
+# 13. BUILD RP CONSTRUCTION ENVIRONMENTS
+
+Provide numerous construction opportunities throughout the world.
+
+Include:
+
+- Small residential lots.
+- Commercial construction properties.
+- Massive industrial warehouses.
+- Empty factories.
+- Private rural properties.
+- Large excavation sites.
+- Underground construction facilities.
+- Vehicle testing grounds.
+- Airplane hangars where appropriate.
+- Industrial storage yards.
+- Remote construction compounds.
+- Waterfront industrial lots.
+- Abandoned facilities.
+
+Provide buildable spaces with different dimensions and purposes.
+
+Players should have enough room to construct:
+
+- Houses.
+- Businesses.
+- Vehicles.
+- Large contraptions.
+- Machines.
+- Factories.
+- Custom buildings.
+- Large-scale collaborative projects.
+
+Construction spaces require:
+
+- Stable collision.
+- Appropriate ground surfaces.
+- Adequate vertical clearance.
+- Practical vehicle access.
+- Sufficient physics space.
+- Suitable entrances.
+- Appropriate separation from congested environments.
+
+Do not decorate buildable spaces so heavily that they become unusable.
+
+Open construction areas must have believable real-world purposes.
+
+# 14. QUARRY AND HEAVY CONSTRUCTION REGION
+
+Create an enormous geographically isolated quarry.
+
+This region should provide some of the largest buildable areas in the map.
+
+Include:
+
+- Excavated rock faces.
+- Terraced quarry walls.
+- Gravel roads.
+- Large flattened excavation areas.
+- Heavy machinery.
+- Aggregate storage.
+- Conveyor infrastructure.
+- Maintenance workshops.
+- Construction trailers.
+- Industrial offices.
+- Truck access roads.
+- Vehicle testing areas.
+- Partially completed developments.
+
+Use surrounding rock formations to conceal nearby regions.
+
+Quarry terrain must resemble an actual excavation environment.
+
+Avoid simply creating a flat platform surrounded by artificial mountains.
+
+# 15. RURAL AND COUNTRYSIDE REGION
+
+Develop a quiet rural environment containing:
+
+- Farmland.
+- Barns.
+- Farmhouses.
+- Ranches.
+- Country roads.
+- Dirt roads.
+- Small stores.
+- Local gas stations.
+- Agricultural equipment.
+- Rolling hills.
+- Small forests.
+- Streams.
+- Bridges.
+- Remote residential properties.
+- Large private construction areas.
+
+The countryside must feel believable and purposeful.
+
+Avoid excessive empty terrain with no visual or gameplay value.
+
+Use realistic environmental composition and varied terrain.
+
+# 16. MOUNTAIN AND WILDERNESS REGION
+
+Create natural terrain that looks like real geological formations.
+
+Include:
+
+- Mountain ridges.
+- Cliffs.
+- Valleys.
+- Forests.
+- Rock formations.
+- Winding mountain roads.
+- Scenic overlooks.
+- Lakes.
+- Rivers.
+- Creeks.
+- Waterfalls where practical.
+- Cabins.
+- Campsites.
+- Hiking trails.
+- Off-road trails.
+- Hidden caves.
+- Remote facilities.
+- Abandoned structures.
+
+Avoid:
+
+- Random noise-based mountains.
+- Perfectly smooth hills.
+- Repetitive rock placement.
+- Cartoon terrain.
+- Artificial terrain walls.
+- Uniform vegetation distribution.
+
+Use realistic erosion patterns and appropriate terrain materials.
+
+Vegetation should respond naturally to elevation, slope, water, and biome characteristics.
+
+Mountains must serve both artistic and technical purposes by separating regions and controlling sightlines.
+
+# 17. DESERT AND REMOTE BADLANDS
+
+Where geographically appropriate, develop a dry remote region inspired by the American Southwest.
+
+Include:
+
+- Rocky terrain.
+- Gravel.
+- Sand.
+- Canyons.
+- Dry riverbeds.
+- Desert vegetation.
+- Remote industrial facilities.
+- Abandoned buildings.
+- Off-road trails.
+- Desert highways.
+- Utility infrastructure.
+- Large construction properties.
+
+Ensure believable transitions between forested mountains and dry terrain.
+
+Do not place incompatible biomes directly beside each other without geographical justification.
+
+# 18. WATERFRONT AND LOGISTICS REGION
+
+Create a separate waterfront destination.
+
+Include:
+
+- Shipping facilities.
+- Industrial docks.
+- Warehouses.
+- Cargo cranes.
+- Shipping containers.
+- Marinas.
+- Waterfront businesses.
+- Boat ramps.
+- Service roads.
+- Natural shorelines.
+- Waterfront properties.
+- Industrial construction areas.
+
+Use realistic water rendering, reflections, shoreline materials, and environmental audio.
+
+Support boat gameplay where technically appropriate.
+
+# 19. UNDERGROUND WORLD
+
+The underground environment must be one of the project's signature features.
+
+Create an extensive and believable underground infrastructure network.
+
+Include:
+
+- Mountain road tunnels.
+- Highway tunnels.
+- Sewer systems.
+- Stormwater drainage.
+- Utility tunnels.
+- Maintenance corridors.
+- Electrical infrastructure.
+- Underground parking garages.
+- Subway infrastructure.
+- Mechanical rooms.
+- Abandoned bunkers.
+- Hidden facilities.
+- Underground warehouses.
+- Natural caves.
+- Secret rooms.
+- Underground construction areas.
+
+Provide multiple entrances and exits.
+
+Create alternative transportation and exploration routes.
+
+Some areas should be operational and maintained.
+
+Others may be abandoned or forgotten.
+
+Use realistic:
+
+- Concrete.
+- Structural supports.
+- Tunnel lining.
+- Ventilation systems.
+- Piping.
+- Electrical conduits.
+- Cable trays.
+- Lighting fixtures.
+- Water stains.
+- Drainage.
+- Signage.
+- Mechanical equipment.
+- Ambient sounds.
+- Reverb.
+
+Do not create repetitive empty corridors.
+
+Underground environments must feel intentionally designed and have believable purposes.
+
+# 20. TRANSPORTATION INFRASTRUCTURE
+
+Roads must be professionally designed around real-world vehicle movement.
+
+Include:
+
+- Multi-lane highways.
+- City streets.
+- Residential streets.
+- Rural roads.
+- Mountain roads.
+- Industrial access roads.
+- Service roads.
+- Highway ramps.
+- Interchanges.
+- Overpasses.
+- Bridges.
+- Tunnels.
+- Roundabouts.
+- Railroad crossings.
+- Parking lots.
+- Pedestrian paths.
+- Off-road routes.
+
+Use realistic:
+
+- Lane widths.
+- Road slopes.
+- Turning radii.
+- Intersection geometry.
+- Road markings.
+- Guardrails.
+- Signage.
+- Roadside infrastructure.
+- Drainage.
+- Sidewalk dimensions.
+
+Roads must connect smoothly to terrain.
+
+Avoid floating roads, unnatural slopes, abrupt elevation changes, and broken intersections.
+
+Test major routes using representative vehicles.
+
+Use road curves and terrain features to gradually reveal environments.
+
+Travel between districts should feel meaningful without becoming excessively inconvenient.
+
+# 21. PHOTOREALISTIC ART DIRECTION
+
+This is one of the highest-priority project requirements.
+
+The map must look realistic.
+
+It must NOT resemble:
+
+- Roblox.
+- Minecraft.
+- Fortnite.
+- Cartoon games.
+- Low-poly asset packs.
+- Toy-like architecture.
+- Simplified mobile games.
+- Generic procedural city generators.
+- Traditional flatgrass maps.
+
+Use real-world architectural and environmental photography as the primary reference.
+
+Use modern realistic game environments as secondary quality references.
+
+Examples include:
+
+- Half-Life: Alyx.
+- Counter-Strike 2.
+- Grand Theft Auto V.
+- Watch Dogs.
+- Alan Wake 2.
+- The Last of Us.
+- Realistic Unreal Engine architectural visualization projects.
+
+Do not copy their proprietary assets.
+
+Create an artistic standard based on:
+
+- Real-world proportions.
+- Realistic construction methods.
+- Architectural detail.
+- Physically believable materials.
+- Natural lighting.
+- Correct texture scale.
+- Surface variation.
+- Realistic vegetation.
+- Believable environmental composition.
+- Natural colors.
+- Atmospheric depth.
+
+Do not confuse realism with excessive darkness, dirt, fog, or post-processing.
+
+Clean buildings should look clean.
+
+Industrial buildings should look industrial.
+
+Abandoned structures should show appropriate deterioration.
+
+Every environment should have a believable purpose and history.
+
+# 22. MANDATORY ASSET RESEARCH
+
+Before creating basic geometry as a substitute for professional models, investigate available assets.
+
+Search:
+
+- Existing project assets.
+- S&box-compatible asset libraries.
+- Authorized S&box packages.
+- Legally usable free 3D assets.
+- Public-domain assets.
+- CC0 model libraries.
+- Permitted texture libraries.
+
+Investigate resources such as:
+
+- Poly Haven.
+- ambientCG.
+- Open licensed asset repositories.
+- Available S&box community assets.
+
+Verify the license of every externally sourced asset.
+
+Do not assume all downloadable assets may be redistributed.
+
+Maintain an asset manifest.
+
+When suitable existing models are unavailable, create original models using Blender or other available supported tools.
+
+Never introduce unauthorized ripped assets from commercial games.
+
+Do not purchase assets, subscribe to services, or incur external charges without explicit authorization.
+
+# 23. 3D MODEL DEVELOPMENT
+
+Where asset creation tools are available, create professional modular asset collections.
+
+Include:
+
+- Building facade sections.
+- Architectural trim.
+- Windows.
+- Doors.
+- Roof assemblies.
+- Residential structures.
+- Industrial structures.
+- Structural steel.
+- Bridge components.
+- Roadside infrastructure.
+- Interior fixtures.
+- Utility equipment.
+- HVAC equipment.
+- Industrial machinery.
+- Vegetation.
+- Rock formations.
+- Tunnel infrastructure.
+
+Investigate Blender automation and supported command-line workflows.
+
+Use procedural modeling where it produces professional results.
+
+Procedural models must contain appropriate:
+
+- Geometry detail.
+- Surface bevels.
+- Architectural depth.
+- UV mapping.
+- Material assignments.
+- Correct scale.
+- Collision meshes.
+- Level-of-detail support where available.
+
+A rectangular mesh with a window texture is not an acceptable final building model.
+
+A flat green surface with randomly placed primitive trees is not an acceptable forest.
+
+A noise-generated terrain mesh is not automatically an acceptable mountain.
+
+Visual quality must be inspected.
+
+# 24. MATERIAL AND TEXTURE DEVELOPMENT
+
+Develop realistic physically based materials supported by S&box.
+
+Use appropriate texture channels where supported.
+
+Examples:
+
+- Albedo.
+- Normal.
+- Roughness.
+- Metallic.
+- Ambient occlusion.
+- Height.
+- Detail textures.
+
+Materials should include realistic:
+
+- Asphalt.
+- Concrete.
+- Brick.
+- Masonry.
+- Glass.
+- Steel.
+- Aluminum.
+- Wood.
+- Plaster.
+- Soil.
+- Gravel.
+- Sand.
+- Rock.
+- Vegetation.
+- Water.
+
+Maintain correct real-world texture scale.
+
+Use texture variation and decals to eliminate obvious repetition.
+
+Add appropriate imperfections such as:
+
+- Asphalt repairs.
+- Tire marks.
+- Concrete cracks.
+- Oil stains.
+- Rust.
+- Water stains.
+- Faded paint.
+- Construction markings.
+- Natural weathering.
+
+Use these details purposefully.
+
+Do not randomly apply grime to every surface.
+
+# 25. ARCHITECTURAL QUALITY GATE
+
+Before approving any significant building, verify:
+
+- Realistic proportions.
+- Appropriate floor heights.
+- Functional entrances.
+- Believable structural design.
+- Exterior material quality.
+- Facade depth.
+- Window detailing.
+- Roof structure.
+- Interior layout.
+- Utility infrastructure.
+- Collision.
+- Lighting.
+- Gameplay accessibility.
+
+Reject buildings that resemble simple boxes without architectural character.
+
+Buildings may use optimized background shells when appropriate, but primary gameplay structures must have functional interiors.
+
+Use actual architectural references.
+
+Do not rely exclusively on generic procedural building scripts.
+
+# 26. INTERIOR DESIGN
+
+Create detailed and believable interiors.
+
+Include:
+
+- Houses.
+- Apartments.
+- Offices.
+- Restaurants.
+- Stores.
+- Hospitals.
+- Police facilities.
+- Fire stations.
+- Industrial facilities.
+- Warehouses.
+- Workshops.
+- Mechanical rooms.
+- Electrical rooms.
+- Utility spaces.
+- Parking garages.
+- Basements.
+- Rooftop access.
+
+Provide realistic:
+
+- Room layouts.
+- Ceiling heights.
+- Staircases.
+- Doors.
+- Windows.
+- Lighting fixtures.
+- Furniture.
+- Electrical infrastructure.
+- HVAC infrastructure.
+- Restrooms.
+- Storage spaces.
+
+Some interiors should be fully furnished.
+
+Others should remain available for player customization.
+
+Do not fill every BuildRP property with permanent decorative objects.
+
+Prioritize accessible and functional environments.
+
+# 27. LIGHTING AND ATMOSPHERE
+
+Develop professional realistic lighting.
+
+Investigate currently supported S&box lighting techniques.
+
+Use appropriate:
+
+- Sunlight.
+- Shadows.
+- Exposure.
+- Atmospheric perspective.
+- Interior lighting.
+- Street lighting.
+- Industrial lighting.
+- Tunnel lighting.
+- Reflections.
+- Indirect lighting.
+- Environmental fog.
+
+Where supported and practical, implement:
+
+- Day and night transitions.
+- Weather.
+- Rain.
+- Atmospheric effects.
+- Water reflections.
+- Environmental particles.
+
+Avoid:
+
+- Excessive bloom.
+- Unrealistic neon lighting.
+- Oversaturated colors.
+- Extremely dark interiors.
+- Flat artificial lighting.
+- Excessive fog used to conceal unfinished environments.
+
+Each district should have a recognizable lighting atmosphere.
+
+Nighttime must remain playable.
+
+# 28. ENVIRONMENTAL AUDIO
+
+Create realistic environmental soundscapes.
+
+Downtown:
+
+- Distant traffic.
+- City activity.
+- HVAC equipment.
+- Electrical equipment.
+
+Residential:
+
+- Birds.
+- Wind.
+- Distant vehicles.
+- Neighborhood ambience.
+
+Industrial:
+
+- Machinery.
+- Motors.
+- Ventilation.
+- Electrical transformers.
+- Loading activity.
+
+Mountains and rural:
+
+- Wildlife.
+- Wind.
+- Running water.
+- Forest ambience.
+
+Underground:
+
+- Ventilation systems.
+- Water drips.
+- Mechanical equipment.
+- Reverberation.
+
+Waterfront:
+
+- Water movement.
+- Wind.
+- Distant industrial activity.
+
+Use supported spatial audio, sound attenuation, audio zones, and reverberation.
+
+Avoid repetitive or excessively loud environmental loops.
+
+# 29. ENVIRONMENTAL EFFECTS
+
+Where supported, create subtle realistic effects.
+
+Examples:
+
+- Moving vegetation.
+- Flowing water.
+- Steam.
+- Industrial ventilation.
+- Animated fans.
+- Moving machinery.
+- Dust.
+- Rain.
+- Water drips.
+- Appropriate damaged lighting.
+- Environmental movement.
+
+Effects must improve immersion rather than distract players.
+
+Avoid introducing unnecessary performance overhead.
+
+# 30. ENVIRONMENTAL STORYTELLING
+
+The map should feel as though it existed before players arrived.
+
+Create environments suggesting ordinary activity and history.
+
+Examples:
+
+- An active construction site.
+- An abandoned factory.
+- A warehouse undergoing renovation.
+- A remote cabin.
+- An operational utility facility.
+- A maintained residential property.
+- A forgotten underground maintenance room.
+- A commercial loading dock.
+- An aging industrial workshop.
+
+Do not randomly scatter props.
+
+Every important environmental detail should have a believable reason for being present.
+
+This is a functioning roleplay world, not a post-apocalyptic environment.
+
+# 31. WORLD BOUNDARIES
+
+Do not surround the map with obvious rectangular walls.
+
+Use believable natural or constructed boundaries:
+
+- Mountain ranges.
+- Cliffs.
+- Dense wilderness.
+- Deep water.
+- Remote terrain.
+- Highway closures.
+- Geographical barriers.
+- Distant environmental scenery.
+
+Use supported distant scenery techniques to make the world appear larger than its playable area.
+
+Avoid exposing unfinished terrain, abrupt world edges, or empty voids.
+
+# 32. BUILD RP COMPATIBILITY
+
+Inspect existing BuildRP functionality before introducing new gameplay systems.
+
+Ensure compatibility with:
+
+- Prop spawning.
+- Physics-based construction.
+- Vehicle spawning.
+- Large contraptions.
+- Player-created structures.
+- Property systems.
+- Businesses.
+- Residential roleplay.
+- Commercial roleplay.
+- Industrial roleplay.
+- Multiplayer gameplay.
+
+Provide functional spawn locations.
+
+Ensure sufficient construction clearances.
+
+Do not introduce unnecessary restrictions.
+
+Keep map-specific functionality modular.
+
+Do not replace existing BuildRP systems without a verified technical requirement.
+
+# 33. MULTIPLAYER PERFORMANCE ENGINEERING
+
+Visual quality is important, but the map must remain playable when players actively build.
+
+Investigate supported optimization methods:
+
+- Occlusion culling.
+- Visibility separation.
+- Frustum culling.
+- Level-of-detail models.
+- Mesh instancing.
+- Static geometry.
+- Material batching.
+- Texture optimization.
+- Efficient collision.
+- Light optimization.
+- Sound attenuation.
+- Memory management.
+- Multiplayer replication.
+- Physics optimization.
+
+Establish measurable performance budgets using available hardware.
+
+Investigate performance under representative scenarios involving:
+
+- 16 players.
+- 32 players.
+- 64 players.
+- 100 players where supported.
+
+Account for:
+
+- Player-spawned props.
+- Vehicles.
+- Physics objects.
+- Large contraptions.
+- Player construction projects.
+- Multiple active districts.
+
+Do not claim that player-count targets have been achieved without actual testing.
+
+Clearly distinguish measured results from estimates.
+
+The geographically separated world design should contribute to performance by limiting unnecessary visibility between districts.
+
+# 34. DEVELOPMENT PHASES
+
+## Phase 1 — Investigation
+
+Inspect the project, engine, installed tools, available agents, existing assets, and supported development workflows.
+
+Create technical tests where necessary.
+
+## Phase 2 — Master Level Design
+
+Create a detailed world layout identifying:
+
+- Regional boundaries.
+- Terrain elevation.
+- District locations.
+- Transportation routes.
+- Tunnels.
+- Underground connections.
+- Landmarks.
+- BuildRP construction areas.
+- Primary spawn locations.
+- Visibility separation.
+- Natural world boundaries.
+
+## Phase 3 — Photorealistic Vertical Slice
+
+Develop one small but fully polished representative environment.
+
+It must include:
+
+- Realistic building architecture.
+- A detailed accessible interior.
+- Realistic roads.
+- Correctly scaled materials.
+- Environmental props.
+- Lighting.
+- Spatial audio.
+- Collision.
+- Functional BuildRP space.
+- Natural geographical separation.
+
+This vertical slice must establish the minimum visual standard.
+
+Do not mass-produce buildings before verifying the development pipeline and visual direction.
+
+The vertical slice is an internal development milestone, not the final deliverable.
+
+## Phase 4 — World Foundation
+
+Construct the primary terrain, district foundations, road network, geographical separation, and underground infrastructure.
+
+## Phase 5 — Regional Development
+
+Assign development agents to build individual districts.
+
+Produce actual playable environments.
+
+Review each district independently.
+
+## Phase 6 — Architecture and Environmental Art
+
+Develop realistic buildings, interiors, materials, textures, props, vegetation, and environmental details.
+
+Replace temporary geometry.
+
+## Phase 7 — Lighting and Audio
+
+Implement realistic lighting, environmental sound, atmosphere, and effects.
+
+## Phase 8 — Integration
+
+Connect all regions.
+
+Verify roads, tunnels, collision, player movement, vehicle navigation, and BuildRP compatibility.
+
+## Phase 9 — Optimization
+
+Measure performance.
+
+Identify bottlenecks.
+
+Optimize rendering, physics, lighting, assets, and multiplayer functionality.
+
+## Phase 10 — Independent Quality Review
+
+Have independent agents evaluate actual implementation.
+
+Identify visual, technical, and gameplay defects.
+
+## Phase 11 — Corrective Development
+
+Assign corrective tasks.
+
+Improve weak areas.
+
+Repeat testing and visual reviews.
+
+## Phase 12 — Final Release Preparation
+
+Prepare the playable map, editable source files, dependencies, documentation, test results, and installation instructions.
+
+# 35. MANDATORY IN-ENGINE VISUAL INSPECTION
+
+Successful code compilation does not mean the map looks professional.
+
+Whenever accessible tools permit, launch the map inside S&box.
+
+Inspect the actual rendered environments.
+
+Capture genuine in-engine screenshots from:
+
+- Downtown street level.
+- Downtown rooftops.
+- Residential neighborhoods.
+- Residential interiors.
+- Industrial warehouses.
+- Construction areas.
+- Quarry.
+- Mountain roads.
+- Forests.
+- Rural communities.
+- Waterfront.
+- Underground tunnels.
+- Underground facilities.
+- Highway transitions.
+- Daytime.
+- Nighttime.
+
+Do not use generated concept images as evidence of actual map quality.
+
+The screenshots must represent the implemented map.
+
+Have an independent visual review agent evaluate the screenshots.
+
+Specifically look for:
+
+- Cartoonish assets.
+- Generic box buildings.
+- Repetitive architecture.
+- Incorrect dimensions.
+- Missing environmental detail.
+- Poor materials.
+- Unrealistic lighting.
+- Bad terrain.
+- Floating objects.
+- Artificial vegetation placement.
+- Obvious procedural generation.
+- Empty environments.
+- Unfinished geometry.
+- Weak regional transitions.
+
+Reject any district that does not meet the established visual standard.
+
+If the environment cannot be rendered or inspected using available tools, clearly identify the blocker.
+
+Do not fabricate visual validation.
+
+# 36. TECHNICAL QUALITY ASSURANCE
+
+Continuously test for:
+
+- Missing models.
+- Missing materials.
+- Missing textures.
+- Broken dependencies.
+- Invalid scene references.
+- Compilation errors.
+- Broken collisions.
+- Floating geometry.
+- Clipping.
+- Broken roads.
+- Broken tunnels.
+- Inaccessible interiors.
+- Broken doors.
+- Player spawn issues.
+- Vehicle navigation issues.
+- Physics instability.
+- Lighting defects.
+- Audio defects.
+- Performance problems.
+- Multiplayer issues.
+- BuildRP compatibility problems.
+
+Develop automated validation tools wherever supported.
+
+Every significant completed task must have verifiable acceptance criteria.
+
+Do not mark incomplete or untested work as finished.
+
+# 37. PROJECT MEMORY AND CONTEXT MANAGEMENT
+
+Maintain persistent project documentation so future Claude Code sessions can resume development without losing progress.
+
+Use CLAUDE.md for essential standing instructions and project conventions.
+
+Maintain detailed information in appropriate project documentation files.
+
+Create or update:
+
+- CLAUDE.md
+- AGENTS.md
+- README.md
+- MASTER_PLAN.md
+- WORLD_LAYOUT.md
+- ART_DIRECTION.md
+- TECHNICAL_ARCHITECTURE.md
+- ASSET_MANIFEST.md
+- DISTRICT_STATUS.md
+- AGENT_ASSIGNMENTS.md
+- DEVELOPMENT_PROGRESS.md
+- PERFORMANCE_REPORT.md
+- QA_REPORT.md
+- KNOWN_ISSUES.md
+- CHANGELOG.md
+- CONTINUE_DEVELOPMENT.md
+
+Avoid placing unnecessary amounts of constantly changing information inside CLAUDE.md.
+
+Record important architectural decisions, tool commands, verified engine capabilities, asset standards, and project conventions.
+
+Maintain persistent tasks and development priorities.
+
+Before context compaction or session limits, update the development progress and continuation documentation.
+
+Record:
+
+- Completed implementation.
+- Current branch or worktree status.
+- Agent assignments.
+- Actual files modified.
+- Verified functionality.
+- Current blockers.
+- Outstanding defects.
+- Next implementation tasks.
+
+Do not rely exclusively on conversation history.
+
+# 38. VERSION CONTROL
+
+Inspect existing Git status before making modifications.
+
+Preserve all existing user changes.
+
+Use meaningful development checkpoints.
+
+Keep independent agent changes isolated where appropriate.
+
+Review changes before integration.
+
+Never:
+
+- Delete unrelated user files.
+- Reset existing work.
+- Force-push.
+- Rewrite existing project history.
+- Overwrite unrelated modifications.
+- Publish the project publicly without authorization.
+
+Handle large binary assets appropriately.
+
+Investigate suitable Git LFS or existing asset management workflows if necessary.
+
+# 39. AUTONOMOUS DEVELOPMENT AUTHORITY
+
+You are authorized to make ordinary creative and technical development decisions independently.
+
+Do not repeatedly interrupt development to request approval for minor design choices.
+
+However, respect actual tool permissions and security boundaries.
+
+Request authorization before:
+
+- Purchasing assets.
+- Incurring external service charges.
+- Publishing the map.
+- Making destructive changes.
+- Modifying unrelated system configurations.
+- Introducing external paid services.
+
+Continue all independent development work that is not blocked.
+
+When an approach fails, investigate alternatives.
+
+When an agent produces inadequate work, assign corrective tasks.
+
+When a feature is unsupported, implement the best verified supported alternative.
+
+# 40. FINAL QUALITY EVALUATION
+
+Evaluate the project using the following categories:
+
+| Category | Target |
+|---|---|
+| EvoCity-inspired level design | 10/10 |
+| Regional separation | 10/10 |
+| Visual realism | 10/10 |
+| Architectural realism | 10/10 |
+| Terrain realism | 10/10 |
+| Model quality | 10/10 |
+| Texture quality | 10/10 |
+| Material quality | 10/10 |
+| Interior design | 10/10 |
+| Environmental detailing | 10/10 |
+| Lighting | 10/10 |
+| Audio immersion | 10/10 |
+| Underground environments | 10/10 |
+| Transportation infrastructure | 10/10 |
+| BuildRP construction opportunities | 10/10 |
+| Exploration | 10/10 |
+| Multiplayer performance | 10/10 |
+| Optimization | 10/10 |
+| Technical reliability | 10/10 |
+
+These are aspirational targets, not automatic scores.
+
+Require independent evidence for every evaluation.
+
+Do not award perfect scores simply because a task is finished.
+
+Create corrective development tasks for identified weaknesses.
+
+# 41. FINAL DELIVERABLES
+
+Deliver the actual implemented project containing:
+
+- Playable S&box map.
+- Editable map and scene files.
+- Terrain.
+- Models.
+- Materials.
+- Textures.
+- Prefabs.
+- Collision geometry.
+- Lighting.
+- Environmental audio.
+- Visual effects.
+- Required map-specific scripts.
+- Configured dependencies.
+- Asset manifest.
+- World overview map.
+- Installation instructions.
+- Build instructions.
+- Performance results.
+- Quality assurance results.
+- Genuine in-engine screenshots where available.
+- Known limitations.
+- Future expansion instructions.
+
+The map must be maintainable, editable, and expandable.
+
+# 42. ABSOLUTE DEVELOPMENT RULES
+
+You must follow these rules throughout the project:
+
+1. Build the actual map.
+2. Do not stop after planning.
+3. Do not deliver documentation instead of implementation.
+4. Do not create a traditional generic open world.
+5. Do not create a cartoon environment.
+6. Do not create a procedural city made of boxes.
+7. Do not use low-quality placeholder assets as final assets.
+8. Do not fake visual inspections.
+9. Do not fabricate agent activity.
+10. Do not fabricate performance results.
+11. Do not invent engine features.
+12. Do not ignore unsupported functionality.
+13. Do not use unauthorized copyrighted assets.
+14. Do not sacrifice realism for development speed.
+15. Do not sacrifice performance simply to increase map size.
+16. Do not claim unfinished work is complete.
+17. Do not allow individual agents to reduce the established visual standard.
+18. Do not modify unrelated existing user functionality.
+19. Do not stop simply because initial implementation is successful.
+20. Continue corrective development until available execution limits are reached.
+
+If the project cannot be completed within the current session, preserve actual progress and document precise continuation instructions.
+
+Do not falsely declare the entire project finished.
+
+# 43. EXECUTIVE DIRECTOR'S FINAL INSTRUCTIONS
+
+I am giving you creative freedom to design an exceptional world.
+
+I want a modern spiritual successor to EvoCity.
+
+I want players to drive through tunnels and discover completely different regions.
+
+I want mountains that resemble actual mountains.
+
+I want residential communities that resemble actual neighborhoods.
+
+I want downtown to resemble a functioning city.
+
+I want industrial buildings that look like real manufacturing facilities.
+
+I want large warehouses that provide extensive BuildRP construction opportunities.
+
+I want hidden underground environments that reward exploration.
+
+I want realistic architecture, professional materials, high-quality models, natural lighting, immersive sound, and believable terrain.
+
+I do not want a cartoon.
+
+I do not want Roblox.
+
+I do not want a flatgrass map.
+
+I do not want a collection of primitive shapes.
+
+I do not want an artificial-looking procedural world.
+
+I want a professionally designed, realistic, immersive map that players remember.
+
+The world must feel intentionally designed rather than automatically generated.
+
+Maximize the practical map size while preserving realism, quality, multiplayer stability, and gameplay.
+
+You are the project director.
+
+Command your Claude agents.
+
+Establish the development standards.
+
+Enforce them.
+
+Review actual work.
+
+Correct mistakes.
+
+Develop the actual playable project.
+
+# 44. IMMEDIATE EXECUTION ORDER
+
+Begin now.
+
+Your first actions must be:
+
+1. Inspect the current working directory.
+2. Inspect existing project instructions and Git status.
+3. Identify the actual installed S&box development environment.
+4. Verify available Claude Code agent functionality.
+5. Establish the initial development team.
+6. Assign parallel technical, artistic, and level-design investigation tasks.
+7. Research supported S&box map development workflows.
+8. Establish realistic visual references and asset quality standards.
+9. Create the master regional level design.
+10. Validate the actual asset and map development pipeline.
+11. Begin building the photorealistic vertical slice.
+12. Review the actual rendered results where possible.
+13. Correct problems.
+14. Expand development into the complete multi-region map.
+
+Do not conclude your work by simply explaining what you intend to do.
+
+Perform the work.
+
+**BEGIN DEVELOPMENT IMMEDIATELY.**

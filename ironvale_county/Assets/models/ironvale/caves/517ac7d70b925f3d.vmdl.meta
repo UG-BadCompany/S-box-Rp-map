@@ -1,0 +1,31 @@
+{
+  "guid": "a75d7f57-6242-4696-aba6-b1b4236ec0ac",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "517Ac 7D 70B 925F 3D",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "517ac7d70b925f3d",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.cliff_rock_b#440778",
+        "facepunch.floor_dirt_a#440953"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

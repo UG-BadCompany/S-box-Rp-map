@@ -1,0 +1,32 @@
+{
+  "guid": "3a5c8b95-46a7-415b-939e-03c7d758e0dc",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "62F 2621Ec 3Bab 54C",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "62f2621ec3bab54c",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_trim_painted_01#441359",
+        "facepunch.wooden_door_frame_double_02a#442129",
+        "facepunch.plasterbark#441255"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

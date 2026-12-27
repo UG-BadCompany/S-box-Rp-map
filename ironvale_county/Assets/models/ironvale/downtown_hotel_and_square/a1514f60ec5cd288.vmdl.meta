@@ -1,0 +1,31 @@
+{
+  "guid": "08fb2700-59ce-4166-a083-92b4e13ccf72",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "A 1514F 60Ec 5Cd 288",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "a1514f60ec5cd288",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_painted_asphalt#440973",
+        "facepunch.metal_painted_c#441002"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

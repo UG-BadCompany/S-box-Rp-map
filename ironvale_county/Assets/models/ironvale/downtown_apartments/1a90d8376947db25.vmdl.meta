@@ -1,0 +1,34 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "1A 90D 8376947Db 25",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "1a90d8376947db25",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.woodenflooringa#441433",
+        "facepunch.floortilec#440991",
+        "facepunch.woodfloorherringbonea#441431",
+        "facepunch.woodenflooringc#441439",
+        "facepunch.wallpaperpatternc#441412"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  },
+  "guid": "85f409c0-cd04-4fa8-8b34-a68536ae81a4"
+}

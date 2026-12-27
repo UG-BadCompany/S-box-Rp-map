@@ -1,0 +1,10 @@
+{
+	"MasterVolume": "0.35,1.00,0",
+	"LoopedSounds": [
+		{ "Volume": "0.14,1.00,0", "SoundFile": "sounds/water/water-movement-loop.vsnd" },
+		{ "Volume": "0.32,1.00,0", "SoundFile": "sounds/ambience/forest-day-loop.vsnd" }
+	],
+	"StingSounds": [
+		{ "InstanceCount": 1, "RepeatTime": "25.00,90.00,1", "SoundFile": "sounds/ambience/stings/sting-frog.sound", "Distance": "300.00,700.00,1" }
+	]
+}

@@ -1,0 +1,288 @@
+﻿{
+  "log": [
+    "shape 0.9s",
+    "erosion 3.1s",
+    "routes 3.1s",
+    "carve 3.5s",
+    "splat 7.8s",
+    "terrain 14.6s"
+  ],
+  "portals": [
+    {
+      "route": "r9n",
+      "x": -372.52228,
+      "y": 109.053925,
+      "z": 50.81686,
+      "dx": -0.5496537,
+      "dy": 0.8353926
+    },
+    {
+      "route": "r9n",
+      "x": -587.6329,
+      "y": 410.80545,
+      "z": 68.78611,
+      "dx": 0.74452734,
+      "dy": -0.667592
+    },
+    {
+      "route": "r9e",
+      "x": -50.257484,
+      "y": -185.9727,
+      "z": 43.00083,
+      "dx": 0.9942641,
+      "dy": -0.106953025
+    },
+    {
+      "route": "r9e",
+      "x": 190.70142,
+      "y": -171.86285,
+      "z": 38.484463,
+      "dx": -0.9812481,
+      "dy": -0.19274925
+    },
+    {
+      "route": "haul",
+      "x": 614.562,
+      "y": -187.38402,
+      "z": 45.365227,
+      "dx": 0.82263964,
+      "dy": -0.5685631
+    },
+    {
+      "route": "haul",
+      "x": 778.3912,
+      "y": -293.22055,
+      "z": 63.79953,
+      "dx": -0.9468913,
+      "dy": 0.32155392
+    },
+    {
+      "route": "freight",
+      "x": 425.88803,
+      "y": -401.48795,
+      "z": 36.390564,
+      "dx": -0.32789737,
+      "dy": -0.94471335
+    },
+    {
+      "route": "freight",
+      "x": 222.66576,
+      "y": -716.4196,
+      "z": 14.631211,
+      "dx": 0.49746284,
+      "dy": 0.86748534
+    },
+    {
+      "route": "orchard",
+      "x": -405.8199,
+      "y": 691.02686,
+      "z": 91.22723,
+      "dx": 0.971999,
+      "dy": 0.23498507
+    },
+    {
+      "route": "orchard",
+      "x": -227.33904,
+      "y": 741.7933,
+      "z": 97.640495,
+      "dx": -0.93308777,
+      "dy": -0.3596487
+    },
+    {
+      "route": "dry",
+      "x": -602.8257,
+      "y": -297.83545,
+      "z": 51.034943,
+      "dx": -0.854781,
+      "dy": -0.5189889
+    },
+    {
+      "route": "dry",
+      "x": -784.4291,
+      "y": -528.2411,
+      "z": 61.111176,
+      "dx": 0.4094699,
+      "dy": 0.91232365
+    },
+    {
+      "route": "coast",
+      "x": -391.75073,
+      "y": -809.98126,
+      "z": 29.05001,
+      "dx": -0.96429074,
+      "dy": 0.2648458
+    },
+    {
+      "route": "coast",
+      "x": -592.24457,
+      "y": -763.0083,
+      "z": 44.860226,
+      "dx": 0.98908395,
+      "dy": -0.14735323
+    }
+  ],
+  "grades": [
+    {
+      "id": "r9n",
+      "metres": 742,
+      "tunnel": 374,
+      "maxGradePct": 7.0168304
+    },
+    {
+      "id": "r9e",
+      "metres": 566,
+      "tunnel": 246,
+      "maxGradePct": 3.445053
+    },
+    {
+      "id": "haul",
+      "metres": 416,
+      "tunnel": 198,
+      "maxGradePct": 10.449066
+    },
+    {
+      "id": "freight",
+      "metres": 748,
+      "tunnel": 378,
+      "maxGradePct": 7.764778
+    },
+    {
+      "id": "orchard",
+      "metres": 882,
+      "tunnel": 188,
+      "maxGradePct": 6.5342712
+    },
+    {
+      "id": "pass",
+      "metres": 906,
+      "tunnel": 0,
+      "maxGradePct": 8.816299
+    },
+    {
+      "id": "dry",
+      "metres": 618,
+      "tunnel": 304,
+      "maxGradePct": 7.7929306
+    },
+    {
+      "id": "coast",
+      "metres": 1072,
+      "tunnel": 208,
+      "maxGradePct": 8.102798
+    },
+    {
+      "id": "main",
+      "metres": 450,
+      "tunnel": 0,
+      "maxGradePct": 1.1112213
+    },
+    {
+      "id": "ramp",
+      "metres": 436,
+      "tunnel": 0,
+      "maxGradePct": 10.916367
+    },
+    {
+      "id": "dock",
+      "metres": 40,
+      "tunnel": 0,
+      "maxGradePct": 1.0081387
+    },
+    {
+      "id": "farm",
+      "metres": 36,
+      "tunnel": 0,
+      "maxGradePct": 1.3233948
+    },
+    {
+      "id": "mesa",
+      "metres": 44,
+      "tunnel": 0,
+      "maxGradePct": 1.4702225
+    },
+    {
+      "id": "lodge",
+      "metres": 38,
+      "tunnel": 0,
+      "maxGradePct": 1.8547058
+    },
+    {
+      "id": "canal",
+      "metres": 302,
+      "tunnel": 0,
+      "maxGradePct": 0
+    },
+    {
+      "id": "market",
+      "metres": 302,
+      "tunnel": 0,
+      "maxGradePct": 0
+    },
+    {
+      "id": "capitol",
+      "metres": 202,
+      "tunnel": 0,
+      "maxGradePct": 0
+    },
+    {
+      "id": "union",
+      "metres": 202,
+      "tunnel": 0,
+      "maxGradePct": 0
+    },
+    {
+      "id": "exchange",
+      "metres": 202,
+      "tunnel": 0,
+      "maxGradePct": 0
+    },
+    {
+      "id": "alder",
+      "metres": 234,
+      "tunnel": 0,
+      "maxGradePct": 0
+    },
+    {
+      "id": "birch",
+      "metres": 242,
+      "tunnel": 0,
+      "maxGradePct": 0
+    },
+    {
+      "id": "works",
+      "metres": 282,
+      "tunnel": 0,
+      "maxGradePct": 0
+    },
+    {
+      "id": "village",
+      "metres": 112,
+      "tunnel": 0,
+      "maxGradePct": 0
+    },
+    {
+      "id": "row",
+      "metres": 60,
+      "tunnel": 0,
+      "maxGradePct": 2.0722485
+    },
+    {
+      "id": "fern",
+      "metres": 160,
+      "tunnel": 0,
+      "maxGradePct": 0
+    },
+    {
+      "id": "gate",
+      "metres": 64,
+      "tunnel": 0,
+      "maxGradePct": 0.17868042
+    },
+    {
+      "id": "civic",
+      "metres": 372,
+      "tunnel": 0,
+      "maxGradePct": 0
+    }
+  ]
+}

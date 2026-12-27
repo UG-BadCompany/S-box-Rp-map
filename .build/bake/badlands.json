@@ -1,0 +1,1131 @@
+[
+  {
+    "model": "models/ironvale/badlands/ae6d840129a998cc.vmdl",
+    "box": [
+      -683.0703,
+      -722.43945,
+      -39.370117,
+      669.29297,
+      722.43945,
+      21.653564
+    ],
+    "objects": [
+      "033b5800-f016-4d9b-897d-a45e90715df8"
+    ],
+    "tint": [
+      0.86,
+      0.82,
+      0.75,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/5329738596cc7180.vmdl",
+    "box": [
+      -307.08594,
+      -346.45703,
+      -13.661377,
+      748.03125,
+      1055.1172,
+      -13.62207
+    ],
+    "objects": [
+      "776d4754-e6b1-4a40-ae96-64307413a28d"
+    ],
+    "tint": [
+      0.3,
+      0.28,
+      0.26,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/badlands/cb3e669a006fcf2a.vmdl",
+    "box": [
+      -602.3633,
+      -724.0996,
+      -324.40942,
+      453.9375,
+      724.0996,
+      177.16528
+    ],
+    "objects": [
+      "3f5cd4c7-6df2-4179-ab13-843f5a30bc01"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": false,
+    "shadow": "ShadowsOnly",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/badlands/3a467cb9e953d450.vmdl",
+    "box": [
+      -592.91406,
+      -711.02344,
+      -206.29932,
+      456.89062,
+      711.02344,
+      295.27563
+    ],
+    "objects": [
+      "c1bc92f8-92ee-4446-b367-b3342ac91bd5"
+    ],
+    "tint": [
+      0.74,
+      0.71,
+      0.63,
+      1
+    ],
+    "solid": true,
+    "shadow": "Off",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/4bb8be6f4c2b1694.vmdl",
+    "box": [
+      -523.6211,
+      -724.71875,
+      -84.64575,
+      523.6211,
+      724.71875,
+      61.780273
+    ],
+    "objects": [
+      "0c7c0b95-5fe3-4f6f-86ee-8db414bddb18"
+    ],
+    "tint": [
+      0.66,
+      0.6,
+      0.53,
+      1
+    ],
+    "solid": true,
+    "shadow": "Off",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/a8b164446ccaa8e4.vmdl",
+    "box": [
+      -423.6211,
+      -709.4492,
+      -275.59058,
+      423.6211,
+      709.4492,
+      106.05078
+    ],
+    "objects": [
+      "315a181a-a46a-4f93-b6a8-f417366ce40d"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "Off",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/b32fcd153792e218.vmdl",
+    "box": [
+      -721.65234,
+      -772.0469,
+      -174.73096,
+      345.67188,
+      693.30664,
+      339.6797
+    ],
+    "objects": [
+      "99a0a04e-d6ba-4062-b2f8-4f39c4575b1b"
+    ],
+    "tint": [
+      0.3,
+      0.5,
+      0.48,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/f26a72313d2593b4.vmdl",
+    "box": [
+      -560.2344,
+      -716.53516,
+      -328.74,
+      494.48828,
+      716.53516,
+      174.01562
+    ],
+    "objects": [
+      "f9ac931a-69cc-4436-a176-6d061fd9c86d"
+    ],
+    "tint": [
+      0.34,
+      0.37,
+      0.37,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/a226cc5eb362d1b8.vmdl",
+    "box": [
+      -773.0039,
+      -699.41016,
+      -52.95288,
+      65.55078,
+      686.41797,
+      292.12598
+    ],
+    "objects": [
+      "990a3b5f-f95b-4af5-94dd-e1ca33294ead"
+    ],
+    "tint": [
+      0.13,
+      0.13,
+      0.14,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/1972f2f24475828a.vmdl",
+    "box": [
+      -320.8672,
+      -21.652344,
+      -21.653564,
+      320.8672,
+      21.652344,
+      24.01587
+    ],
+    "objects": [
+      "671a34cc-254a-47da-931b-46f2e5ac2ed3"
+    ],
+    "tint": [
+      0.7,
+      0.66,
+      0.58,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/2cdcaf31609044e4.vmdl",
+    "box": [
+      -15.644531,
+      -23.701172,
+      -13.779541,
+      9.7421875,
+      27.638672,
+      20.86621
+    ],
+    "objects": [
+      "ec8a3e3b-6e1c-4523-ac88-22786665f71d"
+    ],
+    "tint": [
+      0.52,
+      0.2,
+      0.13,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/129535eecd9e24e4.vmdl",
+    "box": [
+      -15.644531,
+      -51.259766,
+      -13.779541,
+      33.36328,
+      15.826172,
+      20.86621
+    ],
+    "objects": [
+      "8552efdf-6d04-4c63-8668-cdddf9dda0b5"
+    ],
+    "tint": [
+      0.24,
+      0.34,
+      0.42,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/812c876bdf23a904.vmdl",
+    "box": [
+      -22.144531,
+      -67.71484,
+      -14.404297,
+      21.460938,
+      21.451172,
+      26.215332
+    ],
+    "objects": [
+      "8fd7fc62-4d59-430d-951e-71009dc7b77d"
+    ],
+    "tint": [
+      0.3,
+      0.29,
+      0.28,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/720cea1cfedc88c8.vmdl",
+    "box": [
+      -1929.1328,
+      -1417.3223,
+      -24.409424,
+      2007.875,
+      1889.7637,
+      -17.137451
+    ],
+    "objects": [
+      "d4eaabd9-c5b0-4f63-868d-b29f8727ef77"
+    ],
+    "tint": [
+      0.56,
+      0.47,
+      0.39,
+      1
+    ],
+    "solid": true,
+    "shadow": "Off",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/073de739ff4c6092.vmdl",
+    "box": [
+      -2537.4922,
+      -2167.8496,
+      -35.460205,
+      2521.746,
+      416.33984,
+      55.905518
+    ],
+    "objects": [
+      "1967bfdf-ba3c-44c7-911f-6148af7708f0"
+    ],
+    "tint": [
+      0.34,
+      0.37,
+      0.37,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/6a0505677d0ac538.vmdl",
+    "box": [
+      -2499.7695,
+      -1263.4043,
+      -35.513428,
+      2562.918,
+      1352.7559,
+      78.740234
+    ],
+    "objects": [
+      "1c06672c-e4a5-490a-ad9f-8b5dc952dbb7"
+    ],
+    "tint": [
+      0.66,
+      0.58,
+      0.5,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/7ab07a1c78c1301c.vmdl",
+    "box": [
+      -2535.5234,
+      -1259.9316,
+      -7.77124,
+      2519.7734,
+      1318.9863,
+      29.088379
+    ],
+    "objects": [
+      "e6246d2b-d00d-4a30-86db-04a69839f8d8"
+    ],
+    "tint": [
+      0.07,
+      0.07,
+      0.07,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/badlands/462b1dc3aea2428a.vmdl",
+    "box": [
+      -23.621094,
+      14.171875,
+      -9.842529,
+      94.48828,
+      15.748047,
+      37.40161
+    ],
+    "objects": [
+      "7baa3521-a40f-4eaf-a3d9-00bf382dc619"
+    ],
+    "tint": [
+      0.9,
+      0.88,
+      0.82,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/ad9e605945a45cb4.vmdl",
+    "box": [
+      -43.20703,
+      -68.09766,
+      -19.583252,
+      57.203125,
+      27.638672,
+      15.748047
+    ],
+    "objects": [
+      "20da9ef4-6b94-44e9-b34d-27ab259189ec"
+    ],
+    "tint": [
+      0.52,
+      0.2,
+      0.13,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/6ab2b00441cb64e4.vmdl",
+    "box": [
+      -66.828125,
+      -15.826172,
+      -18.897705,
+      31.394531,
+      35.51172,
+      15.748047
+    ],
+    "objects": [
+      "4ab8dcd6-f605-4aab-be43-e765d42a2de4"
+    ],
+    "tint": [
+      0.24,
+      0.34,
+      0.42,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/e50916526e469b04.vmdl",
+    "box": [
+      -90.91016,
+      -36.134766,
+      -18.307129,
+      82.47656,
+      47.24414,
+      30.905518
+    ],
+    "objects": [
+      "048d6499-7d7f-4835-bb5d-605cd25fe332"
+    ],
+    "tint": [
+      0.3,
+      0.29,
+      0.28,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/9893fc38ba3d6815.vmdl",
+    "box": [
+      -1537.0117,
+      -765.35547,
+      0,
+      244.09375,
+      161.41602,
+      31.496094
+    ],
+    "objects": [
+      "bf919680-9f73-4395-be0c-56e82e25c704",
+      "302f2dc7-c644-4eca-b2ed-332b7d064761"
+    ],
+    "tint": [
+      0.86,
+      0.82,
+      0.75,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/148333a0b470beb1.vmdl",
+    "box": [
+      -146.27734,
+      -133.13672,
+      -374.01587,
+      1570.8633,
+      688.9746,
+      167.32275
+    ],
+    "objects": [
+      "416ae1c5-cb34-40f6-970d-02df0d93da1e",
+      "fea08852-1d68-4197-ae5b-6b9866768797"
+    ],
+    "tint": [
+      0.34,
+      0.37,
+      0.37,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/958ab3a8ef5a1b04.vmdl",
+    "box": [
+      -120.07031,
+      -96.44531,
+      -108.26782,
+      104.32031,
+      127.94336,
+      150.3938
+    ],
+    "objects": [
+      "e68cfdfa-5f97-4bc4-b98b-492da932889f"
+    ],
+    "tint": [
+      0.7,
+      0.66,
+      0.58,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/e73bec464f3460b6.vmdl",
+    "box": [
+      -69.88672,
+      -39.36914,
+      -52.362305,
+      69.88672,
+      53.9375,
+      109.84253
+    ],
+    "objects": [
+      "b953f81a-27a9-4e66-a1f2-dd94c741ce85"
+    ],
+    "tint": [
+      0.52,
+      0.2,
+      0.13,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/b017053d96932cc4.vmdl",
+    "box": [
+      -66.57031,
+      -35.841797,
+      -72.73877,
+      66.57031,
+      49.591797,
+      58.12793
+    ],
+    "objects": [
+      "d341d224-44d5-40ac-bf37-c780e2fc8129"
+    ],
+    "tint": [
+      0.07,
+      0.07,
+      0.07,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/badlands/1bf42d8460cf0eac.vmdl",
+    "box": [
+      -765.2031,
+      -716.8418,
+      -97.226074,
+      813.09375,
+      823.1074,
+      7.244873
+    ],
+    "objects": [
+      "a57f2d3f-5cf5-4cd8-9944-d7567bdeb565"
+    ],
+    "tint": [
+      0.6,
+      0.57,
+      0.53,
+      1
+    ],
+    "solid": true,
+    "shadow": "Off",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/d5deec4fb10eef6c.vmdl",
+    "box": [
+      -312.16797,
+      -479.8379,
+      0,
+      446.02734,
+      711.24414,
+      41.79297
+    ],
+    "objects": [
+      "eab4c6a0-7045-4415-965e-03c6be0f6320"
+    ],
+    "tint": [
+      0.86,
+      0.82,
+      0.75,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/5085e38f3a535181.vmdl",
+    "box": [
+      -110.3125,
+      -276.4629,
+      -53.14966,
+      637.8711,
+      276.4629,
+      92.12598
+    ],
+    "objects": [
+      "c7f3dd2b-6800-4cf9-adb7-a171e54da3fd"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/f9c5e75219e02612.vmdl",
+    "box": [
+      -264.97266,
+      -352.38477,
+      -98.42529,
+      477.57422,
+      765.4824,
+      98.42529
+    ],
+    "objects": [
+      "a15d98a9-f91e-47fb-9326-db44ca81ec74"
+    ],
+    "tint": [
+      0.9,
+      0.88,
+      0.82,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/57551c86dc0280d0.vmdl",
+    "box": [
+      -346.375,
+      -450.20312,
+      -55.118164,
+      461.5664,
+      695.5918,
+      397.6377
+    ],
+    "objects": [
+      "3a8b519c-9d2f-4445-a7d9-a896f68ebd58"
+    ],
+    "tint": [
+      0.34,
+      0.37,
+      0.37,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/2dc572c416bb495f.vmdl",
+    "box": [
+      -354.2578,
+      -433.94336,
+      -98.42529,
+      475.03516,
+      710.541,
+      291.33862
+    ],
+    "objects": [
+      "dfe015c0-a27e-4683-8641-b58f44207cb2"
+    ],
+    "tint": [
+      0.93,
+      0.86,
+      0.7,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/6750ccdb3a4bb380.vmdl",
+    "box": [
+      -310.16797,
+      -358.20703,
+      -94.48828,
+      444.02734,
+      200.72656,
+      71.26001
+    ],
+    "objects": [
+      "df92397b-ff15-4e34-821e-1efc69567bad"
+    ],
+    "tint": [
+      0.3,
+      0.5,
+      0.48,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/f367bdccfc7993e4.vmdl",
+    "box": [
+      -243.5625,
+      -294.16602,
+      -25.590576,
+      438.21875,
+      229.52539,
+      45.275635
+    ],
+    "objects": [
+      "863e81a4-8dae-4195-bd92-f06894565273"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "Off",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/1bef491cd214de62.vmdl",
+    "box": [
+      -368.85156,
+      -207.80078,
+      -13.779541,
+      250.44922,
+      236.71289,
+      87.051025
+    ],
+    "objects": [
+      "c15af3bf-7337-4bcd-9621-6016f5da05aa"
+    ],
+    "tint": [
+      0.66,
+      0.58,
+      0.5,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/9e36a8d753f66512.vmdl",
+    "box": [
+      -88.484375,
+      -28.515625,
+      2.91333,
+      83.71875,
+      43.73828,
+      29.330322
+    ],
+    "objects": [
+      "74e7cb3b-9917-4cdc-abf0-01adb93586c2"
+    ],
+    "tint": [
+      0.74,
+      0.71,
+      0.63,
+      1
+    ],
+    "solid": true,
+    "shadow": "Off",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/c7748a3cb5d427b6.vmdl",
+    "box": [
+      -62.515625,
+      -386.19727,
+      11.023682,
+      549.41406,
+      237.9336,
+      11.023682
+    ],
+    "objects": [
+      "d0525c44-582e-4391-9530-1e7bb73b1f21"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": false,
+    "shadow": "ShadowsOnly",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/badlands/89b01703253e6416.vmdl",
+    "box": [
+      -298.73438,
+      -307.45703,
+      12.598389,
+      313.1914,
+      316.67383,
+      14.17334
+    ],
+    "objects": [
+      "2b825ff7-4730-4323-8026-0e285ded2ac5"
+    ],
+    "tint": [
+      0.66,
+      0.6,
+      0.53,
+      1
+    ],
+    "solid": true,
+    "shadow": "Off",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/4200387e3e644d0a.vmdl",
+    "box": [
+      -281.61328,
+      -104.3125,
+      -53.14966,
+      554.83984,
+      713.9512,
+      385.8269
+    ],
+    "objects": [
+      "80458c15-f3d3-4c71-9a49-d5f0bb60a037"
+    ],
+    "tint": [
+      0.62,
+      0.2,
+      0.14,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/9f3b1782f8da146c.vmdl",
+    "box": [
+      -177.1836,
+      -50.759766,
+      -31.496094,
+      171.85938,
+      73.73242,
+      23.228271
+    ],
+    "objects": [
+      "0a960534-225f-4522-8d82-b5960d445595"
+    ],
+    "tint": [
+      0.8,
+      0.58,
+      0.14,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/c5043f4ee315f55c.vmdl",
+    "box": [
+      -396.85156,
+      -490.73438,
+      -39.93042,
+      81.04297,
+      43.04492,
+      59.055176
+    ],
+    "objects": [
+      "711a837e-0fc4-407f-9f32-bb7a64889b0f"
+    ],
+    "tint": [
+      0.13,
+      0.13,
+      0.14,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/78b08e34f0213dbc.vmdl",
+    "box": [
+      -175.46875,
+      -13.574219,
+      -16.9292,
+      124.46484,
+      35.61914,
+      20.86621
+    ],
+    "objects": [
+      "fb0761d9-9be2-456f-b8e7-1a126f43eeab"
+    ],
+    "tint": [
+      0.52,
+      0.2,
+      0.13,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/878b2bc60f393d2c.vmdl",
+    "box": [
+      5.5664062,
+      -3.0917969,
+      -13.779541,
+      29.054688,
+      20.68164,
+      20.86621
+    ],
+    "objects": [
+      "48c20716-6115-4e2d-9432-f4b95e6c0f8b"
+    ],
+    "tint": [
+      0.24,
+      0.34,
+      0.42,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/bb8e4a4ef9a1ccf2.vmdl",
+    "box": [
+      -184.65625,
+      -69.51367,
+      -57.11084,
+      105.36328,
+      81.38281,
+      70.33618
+    ],
+    "objects": [
+      "85e748e0-dda0-4484-8df2-d6864df64efb"
+    ],
+    "tint": [
+      0.3,
+      0.29,
+      0.28,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/51742f3079b60a98.vmdl",
+    "box": [
+      -54.58203,
+      -51.189453,
+      -4.523926,
+      67.22266,
+      17.308594,
+      44.094482
+    ],
+    "objects": [
+      "3446c1e9-c382-452d-b181-5a6c7516c472"
+    ],
+    "tint": [
+      0.7,
+      0.66,
+      0.58,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/7ce9be52e5cdd85a.vmdl",
+    "box": [
+      -3475.6016,
+      -5377.926,
+      -606.8899,
+      3349.1719,
+      7111.1484,
+      2936.3293
+    ],
+    "objects": [
+      "40867966-b971-42da-b618-d3effca3e3a7"
+    ],
+    "tint": [
+      0.66,
+      0.58,
+      0.5,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/a336d6f3ae9975fc.vmdl",
+    "box": [
+      -3426.2148,
+      -5362.4746,
+      -591.1282,
+      3372.0352,
+      7103.6387,
+      2973.7175
+    ],
+    "objects": [
+      "57feb231-0a2b-4f5a-8e8d-b8fae0f0ec1d"
+    ],
+    "tint": [
+      0.34,
+      0.37,
+      0.37,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/23120d227f851216.vmdl",
+    "box": [
+      -3435.039,
+      -5375.9434,
+      -601.9685,
+      3386.6816,
+      7110.449,
+      2944.7937
+    ],
+    "objects": [
+      "2b9d5f3b-d311-4fea-ad7e-9f9b87e75a92"
+    ],
+    "tint": [
+      0.52,
+      0.2,
+      0.13,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/badlands/710be74975a23534.vmdl",
+    "box": [
+      -3874.0977,
+      -5271.961,
+      -606.9238,
+      3739.0781,
+      7698.8906,
+      3141.6553
+    ],
+    "objects": [
+      "12628c89-5803-4f50-b59a-d97c0c8834cb"
+    ],
+    "tint": [
+      0.07,
+      0.07,
+      0.07,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  }
+]

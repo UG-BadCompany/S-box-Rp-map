@@ -1,0 +1,34 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "5Cbbd 43624Ed 2F 4E",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "5cbbd43624ed2f4e",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.plasterbark#441255",
+        "facepunch.floortilec#440991",
+        "facepunch.wall_brick_new#441067",
+        "facepunch.floor_asphalt_b#440941",
+        "facepunch.wall_brick_d#441045"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  },
+  "guid": "6c28b9c2-10da-4809-a3cc-2271ea0bafad"
+}

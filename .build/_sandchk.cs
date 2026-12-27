@@ -1,0 +1,3 @@
+#line 1 "sandchk.cs"
+var m = ResourceLibrary.Get<TerrainMaterial>( "materials/ironvale_terrain/ironvale_sand.tmat" ); var t = Editor.SceneEditorSession.Active.Scene.GetAllComponents<Terrain>().First(); t.UpdateMaterialsBuffer();
+var f = System.IO.Path.Combine( Project.Current.GetAssetsPath(), "materials", "ironvale_terrain" ); return new { m.UVScale, built = System.IO.File.GetLastWriteTime( f + "/ironvale_sand_tmat_bcr.generated.vtex_c" ).ToString( "HH:mm:ss" ), source = System.IO.File.GetLastWriteTime( f + "/ironvale_sand_color.png" ).ToString( "HH:mm:ss" ), inTerrain = t.Storage.Materials.Contains( m ) };

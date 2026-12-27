@@ -1,0 +1,32 @@
+{
+  "guid": "e7ca80d3-c8bf-4001-80d5-03386ea5ebcb",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "114B 004Ac 73F 6118",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "114b004ac73f6118",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_trim_weathered_blend_01#441407",
+        "facepunch.wooden_door_frame_double_02a#442129",
+        "facepunch.onewaysign#442030"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

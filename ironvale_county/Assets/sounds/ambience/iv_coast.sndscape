@@ -1,0 +1,10 @@
+{
+	"MasterVolume": "0.35,1.00,0",
+	"LoopedSounds": [
+		{ "Volume": "0.30,1.00,0", "SoundFile": "sounds/water/water-movement-loop.vsnd" },
+		{ "Volume": "0.16,1.00,0", "SoundFile": "sounds/ambience/cliffs-wind-loop.vsnd" }
+	],
+	"StingSounds": [
+		{ "InstanceCount": 1, "RepeatTime": "14.00,50.00,1", "SoundFile": "sounds/ambience/stings/sting-gulls.sound", "Distance": "300.00,900.00,1" }
+	]
+}

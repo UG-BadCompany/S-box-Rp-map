@@ -1,0 +1,120 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					{
+						_class = "RenderPrimitiveMesh"
+						physics_hint = "None"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 12
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ 106.300781, -163.386719, -13.149414 ],
+											[ -263.78125, -163.386719, -13.149414 ],
+											[ -263.78125, -39.369141, 51.338379 ],
+											[ 106.300781, -39.369141, 51.338379 ],
+											[ 106.300781, -39.369141, 51.338379 ],
+											[ -263.78125, -39.369141, 51.338379 ],
+											[ -263.78125, 84.646484, -13.149414 ],
+											[ 106.300781, 84.646484, -13.149414 ],
+											[ -261.8125, 173.544922, -21.669434 ],
+											[ 104.332031, 173.544922, -21.669434 ],
+											[ 104.332031, 66.888672, -0.834961 ],
+											[ -261.8125, 66.888672, -0.834961 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 12
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.0, 0.46135, -0.887218 ],
+											[ 0.0, 0.46135, -0.887218 ],
+											[ 0.0, 0.46135, -0.887218 ],
+											[ 0.0, 0.46135, -0.887218 ],
+											[ 0.0, -0.46135, -0.887218 ],
+											[ 0.0, -0.46135, -0.887218 ],
+											[ 0.0, -0.46135, -0.887218 ],
+											[ 0.0, -0.46135, -0.887218 ],
+											[ 0.0, -0.191718, -0.98145 ],
+											[ 0.0, -0.191718, -0.98145 ],
+											[ 0.0, -0.191718, -0.98145 ],
+											[ 0.0, -0.191718, -0.98145 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ 0.0, 0.0 ],
+											[ 2.892308, 0.0 ],
+											[ 2.892308, 1.09244 ],
+											[ 0.0, 1.09244 ],
+											[ 0.0, 1.09244 ],
+											[ 2.892308, 1.09244 ],
+											[ 2.892308, 0.0 ],
+											[ 0.0, 0.0 ],
+											[ 0.0, 0.84 ],
+											[ 2.861538, 0.84 ],
+											[ 2.861538, 0.0 ],
+											[ 0.0, 0.0 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/wood/ceiling/wooden_ceiling_a.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 4, 5, 6, 7 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 8, 9, 10, 11 ]
+								},
+							]
+						}
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}

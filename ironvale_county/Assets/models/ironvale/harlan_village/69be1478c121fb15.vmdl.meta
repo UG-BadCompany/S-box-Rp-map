@@ -1,0 +1,33 @@
+{
+  "guid": "ca7e204d-406e-41c4-9fad-1ec60417686f",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "69Be 1478C 121Fb 15",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "69be1478c121fb15",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_trim_painted_01#441359",
+        "facepunch.onewaysign#442030",
+        "facepunch.roof_tile_a#441012",
+        "facepunch.wooden_door_frame_double_02a#442129"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

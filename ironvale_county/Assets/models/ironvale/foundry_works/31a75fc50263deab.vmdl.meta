@@ -1,0 +1,34 @@
+{
+  "guid": "89da1068-e748-49f7-8496-d6ba324615a1",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "31A 75Fc 50263Deab",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "31a75fc50263deab",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.decal_asphalt_crack_line#440830",
+        "facepunch.decal_liquid_a#440850",
+        "facepunch.decal_stain_a#440872",
+        "facepunch.decal_tire_mark_a#440885",
+        "facepunch.decal_sewer_plate_a#440865"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

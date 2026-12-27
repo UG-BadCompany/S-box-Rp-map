@@ -1,0 +1,14 @@
+{
+  "AlbedoImage": "materials/ironvale_terrain/ironvale_sand_color.png",
+  "RoughnessImage": "materials/ironvale_terrain/ironvale_sand_rough.png",
+  "NormalImage": "materials/ironvale_terrain/ironvale_sand_normal.png",
+  "HeightImage": "materials/ironvale_terrain/ironvale_sand_height.png",
+  "AOImage": "materials/ironvale_terrain/ironvale_sand_ao.png",
+  "UVScale": 5,
+  "Metalness": 0,
+  "NormalStrength": 0.6,
+  "HeightBlendStrength": 1,
+  "Surface": "surfaces/sand.surface",
+  "__references": [],
+  "__version": 0
+}

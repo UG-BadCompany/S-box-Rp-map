@@ -1,0 +1,38 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "A 18Db 2Dd 6Cb 2E 496",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "a18db2dd6cb2e496",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wall_brick_new#441067",
+        "facepunch.roof_bitumen_panels#441265",
+        "facepunch.woodenflooringa#441433",
+        "facepunch.floortilec#440991",
+        "facepunch.wallpaperstripes#441415",
+        "facepunch.wallpaperpatterna#441408",
+        "facepunch.pavement_tile_01#441241",
+        "facepunch.floor_dirt_a#440953",
+        "facepunch.wall_brick_e#441052"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  },
+  "guid": "6a396852-7a43-4f84-b486-806767e79afd"
+}

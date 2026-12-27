@@ -1,0 +1,856 @@
+[
+  {
+    "id": "metal_beam_b_128",
+    "path": "models/props/beam_railing_a/metal_beam_b_128.vmdl",
+    "size": "128x6x6",
+    "mins": "-64,-3,-3",
+    "phys": 1
+  },
+  {
+    "id": "metal_beam_a_128",
+    "path": "models/props/beam_railing_a/metal_beam_a_128.vmdl",
+    "size": "128x8x12",
+    "mins": "-64,-4,-6",
+    "phys": 1
+  },
+  {
+    "id": "corrugated_wall_a_128",
+    "path": "models/walls/corrugated_wall_a_128.vmdl",
+    "size": "3x128x128",
+    "mins": "0,-64,0",
+    "phys": 1
+  },
+  {
+    "id": "corrugated_windowframe_a_128",
+    "path": "models/walls/corrugated_wall_windowframe_a_128.vmdl",
+    "size": "3x128x128",
+    "mins": "0,-64,0",
+    "phys": 1
+  },
+  {
+    "id": "corrugated_wall_a_sheet_128",
+    "path": "models/walls/corrugated_wall_a_sheet_128.vmdl",
+    "size": "3x128x128",
+    "mins": "1,-64,0",
+    "phys": 1
+  },
+  {
+    "id": "corrugated_windowframe_a_64",
+    "path": "models/walls/corrugated_wall_windowframe_a_64.vmdl",
+    "size": "3x64x128",
+    "mins": "0,-32,0",
+    "phys": 1
+  },
+  {
+    "id": "metal_beam_corner_a_128",
+    "path": "models/props/beam_railing_a/metal_beam_corner_a_128.vmdl",
+    "size": "68x68x12",
+    "mins": "-64,-64,-6",
+    "phys": 1
+  },
+  {
+    "id": "metal_beam_a_bracket_in",
+    "path": "models/props/beam_railing_a/metal_beam_a_bracket_in.vmdl",
+    "size": "8x8x10",
+    "mins": "0,-8,-5",
+    "phys": 1
+  },
+  {
+    "id": "metal_beam_base_a",
+    "path": "models/props/beam_railing_a/metal_beam_base_a.vmdl",
+    "size": "8x8x1",
+    "mins": "-4,-4,0",
+    "phys": 1
+  },
+  {
+    "id": "metal_beam_stairs_a_128",
+    "path": "models/props/beam_railing_a/metal_beam_stairs_a_128.vmdl",
+    "size": "196x8x128",
+    "mins": "-195,-4,0",
+    "phys": 1
+  },
+  {
+    "id": "trim_metal_roof_border_128",
+    "path": "models/trims/trim_metal_roof_border_128.vmdl",
+    "size": "128x4x4",
+    "mins": "0,-4,0",
+    "phys": 1
+  },
+  {
+    "id": "trim_metal_roof_ledge_corner",
+    "path": "models/trims/trim_metal_roof_ledge_corner.vmdl",
+    "size": "16x16x8",
+    "mins": "-8,-16,0",
+    "phys": 1
+  },
+  {
+    "id": "trim_metal_roof_border_corner",
+    "path": "models/trims/trim_metal_roof_border_corner.vmdl",
+    "size": "4x4x4",
+    "mins": "-4,-4,0",
+    "phys": 1
+  },
+  {
+    "id": "roof_top_cap_1_1",
+    "path": "models/trims/roof_top_cap_1_1.vmdl",
+    "size": "24x128x12",
+    "mins": "-12,-128,-8",
+    "phys": 1
+  },
+  {
+    "id": "trim_metal_roof_ledge_128",
+    "path": "models/trims/trim_metal_roof_ledge_128.vmdl",
+    "size": "128x16x8",
+    "mins": "-0,-8,0",
+    "phys": 1
+  },
+  {
+    "id": "roof_side_cap_1_1",
+    "path": "models/trims/roof_side_cap_1_1.vmdl",
+    "size": "24x4x15",
+    "mins": "-12,-4,-11",
+    "phys": 1
+  },
+  {
+    "id": "windowframe_metal_a",
+    "path": "models/props/frames/windowframe_metal_a.vmdl",
+    "size": "8x56x76",
+    "mins": "-4,-28,36",
+    "phys": 1
+  },
+  {
+    "id": "windowframe_metal_b",
+    "path": "models/props/frames/windowframe_metal_b.vmdl",
+    "size": "8x128x128",
+    "mins": "-4,-64,0",
+    "phys": 1
+  },
+  {
+    "id": "industrial_light_fixture",
+    "path": "models/sbox_props/industrial_strip_light/industrial_light_fixture.vmdl",
+    "size": "3x3x2",
+    "mins": "-2,-2,0",
+    "phys": 1
+  },
+  {
+    "id": "bulkhead_light",
+    "path": "models/props/bulkhead_light/bulkhead_light.vmdl",
+    "size": "6x13x5",
+    "mins": "-3,-7,0",
+    "phys": 1
+  },
+  {
+    "id": "metal_door_01a",
+    "path": "models/props/trim_sheets/doors/metal_doors/metal_door_01a.vmdl",
+    "size": "2x48x108",
+    "mins": "-1,-47,0",
+    "phys": 1
+  },
+  {
+    "id": "railing_mid_a_64",
+    "path": "models/props/beam_railing_a/railing_mid_a_64.vmdl",
+    "size": "60x3x23",
+    "mins": "-0,-2,17",
+    "phys": 1
+  },
+  {
+    "id": "industrial_stair_step_a",
+    "path": "models/props/stairs/industrial_stair_step_a.vmdl",
+    "size": "64x16x2",
+    "mins": "-32,-8,-2",
+    "phys": 1
+  },
+  {
+    "id": "railing",
+    "path": "models/sbox_props/railing/railing.vmdl",
+    "size": "76x2x39",
+    "mins": "-38,-1,-0",
+    "phys": 1
+  },
+  {
+    "id": "metaldoor02a",
+    "path": "models/props/trim_sheets/doors/metal_doors/metal_door_02a.vmdl",
+    "size": "4x48x108",
+    "mins": "-2,-47,0",
+    "phys": 1
+  },
+  {
+    "id": "railing_stairs_a_64",
+    "path": "models/props/beam_railing_a/railing_stairs_a_64.vmdl",
+    "size": "92x8x95",
+    "mins": "-93,-4,9",
+    "phys": 1
+  },
+  {
+    "id": "railing_pillar_straight_a",
+    "path": "models/props/beam_railing_a/railing_pillar_straight_a.vmdl",
+    "size": "8x4x40",
+    "mins": "-4,-2,0",
+    "phys": 1
+  },
+  {
+    "id": "aircon",
+    "path": "models/sbox_props/aircon/aircon.vmdl",
+    "size": "34x11x22",
+    "mins": "-18,-6,-0",
+    "phys": 1
+  },
+  {
+    "id": "catwalk_ladder",
+    "path": "models/catwalk/catwalk_ladder.vmdl",
+    "size": "18x60x147",
+    "mins": "-0,-30,-100",
+    "phys": 1
+  },
+  {
+    "id": "aircon_unit_large_128x64_a",
+    "path": "models/sbox_props/aircon_unit_large/aircon_unit_large_128x64_a.vmdl",
+    "size": "130x92x67",
+    "mins": "-64,-56,-0",
+    "phys": 1
+  },
+  {
+    "id": "aircon_unit_large_64x64_a",
+    "path": "models/sbox_props/aircon_unit_large/aircon_unit_large_64x64_a.vmdl",
+    "size": "65x66x67",
+    "mins": "-32,-34,-0",
+    "phys": 1
+  },
+  {
+    "id": "electricalindustrialpanel2",
+    "path": "models/props/electrical_panels_industrial/electrical_industrial_panel_2.vmdl",
+    "size": "11x19x32",
+    "mins": "0,-10,-17",
+    "phys": 1
+  },
+  {
+    "id": "electricalindustrialpanel1",
+    "path": "models/props/electrical_panels_industrial/electrical_industrial_panel_1.vmdl",
+    "size": "10x36x30",
+    "mins": "0,-10,-15",
+    "phys": 1
+  },
+  {
+    "id": "electricalmeter",
+    "path": "models/props/electrical_panels/electrical_meter.vmdl",
+    "size": "3x8x8",
+    "mins": "0,-4,-4",
+    "phys": 1
+  },
+  {
+    "id": "junction_box_a",
+    "path": "models/sbox_props/junction_box/junction_box_a.vmdl",
+    "size": "8x8x3",
+    "mins": "-4,-4,0",
+    "phys": 1
+  },
+  {
+    "id": "cable_tray_a",
+    "path": "models/sbox_props/cable_tray/cable_tray_a.vmdl",
+    "size": "128x16x2",
+    "mins": "-64,-8,-0",
+    "phys": 1
+  },
+  {
+    "id": "pipe_a_128",
+    "path": "models/props/pipe_a/pipe_a_128.vmdl",
+    "size": "128x22x22",
+    "mins": "0,-11,-11",
+    "phys": 1
+  },
+  {
+    "id": "cable_tray_support_a",
+    "path": "models/sbox_props/cable_tray/cable_tray_support_a.vmdl",
+    "size": "2x22x3",
+    "mins": "-1,-11,-3",
+    "phys": 1
+  },
+  {
+    "id": "pipe_wall_support_a",
+    "path": "models/props/pipe_a/pipe_wall_support_a.vmdl",
+    "size": "4x25x41",
+    "mins": "-2,-13,-26",
+    "phys": 1
+  },
+  {
+    "id": "wall_vent_a_32",
+    "path": "models/sbox_props/wall_vent_a/wall_vent_a_32.vmdl",
+    "size": "32x64x3",
+    "mins": "0,-32,0",
+    "phys": 1
+  },
+  {
+    "id": "boiler_exhaust_1",
+    "path": "models/props/boiler_exhausts/boiler_exhaust_1.vmdl",
+    "size": "9x9x14",
+    "mins": "-5,-5,0",
+    "phys": 1
+  },
+  {
+    "id": "street_lamp_pole_tall",
+    "path": "models/sbox_props/street_lamp/street_lamp_pole_tall.vmdl",
+    "size": "6x6x371",
+    "mins": "-3,-3,0",
+    "phys": 1
+  },
+  {
+    "id": "street_lamp_tall",
+    "path": "models/sbox_props/street_lamp/street_lamp_tall.vmdl",
+    "size": "150x14x449",
+    "mins": "-5,-7,-1",
+    "phys": 1
+  },
+  {
+    "id": "street_lamp_arm_long",
+    "path": "models/sbox_props/street_lamp/street_lamp_arm_long.vmdl",
+    "size": "122x5x14",
+    "mins": "-2,-2,-7",
+    "phys": 1
+  },
+  {
+    "id": "street_lamp_short",
+    "path": "models/sbox_props/street_lamp/street_lamp_short.vmdl",
+    "size": "104x14x294",
+    "mins": "-5,-7,-1",
+    "phys": 1
+  },
+  {
+    "id": "street_lamp_light_unit",
+    "path": "models/sbox_props/street_lamp/street_lamp_light_unit.vmdl",
+    "size": "32x14x14",
+    "mins": "-5,-7,-8",
+    "phys": 1
+  },
+  {
+    "id": "lamp_post_lamp_01",
+    "path": "models/sbox_props/lamp_post/lamp_post_lamp_01.vmdl",
+    "size": "36x35x33",
+    "mins": "-18,-18,-33",
+    "phys": 1
+  },
+  {
+    "id": "telegraph_pole",
+    "path": "models/sbox_props/telegraph_pole/telegraph_pole.vmdl",
+    "size": "22x23x316",
+    "mins": "-12,-12,-0",
+    "phys": 1
+  },
+  {
+    "id": "roadbarrierrustystraighta",
+    "path": "models/sbox_props/road_barrier/rusty/road_barrier_rusty_straight_a.vmdl",
+    "size": "96x21x5",
+    "mins": "-48,-10,0",
+    "phys": 1
+  },
+  {
+    "id": "road_barrier_straight_a",
+    "path": "models/sbox_props/road_barrier/road_barrier_straight_a.vmdl",
+    "size": "96x21x5",
+    "mins": "-48,-10,0",
+    "phys": 1
+  },
+  {
+    "id": "metal_fence_panel",
+    "path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl",
+    "size": "128x3x88",
+    "mins": "-64,-1,-0",
+    "phys": 1
+  },
+  {
+    "id": "road_barrier_pole_a",
+    "path": "models/sbox_props/road_barrier/road_barrier_pole_a.vmdl",
+    "size": "5x4x46",
+    "mins": "-2,-2,0",
+    "phys": 1
+  },
+  {
+    "id": "metal_fence_post",
+    "path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_post.vmdl",
+    "size": "4x3x97",
+    "mins": "-2,-2,-0",
+    "phys": 1
+  },
+  {
+    "id": "road_barrier_end_a",
+    "path": "models/sbox_props/road_barrier/road_barrier_end_a.vmdl",
+    "size": "36x23x8",
+    "mins": "-18,-11,-3",
+    "phys": 1
+  },
+  {
+    "id": "pavement_sewer_element_a",
+    "path": "models/sbox_props/pavement_sewer_elements/pavement_sewer_element_a.vmdl",
+    "size": "13x16x4",
+    "mins": "-13,-8,0",
+    "phys": 1
+  },
+  {
+    "id": "street_cabinet_medium",
+    "path": "models/sbox_props/street_cabinets/street_cabinet_medium.vmdl",
+    "size": "18x31x54",
+    "mins": "-9,-15,-0",
+    "phys": 1
+  },
+  {
+    "id": "bollard",
+    "path": "models/dev/bollard/bollard.vmdl",
+    "size": "6x6x42",
+    "mins": "-3,-3,0",
+    "phys": 1
+  },
+  {
+    "id": "sign_street_name_mid",
+    "path": "models/sbox_props/road_signs/sign_street_name_mid.vmdl",
+    "size": "48x10x1",
+    "mins": "-24,-5,-0",
+    "phys": 1
+  },
+  {
+    "id": "trench_cover",
+    "path": "models/props/trench_cover/trench_cover.vmdl",
+    "size": "74x43x1",
+    "mins": "-37,-21,0",
+    "phys": 1
+  },
+  {
+    "id": "parking_barrier",
+    "path": "models/sbox_props/parking_barrier/parking_barrier.vmdl",
+    "size": "149x21x49",
+    "mins": "-141,-12,-0",
+    "phys": 5
+  },
+  {
+    "id": "hydrant_marker",
+    "path": "models/sbox_props/hydrant_marker/hydrant_marker.vmdl",
+    "size": "4x11x22",
+    "mins": "-0,-6,-0",
+    "phys": 1
+  },
+  {
+    "id": "temporary_barrier",
+    "path": "models/sbox_props/temporary_barrier/temporary_barrier.vmdl",
+    "size": "24x77x42",
+    "mins": "-12,-38,0",
+    "phys": 1
+  },
+  {
+    "id": "shippingcontainer",
+    "path": "models/sbox_props/shipping_container/shipping_container_01.vmdl",
+    "size": "281x98x112",
+    "mins": "-141,-49,-0",
+    "phys": 1
+  },
+  {
+    "id": "shippingcontainer02",
+    "path": "models/sbox_props/shipping_container/shipping_container_02.vmdl",
+    "size": "281x98x112",
+    "mins": "-141,-49,-0",
+    "phys": 1
+  },
+  {
+    "id": "shippingcontainer05",
+    "path": "models/sbox_props/shipping_container/shipping_container_05.vmdl",
+    "size": "281x98x112",
+    "mins": "-141,-49,-0",
+    "phys": 1
+  },
+  {
+    "id": "crate_stack_01",
+    "path": "models/dev/crate/crate_stack_01.vmdl",
+    "size": "40x50x38",
+    "mins": "-20,-25,0",
+    "phys": 1
+  },
+  {
+    "id": "pallet_dev",
+    "path": "models/dev/pallet/pallet_dev.vmdl",
+    "size": "40x48x6",
+    "mins": "-20,-24,-0",
+    "phys": 1
+  },
+  {
+    "id": "skip",
+    "path": "models/props/skip/skip.vmdl",
+    "size": "162x76x55",
+    "mins": "-80,-37,-0",
+    "phys": 1
+  },
+  {
+    "id": "plywood_stack",
+    "path": "models/props/trim_sheets/material_stacks/plywood_stack.vmdl",
+    "size": "51x67x20",
+    "mins": "-26,-34,-0",
+    "phys": 1
+  },
+  {
+    "id": "pipe_stack",
+    "path": "models/props/trim_sheets/material_stacks/pipe_stack.vmdl",
+    "size": "21x124x11",
+    "mins": "-10,-62,-0",
+    "phys": 1
+  },
+  {
+    "id": "square_metal_stack",
+    "path": "models/props/trim_sheets/material_stacks/square_metal_stack.vmdl",
+    "size": "11x96x11",
+    "mins": "-5,-48,-0",
+    "phys": 1
+  },
+  {
+    "id": "ibc_water_tank",
+    "path": "models/props/ibc_water_tank/ibc_water_tank.vmdl",
+    "size": "49x40x47",
+    "mins": "-25,-20,-0",
+    "phys": 1
+  },
+  {
+    "id": "toolchest",
+    "path": "models/props/trim_sheets/tools/toolchest.vmdl",
+    "size": "22x42x49",
+    "mins": "-11,-22,-0",
+    "phys": 5
+  },
+  {
+    "id": "modern_shelving_a6",
+    "path": "models/props/trim_sheets/shelving/modern_shelving/modern_shelving_a6.vmdl",
+    "size": "17x73x48",
+    "mins": "-0,0,0",
+    "phys": 1
+  },
+  {
+    "id": "office_desk",
+    "path": "models/sbox_props/office_desk/office_desk.vmdl",
+    "size": "40x76x32",
+    "mins": "-19,-36,-0",
+    "phys": 1
+  },
+  {
+    "id": "wheelbarrow",
+    "path": "models/props/wheelbarrow/wheelbarrow.vmdl",
+    "size": "78x25x29",
+    "mins": "-37,-13,-0",
+    "phys": 2
+  },
+  {
+    "id": "forklift_down_dev",
+    "path": "models/dev/vehicle/forklift_down_dev.vmdl",
+    "size": "169x53x94",
+    "mins": "-58,-26,-0",
+    "phys": 1
+  },
+  {
+    "id": "truck_cargo_dev",
+    "path": "models/dev/vehicle/truck_cargo_dev.vmdl",
+    "size": "508x119x161",
+    "mins": "-462,-59,-39",
+    "phys": 1
+  },
+  {
+    "id": "pickup_dev",
+    "path": "models/dev/vehicle/pickup_dev.vmdl",
+    "size": "219x77x73",
+    "mins": "-116,-39,-0",
+    "phys": 1
+  },
+  {
+    "id": "van_dev",
+    "path": "models/dev/vehicle/van_dev.vmdl",
+    "size": "203x77x80",
+    "mins": "-103,-39,-2",
+    "phys": 1
+  },
+  {
+    "id": "car_dev",
+    "path": "models/dev/vehicle/car_dev.vmdl",
+    "size": "192x69x61",
+    "mins": "-96,-35,-1",
+    "phys": 1
+  },
+  {
+    "id": "tree_oak_big_a",
+    "path": "models/sbox_props/trees/oak/tree_oak_big_a.vmdl",
+    "size": "1125x1161x1029",
+    "mins": "-535,-589,-84",
+    "phys": 1
+  },
+  {
+    "id": "vista_car",
+    "path": "models/vista/vehicles/vista_car.vmdl",
+    "size": "191x69x58",
+    "mins": "-96,-35,-1",
+    "phys": 0
+  },
+  {
+    "id": "vista_truck",
+    "path": "models/vista/vehicles/vista_truck.vmdl",
+    "size": "197x106x127",
+    "mins": "-99,-53,0",
+    "phys": 0
+  },
+  {
+    "id": "vista_pickup",
+    "path": "models/vista/vehicles/vista_pickup.vmdl",
+    "size": "216x78x70",
+    "mins": "-108,-39,1",
+    "phys": 0
+  },
+  {
+    "id": "bulkbaga2",
+    "path": "models/props/bulkbag/bulkbag_a2.vmdl",
+    "size": "46x47x45",
+    "mins": "-24,-23,0",
+    "phys": 1
+  },
+  {
+    "id": "tree_oak_small_a",
+    "path": "models/sbox_props/trees/oak/tree_oak_small_a.vmdl",
+    "size": "304x304x411",
+    "mins": "-162,-153,-19",
+    "phys": 1
+  },
+  {
+    "id": "tree_oak_medium_a",
+    "path": "models/sbox_props/trees/oak/tree_oak_medium_a.vmdl",
+    "size": "610x576x749",
+    "mins": "-300,-279,-45",
+    "phys": 1
+  },
+  {
+    "id": "vista_flatbed",
+    "path": "models/vista/vehicles/vista_flatbed.vmdl",
+    "size": "381x98x41",
+    "mins": "-369,-49,-2",
+    "phys": 0
+  },
+  {
+    "id": "pine_bush_regular_a",
+    "path": "models/sbox_props/shrubs/pine/pine_bush_regular_a.vmdl",
+    "size": "74x62x56",
+    "mins": "-30,-29,-6",
+    "phys": 0
+  },
+  {
+    "id": "pine_shrub_tall_a",
+    "path": "models/sbox_props/shrubs/pine/pine_shrub_tall_a.vmdl",
+    "size": "84x70x94",
+    "mins": "-40,-34,-2",
+    "phys": 1
+  },
+  {
+    "id": "tree_oak_big_b",
+    "path": "models/sbox_props/trees/oak/tree_oak_big_b.vmdl",
+    "size": "736x790x1023",
+    "mins": "-358,-376,-72",
+    "phys": 1
+  },
+  {
+    "id": "beech_bush_medium",
+    "path": "models/sbox_props/shrubs/beech/beech_bush_medium.vmdl",
+    "size": "195x170x95",
+    "mins": "-99,-84,-27",
+    "phys": 0
+  },
+  {
+    "id": "oak_tree_3",
+    "path": "models/props/nature/weeds/oak_tree_3.vmdl",
+    "size": "330x333x414",
+    "mins": "-169,-163,-8",
+    "phys": 1
+  },
+  {
+    "id": "treeoakdrysmalla",
+    "path": "models/sbox_props/trees/oak/tree_oak_dry_small_a.vmdl",
+    "size": "304x304x411",
+    "mins": "-162,-153,-19",
+    "phys": 1
+  },
+  {
+    "id": "treeoakdrymediuma",
+    "path": "models/sbox_props/trees/oak/tree_oak_dry_medium_a.vmdl",
+    "size": "610x576x749",
+    "mins": "-300,-279,-45",
+    "phys": 1
+  },
+  {
+    "id": "pine_shrub_wide",
+    "path": "models/sbox_props/shrubs/pine/pine_shrub_wide.vmdl",
+    "size": "124x101x90",
+    "mins": "-58,-53,-6",
+    "phys": 0
+  },
+  {
+    "id": "budleja",
+    "path": "models/props/nature/weeds/budleja.vmdl",
+    "size": "37x39x49",
+    "mins": "-11,-16,-0",
+    "phys": 0
+  },
+  {
+    "id": "grass_clump_a",
+    "path": "models/sbox_props/nature/grass_clumps/grass_clump_a.vmdl",
+    "size": "108x120x20",
+    "mins": "-54,-60,-4",
+    "phys": 0
+  },
+  {
+    "id": "tallgrass_a",
+    "path": "models/sbox_props/nature/tallgrass/tallgrass_a.vmdl",
+    "size": "55x56x89",
+    "mins": "-29,-26,-3",
+    "phys": 0
+  },
+  {
+    "id": "tallgrass_b",
+    "path": "models/sbox_props/nature/tallgrass/tallgrass_b.vmdl",
+    "size": "57x55x74",
+    "mins": "-30,-27,-3",
+    "phys": 0
+  },
+  {
+    "id": "beech_shrub_wide_large",
+    "path": "models/sbox_props/shrubs/beech/beech_shrub_wide_large.vmdl",
+    "size": "297x342x160",
+    "mins": "-157,-157,-15",
+    "phys": 0
+  },
+  {
+    "id": "grass_weeds_01",
+    "path": "models/nature/grass_weeds/var1/grass_weeds_01.vmdl",
+    "size": "23x118x21",
+    "mins": "-0,-60,-1",
+    "phys": 0
+  },
+  {
+    "id": "rock_scatter_01",
+    "path": "models/props/rock_scatter/rock_scatter_01.vmdl",
+    "size": "10x9x7",
+    "mins": "-5,-5,-4",
+    "phys": 0
+  },
+  {
+    "id": "tall_weed_1",
+    "path": "models/props/nature/weeds/tall_weed_1.vmdl",
+    "size": "15x11x27",
+    "mins": "-8,-5,-1",
+    "phys": 0
+  },
+  {
+    "id": "weed_tree_large",
+    "path": "models/props/nature/weeds/weed_tree_large.vmdl",
+    "size": "236x191x366",
+    "mins": "-92,-107,-4",
+    "phys": 1
+  },
+  {
+    "id": "weed_tree_small",
+    "path": "models/props/nature/weeds/weed_tree_small.vmdl",
+    "size": "59x72x114",
+    "mins": "-25,-33,-1",
+    "phys": 1
+  },
+  {
+    "id": "rock_scatter_pile_01",
+    "path": "models/props/rock_scatter/rock_scatter_pile_01.vmdl",
+    "size": "44x33x9",
+    "mins": "-21,-9,-2",
+    "phys": 0
+  },
+  {
+    "id": "dirt_mound_a",
+    "path": "models/props/dirt_pile/dirt_mound_a.vmdl",
+    "size": "141x85x13",
+    "mins": "-71,-43,-1",
+    "phys": 1
+  },
+  {
+    "id": "suburb_fence",
+    "path": "models/props/suburb_houses/suburb_fence.vmdl",
+    "size": "2x190x98",
+    "mins": "-2,0,0",
+    "phys": 0
+  },
+  {
+    "id": "suburb_block_1",
+    "path": "models/props/suburb_houses/suburb_block_1.vmdl",
+    "size": "1580x4785x670",
+    "mins": "-762,-2420,5",
+    "phys": 0
+  },
+  {
+    "id": "suburb_shed",
+    "path": "models/props/suburb_houses/suburb_shed.vmdl",
+    "size": "196x140x166",
+    "mins": "-125,-98,-0",
+    "phys": 0
+  },
+  {
+    "id": "terrain_embankment_a1",
+    "path": "models/terrain/terrain_embankment_a/terrain_embankment_a1.vmdl",
+    "size": "218x251x34",
+    "mins": "-112,-122,-1",
+    "phys": 0
+  },
+  {
+    "id": "rock_scatter_pile_04",
+    "path": "models/props/rock_scatter/rock_scatter_pile_04.vmdl",
+    "size": "29x28x3",
+    "mins": "-14,-16,-1",
+    "phys": 0
+  },
+  {
+    "id": "vista_farm_building_01",
+    "path": "models/vista/buildings/farm/vista_farm_building_01.vmdl",
+    "size": "616x302x241",
+    "mins": "-0,-151,-0",
+    "phys": 0
+  },
+  {
+    "id": "vistatower01",
+    "path": "models/vista/buildings/towers/tower_05/vista_tower_05.vmdl",
+    "size": "2066x2066x4117",
+    "mins": "-1033,-1033,-0",
+    "phys": 0
+  },
+  {
+    "id": "vista_farm_silo",
+    "path": "models/vista/buildings/farm/vista_farm_silo.vmdl",
+    "size": "214x225x254",
+    "mins": "-107,-113,0",
+    "phys": 0
+  },
+  {
+    "id": "terrace_houses_01",
+    "path": "models/props/terraced_houses/terrace_houses_01.vmdl",
+    "size": "786x2660x516",
+    "mins": "-393,-1330,-0",
+    "phys": 0
+  },
+  {
+    "id": "vista_warehouse_03a",
+    "path": "models/vista/buildings/warehouse/warehouse_03/vista_warehouse_03a.vmdl",
+    "size": "1056x1536x424",
+    "mins": "-528,-768,0",
+    "phys": 0
+  },
+  {
+    "id": "vistawarehouse01",
+    "path": "models/vista/buildings/warehouse/warehouse_01/vista_warehouse_01.vmdl",
+    "size": "1024x2048x512",
+    "mins": "-512,-1024,0",
+    "phys": 0
+  },
+  {
+    "id": "vista_trees_card_01",
+    "path": "models/vista/trees/vista_trees_card_01.vmdl",
+    "size": "2x1024x1024",
+    "mins": "-1,-512,0",
+    "phys": 0
+  },
+  {
+    "id": "vistaflat01",
+    "path": "models/vista/buildings/flats/flat_01/vista_flat_01.vmdl",
+    "size": "1920x1216x2496",
+    "mins": "-960,-608,0",
+    "phys": 0
+  }
+]

@@ -1,0 +1,10 @@
+{
+	"MasterVolume": "0.35,1.00,0",
+	"LoopedSounds": [
+		{ "Volume": "0.22,1.00,0", "SoundFile": "sounds/ambience/forest-day-loop.vsnd" },
+		{ "Volume": "0.20,1.00,0", "SoundFile": "sounds/ambience/plains-wind-loop.vsnd" }
+	],
+	"StingSounds": [
+		{ "InstanceCount": 1, "RepeatTime": "30.00,110.00,1", "SoundFile": "sounds/ambience/stings/sting-crow.sound", "Distance": "300.00,900.00,1" }
+	]
+}

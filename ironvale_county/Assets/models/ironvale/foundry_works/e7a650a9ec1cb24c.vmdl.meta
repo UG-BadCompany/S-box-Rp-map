@@ -1,0 +1,31 @@
+{
+  "guid": "349429a5-7820-422e-9193-20f6da1cd179",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "E 7A 650A 9Ec 1Cb 24C",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "e7a650a9ec1cb24c",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_painted_c#441002",
+        "facepunch.steel_diamond_plate_blend_a#440984"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

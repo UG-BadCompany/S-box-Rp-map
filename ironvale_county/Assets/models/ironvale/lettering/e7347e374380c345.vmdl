@@ -1,0 +1,132 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "PhysicsShapeList"
+				children = 
+				[
+					{
+						_class = "PhysicsMeshFromRender"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					{
+						_class = "RenderPrimitiveMesh"
+						physics_hint = "All"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 12
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ -37.647461, -0.119995, -8.115112 ],
+											[ 37.647461, -0.119995, -8.115112 ],
+											[ 37.647461, -0.119995, 8.115112 ],
+											[ -37.647461, -0.119995, 8.115112 ],
+											[ 833.71875, 83.54126, 90.667358 ],
+											[ 1080.865234, 83.54126, 90.667358 ],
+											[ 1080.865234, 83.54126, 107.852417 ],
+											[ 833.71875, 83.54126, 107.852417 ],
+											[ 605.786133, 912.677002, 97.480347 ],
+											[ 605.786133, 866.062866, 97.480347 ],
+											[ 605.786133, 866.062866, 112.755981 ],
+											[ 605.786133, 912.677002, 112.755981 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 12
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, -1.0, 0.0 ],
+											[ -1.0, 0.0, 0.0 ],
+											[ -1.0, 0.0, 0.0 ],
+											[ -1.0, 0.0, 0.0 ],
+											[ -1.0, 0.0, 0.0 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ 0.566895, 0.452637 ],
+											[ 0.786621, 0.452637 ],
+											[ 0.786621, 0.405273 ],
+											[ 0.566895, 0.405273 ],
+											[ 0.00293, 0.50293 ],
+											[ 0.684082, 0.50293 ],
+											[ 0.684082, 0.455566 ],
+											[ 0.00293, 0.455566 ],
+											[ 0.838379, 0.50293 ],
+											[ 0.98291, 0.50293 ],
+											[ 0.98291, 0.455566 ],
+											[ 0.838379, 0.455566 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/ironvale_signs/signs_10.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 4, 5, 6, 7 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 8, 9, 10, 11 ]
+								},
+							]
+						}
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}

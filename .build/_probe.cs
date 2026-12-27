@@ -1,0 +1,8 @@
+#line 1 "probe.cs"
+var s = Editor.SceneEditorSession.Active.Scene; const float K = 39.37008f; var o = new List<string>();
+var rs = s.GetAllComponents<ModelRenderer>().Where( r => r.Model != null ).Select( r => (r, p: r.WorldPosition / K) ).Where( q => q.p.x > 835 && q.p.x < 1045 && q.p.y > -1070 && q.p.y < -750 ).ToArray();
+for ( int y = -930; y > -1070; y -= 20 ) { var l = ""; for ( int x = 840; x < 1040; x += 20 ) { var t = rs.Where( q => q.p.x >= x && q.p.x < x + 20 && q.p.y <= y && q.p.y > y - 20 ).ToArray(); l += t.Length == 0 ? "  -  " : $"{t.Max( q => (q.r.Model.Bounds.Maxs.z * q.r.WorldScale.z) / K + q.p.z ),5:0.0}"; } o.Add( y + " " + l ); }
+var inside = rs.Where( q => q.p.x > 845 && q.p.x < 1035 && q.p.y > -925 && q.p.y < -755 ).Select( q => $"{q.r.GameObject.Name}@{q.p.x:0},{q.p.y:0} root {q.r.GameObject.Root.Name}" ).Take( 20 );
+var b = new List<string>(); foreach ( var id in new[] { "facepunch.beech_hedge_40x128", "facepunch.pine_shrub_tall_a", "facepunch.wardrobe01", "facepunch.modern_shelving_a6", "facepunch.coffeetablea", "facepunch.tablerounda", "facepunch.beech_shrub_tall_small", "facepunch.beech_bush_regular_small", "facepunch.ivy_fresh_03a", "facepunch.oak_tree_3" } ) { var m = await Cloud.Load<Model>( id ); b.Add( $"{id} {m.Bounds.Mins / K} {m.Bounds.Maxs / K}" ); }
+foreach ( var id in new[] { "home/sofa/sofa", "home/upholstered_sofa/upholstered_sofa", "home/bentwood_chair/bentwood_chair", "bathroom/bathtub/bathtub_01", "bathroom/sink/sink_01", "home/tv/tv" } ) { var m = Model.Load( "models/sbox/" + id + ".vmdl" ); b.Add( $"{id} {m.Bounds.Mins / K} {m.Bounds.Maxs / K}" ); }
+return string.Join( "\n", o.Concat( inside ).Concat( b ) );

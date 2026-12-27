@@ -1,0 +1,33 @@
+{
+  "guid": "5ff13a78-1c57-4e27-bd20-78b1dc6389e3",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ffa 78A 32B 3F 54976",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ffa78a32b3f54976",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.roof_tile_a#441012",
+        "facepunch.wooden_door_frame_double_02a#442129",
+        "facepunch.onewaysign#442030",
+        "facepunch.metal_trim_painted_01#441359"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

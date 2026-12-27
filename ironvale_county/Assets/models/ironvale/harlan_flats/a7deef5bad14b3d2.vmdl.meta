@@ -1,0 +1,30 @@
+{
+  "guid": "f5c4b306-ded4-4653-9453-e71cd887aac3",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "A 7Deef 5Bad 14B 3D 2",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "a7deef5bad14b3d2",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.tallgrass_a#442483"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

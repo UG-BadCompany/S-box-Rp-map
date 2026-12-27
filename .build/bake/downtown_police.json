@@ -1,0 +1,3912 @@
+[
+  {
+    "model": "models/ironvale/downtown_police/5e9c60a34ad2d574.vmdl",
+    "box": [
+      -39.370117,
+      -9.842529,
+      -11.811035,
+      23.62207,
+      25.590576,
+      74.80322
+    ],
+    "objects": [
+      "13b54e07-f458-4813-b8e9-2cb2b5ad872f"
+    ],
+    "tint": [
+      0.92,
+      0.86,
+      0.8,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/8c4188ef06d6a4ac.vmdl",
+    "box": [
+      -32.7959,
+      10.433105,
+      -30.708618,
+      10.511719,
+      14.370117,
+      59.055176
+    ],
+    "objects": [
+      "e3830485-a8c1-41b6-94cd-e94413a2721e"
+    ],
+    "tint": [
+      0.3,
+      0.34,
+      0.36,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/c2aa71f9179a6cac.vmdl",
+    "box": [
+      -2.6376953,
+      10.433105,
+      -30.708618,
+      40.668945,
+      14.370117,
+      59.055176
+    ],
+    "objects": [
+      "79b60681-2b24-4fea-8dbc-e304908e0914"
+    ],
+    "tint": [
+      0.3,
+      0.34,
+      0.36,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/2776dac2ebe7e4ac.vmdl",
+    "box": [
+      0,
+      10.433105,
+      -30.708618,
+      43.307617,
+      14.370117,
+      59.055176
+    ],
+    "objects": [
+      "43dd9fd1-7ae3-4d47-b848-56dd58f4435b"
+    ],
+    "tint": [
+      0.3,
+      0.34,
+      0.36,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/bb60d83fda3d2cac.vmdl",
+    "box": [
+      -9.172852,
+      10.433105,
+      -30.708618,
+      34.13379,
+      14.370117,
+      59.055176
+    ],
+    "objects": [
+      "ee4a904e-819a-4d62-a71e-f61d751a2428"
+    ],
+    "tint": [
+      0.3,
+      0.34,
+      0.36,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/e2706a940c2a8cac.vmdl",
+    "box": [
+      -6.5742188,
+      10.433105,
+      -30.708618,
+      36.73242,
+      14.370117,
+      59.055176
+    ],
+    "objects": [
+      "e8032d2c-0613-41fc-99aa-4dbb1a3459b4"
+    ],
+    "tint": [
+      0.3,
+      0.34,
+      0.36,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/3fbde059969eacac.vmdl",
+    "box": [
+      -15.748047,
+      10.433105,
+      -30.708618,
+      27.55957,
+      14.370117,
+      59.055176
+    ],
+    "objects": [
+      "ee8d9db0-9a27-4091-a2de-432f9edfd492"
+    ],
+    "tint": [
+      0.3,
+      0.34,
+      0.36,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/0d4e657d2efe4cac.vmdl",
+    "box": [
+      -17.716797,
+      -14.370117,
+      -30.708618,
+      25.589844,
+      -10.433105,
+      59.055176
+    ],
+    "objects": [
+      "af2abc2e-ae81-4e52-8ec9-3f8eed9b924a"
+    ],
+    "tint": [
+      0.3,
+      0.34,
+      0.36,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/cd9e8a0ec46d5cac.vmdl",
+    "box": [
+      -26.771484,
+      -14.370117,
+      -30.708618,
+      16.536133,
+      -10.433105,
+      59.055176
+    ],
+    "objects": [
+      "d3605daa-6f9a-45d5-98a6-0f8cdc6cb5f9"
+    ],
+    "tint": [
+      0.3,
+      0.34,
+      0.36,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/74f548ac405c5cac.vmdl",
+    "box": [
+      -24.40918,
+      -14.370117,
+      -30.708618,
+      18.898438,
+      -10.433105,
+      59.055176
+    ],
+    "objects": [
+      "4d37c3fd-dc01-4373-a3db-b0b379aaf26e"
+    ],
+    "tint": [
+      0.3,
+      0.34,
+      0.36,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/6c8ad85d7113f4ac.vmdl",
+    "box": [
+      -21.65332,
+      -14.370117,
+      -30.708618,
+      21.65332,
+      -10.433105,
+      59.055176
+    ],
+    "objects": [
+      "19cd76b4-3701-46b1-a027-a87a1be36a24"
+    ],
+    "tint": [
+      0.3,
+      0.34,
+      0.36,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/eb33184f3b8cd180.vmdl",
+    "box": [
+      3.9375,
+      -13.779541,
+      -30.708618,
+      7.873047,
+      33.4646,
+      61.02356
+    ],
+    "objects": [
+      "5735c979-4d2c-4454-905e-647580db626e"
+    ],
+    "tint": [
+      0.3,
+      0.34,
+      0.36,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/a75f18a9d8d02180.vmdl",
+    "box": [
+      11.811523,
+      -33.4646,
+      -30.708618,
+      15.748047,
+      13.779541,
+      61.02356
+    ],
+    "objects": [
+      "774c57d5-6478-4c97-a5e7-59c7ad8df146"
+    ],
+    "tint": [
+      0.3,
+      0.34,
+      0.36,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/591b52d56f7584ac.vmdl",
+    "box": [
+      10.433594,
+      -17.716553,
+      -30.708618,
+      12.401367,
+      29.527588,
+      59.055176
+    ],
+    "objects": [
+      "f70b9e39-50a6-4e49-82ad-582fa3584d00"
+    ],
+    "tint": [
+      0.3,
+      0.34,
+      0.36,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/51cbf91d3dbbb3e4.vmdl",
+    "box": [
+      -149.60547,
+      -16.929193,
+      5.9053955,
+      125.984375,
+      -14.566989,
+      104.33057
+    ],
+    "objects": [
+      "953d1260-5318-4c0d-b2dc-8c2d3441e637"
+    ],
+    "tint": [
+      0.045,
+      0.045,
+      0.05,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/ddf429bf8eab9848.vmdl",
+    "box": [
+      6.692383,
+      -62.99243,
+      6.2991943,
+      9.0546875,
+      53.149902,
+      100.787476
+    ],
+    "objects": [
+      "a0f237c3-24ad-4b66-99cc-38b5ab007746"
+    ],
+    "tint": [
+      0.045,
+      0.045,
+      0.05,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/5fc79f6c7b163048.vmdl",
+    "box": [
+      -9.0546875,
+      -55.11792,
+      6.2991943,
+      -6.692383,
+      61.024414,
+      100.787476
+    ],
+    "objects": [
+      "06d33162-5c21-414d-8bcd-4d586e00892c"
+    ],
+    "tint": [
+      0.045,
+      0.045,
+      0.05,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/db56cf7d7fc402e8.vmdl",
+    "box": [
+      -17.917969,
+      -12.89502,
+      -31.02356,
+      22.705078,
+      -2.3654785,
+      64.84253
+    ],
+    "objects": [
+      "5988bbda-3980-4e56-a789-28f0cd9cf763"
+    ],
+    "tint": [
+      0.13,
+      0.11,
+      0.09,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/3529bf817a05090e.vmdl",
+    "box": [
+      -13.917969,
+      -9.799805,
+      -20.787354,
+      18.705078,
+      -3.7473145,
+      60.905518
+    ],
+    "objects": [
+      "145ff7bc-e4f2-409d-be89-c1646ea6a409"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/10d7eb5ceb411ae8.vmdl",
+    "box": [
+      -17.917969,
+      2.3654785,
+      -31.02356,
+      22.706055,
+      12.89502,
+      64.84253
+    ],
+    "objects": [
+      "271f9507-b3f6-4faf-9151-3e14e7587641"
+    ],
+    "tint": [
+      0.13,
+      0.11,
+      0.09,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/a70cfcb6f4bbc90e.vmdl",
+    "box": [
+      -13.917969,
+      3.7473145,
+      -20.787354,
+      18.705078,
+      9.799805,
+      60.905518
+    ],
+    "objects": [
+      "dff404fe-7f85-49fb-8e72-290b69d33af7"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/5d10fe0b07ae02e8.vmdl",
+    "box": [
+      -20.40039,
+      -3.4311523,
+      -31.02356,
+      20.539062,
+      3.770752,
+      64.84253
+    ],
+    "objects": [
+      "c95b9c42-4bce-44ed-a5ec-6f9085eb798f"
+    ],
+    "tint": [
+      0.3,
+      0.07,
+      0.045,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/4b9b9e8cb3bfb90e.vmdl",
+    "box": [
+      -16.417969,
+      -2.381836,
+      -20.787354,
+      16.554688,
+      0.81396484,
+      60.905518
+    ],
+    "objects": [
+      "8d64243c-765a-4513-894f-aaa244327d9b"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/5301cb3d9c0b4ae8.vmdl",
+    "box": [
+      -20.058594,
+      -7.3535156,
+      -31.02356,
+      20.882812,
+      -0.15161133,
+      64.84253
+    ],
+    "objects": [
+      "03b85340-7626-48f5-9713-5a54280addf2"
+    ],
+    "tint": [
+      0.06,
+      0.13,
+      0.1,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/0b35ffa0d03ab90e.vmdl",
+    "box": [
+      -16.074219,
+      -6.304199,
+      -20.787354,
+      16.898438,
+      -3.1081543,
+      60.905518
+    ],
+    "objects": [
+      "6a9a761c-960f-49f5-93ba-6f9fc852059e"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/992751bcda3acae8.vmdl",
+    "box": [
+      -20.654297,
+      -9.265625,
+      -31.02356,
+      19.96875,
+      1.263916,
+      64.84253
+    ],
+    "objects": [
+      "e74dcb28-c85b-485b-934d-574c363f9b54"
+    ],
+    "tint": [
+      0.8,
+      0.81,
+      0.83,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/7dbebcc11e5d790e.vmdl",
+    "box": [
+      -16.654297,
+      -7.883789,
+      -20.787354,
+      15.96875,
+      -1.8312988,
+      60.905518
+    ],
+    "objects": [
+      "ae300c74-cc10-40ad-92e8-70e803b68d88"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/9883ad8392ff2ae8.vmdl",
+    "box": [
+      -20.654297,
+      -1.263916,
+      -31.02356,
+      19.96875,
+      9.265625,
+      64.84253
+    ],
+    "objects": [
+      "cd6bb567-0442-460d-a95d-db4c551342d2"
+    ],
+    "tint": [
+      0.8,
+      0.81,
+      0.83,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/bde3c599348f790e.vmdl",
+    "box": [
+      -16.654297,
+      1.8312988,
+      -20.787354,
+      15.96875,
+      7.883789,
+      60.905518
+    ],
+    "objects": [
+      "f51bddcd-f347-4a2f-b2be-34629e9c636f"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/cbf961dd9b0a381c.vmdl",
+    "box": [
+      -787.40234,
+      -748.03174,
+      -535.43286,
+      1181.1016,
+      629.92114,
+      106.29907
+    ],
+    "objects": [
+      "278cbbd8-864e-4d02-8333-1d656109b225",
+      "b958847b-e5f4-4254-81a7-c1e800c996f7"
+    ],
+    "tint": [
+      0.92,
+      0.86,
+      0.8,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/b0125c25597659c0.vmdl",
+    "box": [
+      -826.7715,
+      -748.03174,
+      -220.47229,
+      1141.7324,
+      629.92126,
+      421.25964
+    ],
+    "objects": [
+      "63f29177-0d08-4b28-b47d-d296dc19a651",
+      "65814adc-d3b6-47f9-abbe-ff24a4dc6a30",
+      "87cd871b-bd39-44a7-9da3-1eaca986b094",
+      "97d699c9-fbe3-4eea-8d61-ac66b27fabb2"
+    ],
+    "tint": [
+      0.93,
+      0.9,
+      0.82,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/dacc17a41029aeda.vmdl",
+    "box": [
+      -1104.3301,
+      -671.26,
+      -228.34644,
+      974.8037,
+      789.3701,
+      385.43323
+    ],
+    "objects": [
+      "79943fe3-8d34-433d-89af-1bf400c6de5f",
+      "69619aff-5d2d-4677-be92-2d0065003453",
+      "8c580298-da72-4df5-af09-2158a68e480d"
+    ],
+    "tint": [
+      0.13,
+      0.11,
+      0.09,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/2b44de6ca9295487.vmdl",
+    "box": [
+      -898.11035,
+      -583.1494,
+      -228.34644,
+      1056.0635,
+      777.7954,
+      212.59851
+    ],
+    "objects": [
+      "1cb53d41-9317-4c04-a921-8c8db70a1e6d",
+      "b3ad9c3b-91a0-4492-9ebd-4e6f84646ce6"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "Off",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/3df79d9acd20b568.vmdl",
+    "box": [
+      -35.432617,
+      -212.59839,
+      -12.204834,
+      23.62207,
+      409.44897,
+      -11.02356
+    ],
+    "objects": [
+      "cc197b31-39f2-4b6e-841d-3d1f6614ff16"
+    ],
+    "tint": [
+      0.8,
+      0.81,
+      0.83,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/5969d7756ea764b4.vmdl",
+    "box": [
+      -1.9677734,
+      -233.0708,
+      -12.480347,
+      7.4804688,
+      272.44092,
+      -12.165283
+    ],
+    "objects": [
+      "f24dcb58-4cad-426c-bb7b-0123e5574f7a"
+    ],
+    "tint": [
+      1,
+      0.97,
+      0.9,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/e87186928907a000.vmdl",
+    "box": [
+      4.7246094,
+      -94.48828,
+      -51.181152,
+      14.566406,
+      448.81885,
+      47.243896
+    ],
+    "objects": [
+      "20d30bc7-c9de-4859-995f-21665f208d5c"
+    ],
+    "tint": [
+      0.035,
+      0.07,
+      0.16,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/55cc1128ec5554b5.vmdl",
+    "box": [
+      -36.317383,
+      -8.956787,
+      0.57141113,
+      173.42578,
+      135.62695,
+      355.11804
+    ],
+    "objects": [
+      "3da71d8e-701a-496e-aa36-6963c84a862d",
+      "b2a296c4-a3a9-46d8-8536-c79160f9cab0"
+    ],
+    "tint": [
+      0.72,
+      0.5,
+      0.14,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/804c3786d452fe0a.vmdl",
+    "box": [
+      -852.3623,
+      -968.8977,
+      -31.496094,
+      879.9219,
+      399.6062,
+      86.61426
+    ],
+    "objects": [
+      "e48cfe68-f537-4fd1-8246-a8f94dc8b63e",
+      "d764c926-6ad5-4a2b-9f4a-cf180d95e14f",
+      "5cec2d41-9ddd-4820-9cd4-40b4c98c1a9d"
+    ],
+    "tint": [
+      0.36,
+      0.39,
+      0.41,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/ce063916da9762c0.vmdl",
+    "box": [
+      -522.9238,
+      -644.4883,
+      -189.44983,
+      920.0781,
+      326.07275,
+      255.11804
+    ],
+    "objects": [
+      "12a3c580-ffc0-4120-8dca-a2e0a733c781"
+    ],
+    "tint": [
+      0.42,
+      0.43,
+      0.43,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/96a15b2acf310ea2.vmdl",
+    "box": [
+      -1601.1816,
+      -621.25977,
+      -225.01526,
+      56.79004,
+      599.6062,
+      302.06677
+    ],
+    "objects": [
+      "9d56dc92-f8b4-4df2-abf3-b3eb1d38c38c",
+      "9cb9aaa3-8bf8-479e-a3bf-c5b70b98716c",
+      "393384ca-3256-4194-b31f-e911b8754f02"
+    ],
+    "tint": [
+      0.045,
+      0.045,
+      0.05,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/9905eee1c42dd934.vmdl",
+    "box": [
+      -1166.1416,
+      -500.78735,
+      -31.496094,
+      692.91406,
+      498.0315,
+      96.45679
+    ],
+    "objects": [
+      "58f06cca-7895-451b-b5b5-fc3a66a4b091"
+    ],
+    "tint": [
+      0.8,
+      0.66,
+      0.5,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/631a447c3b71224c.vmdl",
+    "box": [
+      -324.80273,
+      -9.842529,
+      -15.748047,
+      324.80273,
+      9.842529,
+      102.36218
+    ],
+    "objects": [
+      "be10ddcd-471f-44ed-89bc-ac2befa90ea2"
+    ],
+    "tint": [
+      0.5,
+      0.53,
+      0.56,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/08a3e52cfa561631.vmdl",
+    "box": [
+      -910.2363,
+      -563.77954,
+      -174.40942,
+      929.9209,
+      603.14966,
+      0
+    ],
+    "objects": [
+      "da5e4642-9382-4d7c-8d3e-a036f286c7e8",
+      "fa2a74c0-fe69-4831-9e60-d925f10b10be"
+    ],
+    "tint": [
+      0.8,
+      0.81,
+      0.83,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/2cf0d71044d127ea.vmdl",
+    "box": [
+      -862.2031,
+      -1059.0549,
+      -510.62976,
+      1098.4258,
+      311.02393,
+      -9.448975
+    ],
+    "objects": [
+      "2c344c1b-3afe-4c12-86f9-c717c78f9428",
+      "c26e065b-de6a-48b8-9a66-f4d3a4a43cc9",
+      "088e5f28-392c-464c-8ca3-ac16f3775ffb"
+    ],
+    "tint": [
+      0.72,
+      0.71,
+      0.68,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/4ba36e0df1c27e94.vmdl",
+    "box": [
+      -368.89746,
+      -289.37012,
+      -13.779419,
+      309.84277,
+      111.02368,
+      36.22046
+    ],
+    "objects": [
+      "c9de40ae-1d03-4662-ba4a-4c028ad5860a"
+    ],
+    "tint": [
+      0.11,
+      0.17,
+      0.27,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/a8556e98fa8b55fc.vmdl",
+    "box": [
+      -744.0947,
+      -468.50415,
+      -330.70874,
+      1216.5352,
+      901.57495,
+      107.086426
+    ],
+    "objects": [
+      "2bce92cd-dd0f-4458-9ce1-3fc84b0794c4",
+      "97fab59c-47e7-45d2-967b-724e02104400"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/afa1e8f861bee8c3.vmdl",
+    "box": [
+      -866.1416,
+      -669.29126,
+      -72.834595,
+      1102.3623,
+      708.6614,
+      222.44092
+    ],
+    "objects": [
+      "5d1f5ff4-b795-4ee2-ad05-6cae13b826e5"
+    ],
+    "tint": [
+      0.93,
+      0.9,
+      0.82,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/1a1c83c496b1c69c.vmdl",
+    "box": [
+      -1023.6221,
+      -669.29126,
+      -212.59839,
+      1051.9688,
+      791.3385,
+      417.32288
+    ],
+    "objects": [
+      "f070262d-d619-43fd-a657-a025d5f4a68b"
+    ],
+    "tint": [
+      0.8,
+      0.76,
+      0.68,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/50aee34d182ffa94.vmdl",
+    "box": [
+      -987.0078,
+      -672.04736,
+      -70.86609,
+      987.0078,
+      711.41724,
+      133.07092
+    ],
+    "objects": [
+      "20b00ed2-fb1b-4de2-82e5-bafcd8de6488"
+    ],
+    "tint": [
+      0.86,
+      0.8,
+      0.72,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/a29895ec93731af4.vmdl",
+    "box": [
+      -1129.0557,
+      -577.874,
+      -250,
+      814.0947,
+      774.7245,
+      95.275635
+    ],
+    "objects": [
+      "2a94332e-17e7-4c6f-a9ea-3146352f1090"
+    ],
+    "tint": [
+      0.72,
+      0.69,
+      0.6,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/0c56c991cc017c76.vmdl",
+    "box": [
+      -430.68945,
+      -1218.1498,
+      -31.496094,
+      1498.7998,
+      155.1576,
+      98.42517
+    ],
+    "objects": [
+      "2b1c7dca-4523-433b-a71f-252f1947549a",
+      "30796bc1-27fd-4da2-b9de-63118daba7d6",
+      "55488599-c3cf-4f4f-8bd6-b216aa491f44"
+    ],
+    "tint": [
+      0.3,
+      0.34,
+      0.36,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/b375489501512654.vmdl",
+    "box": [
+      -1023.7793,
+      -748.18896,
+      -27.559082,
+      1023.7793,
+      708.819,
+      23.62207
+    ],
+    "objects": [
+      "e60994b9-4075-4998-90ae-73a2f7726725"
+    ],
+    "tint": [
+      0.3,
+      0.29,
+      0.27,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/7df579ea8d851630.vmdl",
+    "box": [
+      -792.126,
+      -603.14966,
+      -173.65308,
+      634.6455,
+      256.69287,
+      260.5315
+    ],
+    "objects": [
+      "1685ca8e-3e7c-4699-9510-145816339072"
+    ],
+    "tint": [
+      0.8,
+      0.81,
+      0.83,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/bfb2e8f19bc91374.vmdl",
+    "box": [
+      -711.41797,
+      -443.70068,
+      -16.299316,
+      711.41797,
+      412.20483,
+      -16.062988
+    ],
+    "objects": [
+      "0136b161-331a-49bc-8419-df7db1b20534"
+    ],
+    "tint": [
+      1,
+      0.97,
+      0.9,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/d12f27faa2979694.vmdl",
+    "box": [
+      -338.583,
+      -4.724121,
+      -70.86609,
+      393.70117,
+      4.7246094,
+      27.559082
+    ],
+    "objects": [
+      "5c87fc88-7e37-4db0-a029-c8adaede184e"
+    ],
+    "tint": [
+      0.13,
+      0.11,
+      0.09,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/f19d19bf598f75d4.vmdl",
+    "box": [
+      -703.54297,
+      -389.76392,
+      -29.527588,
+      618.11035,
+      405.51172,
+      21.653687
+    ],
+    "objects": [
+      "306e11c3-e34f-40bc-aa63-0d1b52d690d3"
+    ],
+    "tint": [
+      0.52,
+      0.36,
+      0.2,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/ad38d41cbb177074.vmdl",
+    "box": [
+      -545.9053,
+      -399.60645,
+      -38.897583,
+      772.4121,
+      635.8269,
+      17.1969
+    ],
+    "objects": [
+      "e7d98b57-2e71-4f7f-8614-ad13d9c6afc8"
+    ],
+    "tint": [
+      0.95,
+      0.94,
+      0.9,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/7a6eaea41a303664.vmdl",
+    "box": [
+      -904.33105,
+      -561.81104,
+      -21.023682,
+      927.9531,
+      620.8662,
+      140.62988
+    ],
+    "objects": [
+      "ee1c9ce8-ff78-4e13-8dc1-f4a7577f4ab2"
+    ],
+    "tint": [
+      1,
+      0.97,
+      0.9,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/41c5810e744e2ac4.vmdl",
+    "box": [
+      -2.7558594,
+      -10.629883,
+      -143.07092,
+      42.125977,
+      10.629883,
+      179.2124
+    ],
+    "objects": [
+      "f688e1c2-a775-46c5-aba7-351038b79f4a"
+    ],
+    "tint": [
+      1,
+      0.97,
+      0.9,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/691432e991c99cc1.vmdl",
+    "box": [
+      -350.39355,
+      -429.13403,
+      -188.97632,
+      1318.8975,
+      944.0945,
+      -15.748047
+    ],
+    "objects": [
+      "947beeb7-1716-42bc-afb0-0f44c6df8f50",
+      "99080464-e120-4e58-ad1e-60d6b39ae18f"
+    ],
+    "tint": [
+      0.78,
+      0.8,
+      0.76,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/3363300c3cd0d924.vmdl",
+    "box": [
+      -827.0088,
+      -212.59839,
+      -31.496094,
+      487.91406,
+      285.8269,
+      27.559082
+    ],
+    "objects": [
+      "61957d76-6d21-4d3a-a122-49801fdf768a"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "Off",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/f5d701c852b8d734.vmdl",
+    "box": [
+      -15.748047,
+      -43.30713,
+      8.031616,
+      665.3545,
+      43.30713,
+      8.031616
+    ],
+    "objects": [
+      "cde9b7fc-d634-4d54-b33f-b5ae39eba787"
+    ],
+    "tint": [
+      0.85,
+      0.55,
+      0.06,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/513a29b37afef211.vmdl",
+    "box": [
+      -616.1416,
+      -800,
+      -78.740234,
+      1284.251,
+      386.61426,
+      181.10217
+    ],
+    "objects": [
+      "637d5bc4-f367-4962-a24c-2620b6b240f1",
+      "19132210-abce-4bac-a45f-7ac7d6c6ac0b"
+    ],
+    "tint": [
+      0.8,
+      0.81,
+      0.83,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/928d9c1669b563a9.vmdl",
+    "box": [
+      0,
+      0,
+      7.8740234,
+      589.76465,
+      590.5513,
+      7.8740234
+    ],
+    "objects": [
+      "e8513237-f43a-4244-9a4e-ff7d7cca0607"
+    ],
+    "tint": [
+      0.8,
+      0.78,
+      0.74,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/7669dc8c9fe7c743.vmdl",
+    "box": [
+      0,
+      3.9370117,
+      7.8740234,
+      787.40137,
+      590.5513,
+      7.8740234
+    ],
+    "objects": [
+      "c8784547-6c95-4048-9822-ef1d36df2f02"
+    ],
+    "tint": [
+      0.13,
+      0.2,
+      0.3,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/6644d781ed2959f5.vmdl",
+    "box": [
+      -507.87402,
+      -665.3545,
+      -188.97632,
+      1062.9922,
+      707.8739,
+      -15.748047
+    ],
+    "objects": [
+      "7e8a6564-84d8-4433-aa51-2586f0707792",
+      "9027f628-183a-4c4f-a9f5-051fee3d13c5"
+    ],
+    "tint": [
+      0.72,
+      0.71,
+      0.68,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/30cec6bfffa537e4.vmdl",
+    "box": [
+      3.9375,
+      -44.881836,
+      -17.322876,
+      5.118164,
+      123.62207,
+      44.881836
+    ],
+    "objects": [
+      "13b49158-d589-440f-8844-661ecad62d3a"
+    ],
+    "tint": [
+      0.8,
+      0.66,
+      0.5,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/f522205e3d3615f4.vmdl",
+    "box": [
+      5.118164,
+      -43.30713,
+      -15.748047,
+      5.2753906,
+      122.04712,
+      43.307007
+    ],
+    "objects": [
+      "efaada61-f157-43fb-b557-733a4dc69d35"
+    ],
+    "tint": [
+      0.52,
+      0.36,
+      0.2,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/d5d0f7b0d0e8c354.vmdl",
+    "box": [
+      -11.0234375,
+      -22.440918,
+      -50.3938,
+      56.618164,
+      -7.08667,
+      33.205322
+    ],
+    "objects": [
+      "e6d55726-793b-41d0-bea1-9c11d2e8fbbd"
+    ],
+    "tint": [
+      0.3,
+      0.07,
+      0.045,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/8a11095d4fc1d204.vmdl",
+    "box": [
+      -829.5283,
+      -443.70068,
+      -1.338623,
+      861.02344,
+      384.64575,
+      -1.1022949
+    ],
+    "objects": [
+      "ef4f6277-2c4e-4f3a-a471-aa23f67101c7"
+    ],
+    "tint": [
+      1,
+      0.97,
+      0.9,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/de7461785767eaa4.vmdl",
+    "box": [
+      -826.96875,
+      -433.26758,
+      0,
+      858.46387,
+      374.21265,
+      13.779541
+    ],
+    "objects": [
+      "8cd0624f-3ccd-4f53-9ca8-eac902eee7ff"
+    ],
+    "tint": [
+      0.03,
+      0.03,
+      0.03,
+      1
+    ],
+    "solid": false,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/ee3a931f3dc5c1e4.vmdl",
+    "box": [
+      -947.6377,
+      -561.81104,
+      -17.08667,
+      888.583,
+      601.18115,
+      -16.850464
+    ],
+    "objects": [
+      "aad4ced8-1cd2-438a-aad7-c146b7e12237"
+    ],
+    "tint": [
+      1,
+      0.97,
+      0.9,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/e0b07145b612f1fc.vmdl",
+    "box": [
+      -704.7246,
+      -1098.4253,
+      19.685059,
+      1255.9053,
+      271.65356,
+      19.685059
+    ],
+    "objects": [
+      "16a144e1-4335-44da-b7fc-93d694bb5773"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/37ade86117710e5d.vmdl",
+    "box": [
+      -940.94434,
+      -637.7954,
+      -31.496094,
+      629.9209,
+      427.16528,
+      133.85815
+    ],
+    "objects": [
+      "3ae2052a-84e9-4f02-b85e-a3889dbe6c07"
+    ],
+    "tint": [
+      0.86,
+      0.85,
+      0.82,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/709ee91293d77434.vmdl",
+    "box": [
+      -4.7246094,
+      -12.598389,
+      -142.91345,
+      44.094727,
+      12.598389,
+      180.31494
+    ],
+    "objects": [
+      "26437569-ed16-4016-a6f1-b447b2d1b7c6"
+    ],
+    "tint": [
+      0.8,
+      0.81,
+      0.83,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/f5ca4ca406417b54.vmdl",
+    "box": [
+      -212.2041,
+      -116.5354,
+      16.141724,
+      212.2041,
+      124.40918,
+      17.125854
+    ],
+    "objects": [
+      "63ef6b88-a707-4284-87b1-f58f2c9f3a2d"
+    ],
+    "tint": [
+      0.74,
+      0.62,
+      0.46,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/d6db1de0614fd414.vmdl",
+    "box": [
+      -191.57422,
+      -124.01587,
+      -23.149658,
+      370.86523,
+      131.88965,
+      40.60608
+    ],
+    "objects": [
+      "1e8bbcdd-d080-45f0-addb-2195b4893a63"
+    ],
+    "tint": [
+      0.95,
+      0.94,
+      0.9,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/c7e9b31b94854564.vmdl",
+    "box": [
+      -326.77148,
+      -144.88184,
+      17.716553,
+      267.71582,
+      137.00806,
+      19.606323
+    ],
+    "objects": [
+      "38528fe8-35a3-4bb6-8d45-054014831ead"
+    ],
+    "tint": [
+      1,
+      0.97,
+      0.9,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/b3492ccfbcd49ce2.vmdl",
+    "box": [
+      -377.95312,
+      -216.5354,
+      -72.834595,
+      314.96094,
+      472.44092,
+      61.02356
+    ],
+    "objects": [
+      "9ed073b5-232d-4f80-973f-6e8f7e8de1d6",
+      "548bbc89-0165-4c55-95ec-96eb3404f70f"
+    ],
+    "tint": [
+      0.72,
+      0.78,
+      0.74,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/9af8de6fc2047078.vmdl",
+    "box": [
+      -850.39355,
+      -401.9685,
+      -70.86609,
+      1043.3066,
+      614.1731,
+      168.42517
+    ],
+    "objects": [
+      "bf7886ba-da5a-4d12-a1c4-eb9fece60874"
+    ],
+    "tint": [
+      0.035,
+      0.07,
+      0.16,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/03b3ec4b48097fee.vmdl",
+    "box": [
+      -886.71094,
+      -363.28735,
+      -84.01709,
+      698.4414,
+      271.26,
+      112.716675
+    ],
+    "objects": [
+      "ba87abc1-4f4c-413c-ab35-a2d87f5dee3c"
+    ],
+    "tint": [
+      0.72,
+      0.5,
+      0.14,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/96e95748e68d6b34.vmdl",
+    "box": [
+      -393.70117,
+      -507.87402,
+      -15.748047,
+      980.31445,
+      862.20483,
+      -15.748047
+    ],
+    "objects": [
+      "9f869995-35a6-4af2-a765-d0ca8e871bf2"
+    ],
+    "tint": [
+      0.13,
+      0.2,
+      0.3,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/1afddf421f8f39d4.vmdl",
+    "box": [
+      -36.614258,
+      5.5117188,
+      -19.685059,
+      48.42578,
+      5.9055176,
+      6.2993164
+    ],
+    "objects": [
+      "b495eaa6-36af-467c-aab3-6aee4f080349"
+    ],
+    "tint": [
+      1,
+      0.07,
+      0.03,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/96e908d10d6e0071.vmdl",
+    "box": [
+      -901.5742,
+      -744.0945,
+      -299.21265,
+      1059.0547,
+      625.9844,
+      53.543213
+    ],
+    "objects": [
+      "266abbb2-a80a-4178-9b40-abee82b20fc8",
+      "9f4d4cdc-6991-4be6-858d-0931a43de8a2"
+    ],
+    "tint": [
+      0.86,
+      0.85,
+      0.82,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/0b1ea6303b9c49a3.vmdl",
+    "box": [
+      -980.31445,
+      -311.02368,
+      7.8740234,
+      980.31445,
+      1059.0552,
+      7.8740234
+    ],
+    "objects": [
+      "d3f537af-6eae-4601-ab0b-a85726157690"
+    ],
+    "tint": [
+      0.24,
+      0.27,
+      0.27,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/37d0ba57e0d76248.vmdl",
+    "box": [
+      -574.8037,
+      -687.0078,
+      -31.496094,
+      920.0781,
+      259.84253,
+      53.14966
+    ],
+    "objects": [
+      "11a272a0-ef63-49ac-92d5-b5dc2f2d8df5"
+    ],
+    "tint": [
+      0.045,
+      0.045,
+      0.05,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/823cc5951a0c65bc.vmdl",
+    "box": [
+      -858.2676,
+      -1055.1182,
+      -172.44092,
+      712.59863,
+      307.08667,
+      59.055176
+    ],
+    "objects": [
+      "0443b045-d94e-4a64-ae43-9b2791ae752d"
+    ],
+    "tint": [
+      0.86,
+      0.85,
+      0.82,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/8e4073e95cd03274.vmdl",
+    "box": [
+      -347.24414,
+      -927.9529,
+      -26.771606,
+      798.4248,
+      416.14172,
+      60.196167
+    ],
+    "objects": [
+      "bf1dea43-ee79-42f0-a648-c827524f3e16"
+    ],
+    "tint": [
+      0.62,
+      0.47,
+      0.3,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/46ee76482d958708.vmdl",
+    "box": [
+      -14.173828,
+      -119.68506,
+      0,
+      -5.5126953,
+      78.74011,
+      7.8740234
+    ],
+    "objects": [
+      "7f63d0bc-b9e3-4205-aae3-cff705bd4d6b"
+    ],
+    "tint": [
+      0.06,
+      0.13,
+      0.1,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/5d4e6f74426699f4.vmdl",
+    "box": [
+      -381.4961,
+      -313.38574,
+      -31.496094,
+      850.39355,
+      732.28357,
+      13.779663
+    ],
+    "objects": [
+      "7e7ccd2b-1842-48f0-979b-03fa0f4d6901"
+    ],
+    "tint": [
+      0.74,
+      0.62,
+      0.46,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/fc70afd4cd327d94.vmdl",
+    "box": [
+      -185.04004,
+      -112.99219,
+      7.8740234,
+      64.95996,
+      92.51965,
+      70.86609
+    ],
+    "objects": [
+      "a7422e27-8b1e-49ea-894d-6369450c4c9d"
+    ],
+    "tint": [
+      0.55,
+      0.64,
+      0.52,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/d4c6b0c2b4f14060.vmdl",
+    "box": [
+      -1244.0947,
+      -350.3938,
+      -55.118164,
+      583.0703,
+      212.59839,
+      27.952759
+    ],
+    "objects": [
+      "26692fbf-6d31-4395-91ee-7890c26d0760"
+    ],
+    "tint": [
+      0.035,
+      0.07,
+      0.16,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/3d84a0267a4a3594.vmdl",
+    "box": [
+      5.551758,
+      -15.827393,
+      -7.92395,
+      5.8671875,
+      86.67627,
+      27.703735
+    ],
+    "objects": [
+      "31ab30a6-ddb6-4770-956c-c1e2350972e9"
+    ],
+    "tint": [
+      1,
+      0.07,
+      0.03,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/5b1b8fcc3f870894.vmdl",
+    "box": [
+      -299.2129,
+      -76.771484,
+      -15.748047,
+      297.24512,
+      73.22827,
+      66.92908
+    ],
+    "objects": [
+      "0ef4ebd4-df24-4ea2-b20c-c0102785c885"
+    ],
+    "tint": [
+      0.36,
+      0.39,
+      0.41,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/327d0292c67b2614.vmdl",
+    "box": [
+      -22.441406,
+      -32.752686,
+      -50.3938,
+      -7.0859375,
+      34.645508,
+      36.03418
+    ],
+    "objects": [
+      "38d7d5c6-fd8b-40ec-befc-c4c6c0ed9aca"
+    ],
+    "tint": [
+      0.62,
+      0.47,
+      0.3,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/e0116b114fc14814.vmdl",
+    "box": [
+      -633.8584,
+      -251.9685,
+      -33.464478,
+      547.24414,
+      1023.6221,
+      261.8109
+    ],
+    "objects": [
+      "a15c5e5f-3396-40e9-b380-58f63d83b9a9"
+    ],
+    "tint": [
+      0.5,
+      0.53,
+      0.56,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/e11941bee45e63cc.vmdl",
+    "box": [
+      -553.54297,
+      -119.48828,
+      -55.118164,
+      868.5039,
+      41.7323,
+      555.1179
+    ],
+    "objects": [
+      "8a421b3f-ddd4-485f-8ff8-f62a04834f9a"
+    ],
+    "tint": [
+      0.42,
+      0.43,
+      0.43,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/36db179eb527a6c4.vmdl",
+    "box": [
+      -2.3623047,
+      -2.3623047,
+      3.9370117,
+      2.3623047,
+      2.3623047,
+      9.842529
+    ],
+    "objects": [
+      "21e87ed4-e5a5-4177-8389-31a921eb7132"
+    ],
+    "tint": [
+      1,
+      0.07,
+      0.03,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/809bb35871635ff5.vmdl",
+    "box": [
+      -531.4961,
+      7.8740234,
+      -14.567139,
+      516.53613,
+      31.496094,
+      -14.567139
+    ],
+    "objects": [
+      "253b1ffb-7b4f-4b06-a370-1f83c1de4ab6"
+    ],
+    "tint": [
+      0.62,
+      0.61,
+      0.58,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/5b871d3727f6875b.vmdl",
+    "box": [
+      -1220.4727,
+      -1870.0789,
+      3.9368896,
+      1751.9688,
+      1318.8977,
+      173.2284
+    ],
+    "objects": [
+      "428c6e24-0a26-4e0d-9737-1ba8f83b5990"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/22994b693e0584c8.vmdl",
+    "box": [
+      -1795.2754,
+      -336.61426,
+      5.590454,
+      1375.9844,
+      1535.4331,
+      5.590454
+    ],
+    "objects": [
+      "a4e90997-7c76-4d46-bb78-170e37a5fe56"
+    ],
+    "tint": [
+      0.62,
+      0.61,
+      0.58,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/2cae6ade690183b4.vmdl",
+    "box": [
+      -59.054688,
+      0,
+      -7.8740234,
+      82.677734,
+      5.9055176,
+      11.811035
+    ],
+    "objects": [
+      "3a30b5b9-b0c6-44c1-83ca-252876c1488f"
+    ],
+    "tint": [
+      0.62,
+      0.61,
+      0.58,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/a77ec98b8ff21ad8.vmdl",
+    "box": [
+      -1866.9277,
+      -2107.087,
+      -19.685059,
+      1126.7715,
+      1036.2203,
+      196.85046
+    ],
+    "objects": [
+      "bbdb7874-005b-42f6-b7be-836549595e33"
+    ],
+    "tint": [
+      0.92,
+      0.86,
+      0.8,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/db68be6a23313134.vmdl",
+    "box": [
+      -177.16504,
+      -314.9607,
+      -94.48828,
+      216.53516,
+      133.85828,
+      118.11023
+    ],
+    "objects": [
+      "e02e7d70-7626-46e9-a495-b14911a4c2c6"
+    ],
+    "tint": [
+      0.93,
+      0.9,
+      0.82,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/d3fc63b98e7bacd4.vmdl",
+    "box": [
+      -213.38672,
+      -70.86609,
+      -15.748047,
+      174.0166,
+      47.24414,
+      15.748047
+    ],
+    "objects": [
+      "6168ac08-bd62-4d75-85c1-14da869ae842"
+    ],
+    "tint": [
+      0.13,
+      0.11,
+      0.09,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/32f82ae7cfa16324.vmdl",
+    "box": [
+      -171.49512,
+      -68.70068,
+      -13.582764,
+      210.86523,
+      45.078735,
+      13.582764
+    ],
+    "objects": [
+      "3670da42-405e-4658-9520-e873911bf6a2"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "Off",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/8f84b86daab0f96c.vmdl",
+    "box": [
+      -1868.8984,
+      -1990.945,
+      -137.79529,
+      1128.7402,
+      1156.2991,
+      82.677246
+    ],
+    "objects": [
+      "dbd160ee-2fb8-42a3-828d-7de9043814f4"
+    ],
+    "tint": [
+      0.8,
+      0.76,
+      0.68,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/586630c48c269312.vmdl",
+    "box": [
+      -15.748047,
+      0,
+      6.2991943,
+      370.07812,
+      456.693,
+      6.2991943
+    ],
+    "objects": [
+      "474e0a2e-421f-4c4b-83b1-eab3e137000e"
+    ],
+    "tint": [
+      0.72,
+      0.71,
+      0.68,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/e1a40f3773345659.vmdl",
+    "box": [
+      -15.748047,
+      -433.07092,
+      11.811157,
+      370.07812,
+      11.811157,
+      11.811157
+    ],
+    "objects": [
+      "b8ccda7b-1dee-4ace-9b73-31d52d65fdb2"
+    ],
+    "tint": [
+      0.86,
+      0.85,
+      0.82,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/40fb6107f2743e1c.vmdl",
+    "box": [
+      -244.09473,
+      -251.96863,
+      -114.96069,
+      366.1416,
+      1403.1495,
+      50
+    ],
+    "objects": [
+      "00a18fb8-f8a7-4f55-8859-3214322eaf8f"
+    ],
+    "tint": [
+      0.36,
+      0.39,
+      0.41,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/75b734a78ab85056.vmdl",
+    "box": [
+      -729.1338,
+      -158.2677,
+      -192.51965,
+      142.51953,
+      175.98425,
+      170.86609
+    ],
+    "objects": [
+      "873735bf-c57a-4103-99d2-66dbe0a9a2e5"
+    ],
+    "tint": [
+      0.8,
+      0.81,
+      0.83,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/7f5fca7365cdecfc.vmdl",
+    "box": [
+      -115.35449,
+      -385.82678,
+      2.3623047,
+      138.97656,
+      34.645874,
+      47.637817
+    ],
+    "objects": [
+      "43c617e2-af35-4b43-b41b-74e2ea39a5a3"
+    ],
+    "tint": [
+      0.85,
+      0.55,
+      0.06,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/4c8e177305bbc564.vmdl",
+    "box": [
+      -1177.166,
+      -187.79529,
+      -5.2755127,
+      681.1035,
+      1280.315,
+      87.79529
+    ],
+    "objects": [
+      "10db7616-81f3-4888-b2bf-8f5f568fef25"
+    ],
+    "tint": [
+      1,
+      0.97,
+      0.9,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/c19cc71836aa68d4.vmdl",
+    "box": [
+      -201.57422,
+      -26.771599,
+      -35.433105,
+      170.0791,
+      -11.811081,
+      21.653564
+    ],
+    "objects": [
+      "b42cdb89-bdc4-4f21-8ae8-3637401feb8e"
+    ],
+    "tint": [
+      0.07,
+      0.075,
+      0.08,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/14f947b7553604a3.vmdl",
+    "box": [
+      -1844.4893,
+      -503.937,
+      4.251831,
+      1062.9922,
+      771.6535,
+      4.251831
+    ],
+    "objects": [
+      "c6a7d6cc-8221-477f-b3a9-a97294294eb3"
+    ],
+    "tint": [
+      0.92,
+      0.92,
+      0.88,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/9940237580a7c43c.vmdl",
+    "box": [
+      -1464.5674,
+      -572.8347,
+      -16.9292,
+      417.32324,
+      531.1023,
+      171.65356
+    ],
+    "objects": [
+      "da34026c-3fd8-4fab-810b-f8b504fe0d1d"
+    ],
+    "tint": [
+      0.045,
+      0.045,
+      0.05,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/44c754908750d714.vmdl",
+    "box": [
+      -997.6377,
+      -501.57483,
+      -14.960693,
+      227.16504,
+      530.3149,
+      5.118042
+    ],
+    "objects": [
+      "2ed5b9fc-d26e-447d-880d-62d4728dbeaa"
+    ],
+    "tint": [
+      1,
+      0.07,
+      0.03,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/529e7ab7f8fed714.vmdl",
+    "box": [
+      -1021.25977,
+      -477.95276,
+      -14.960693,
+      227.16504,
+      530.3149,
+      5.118042
+    ],
+    "objects": [
+      "0ed5afe3-1bcd-4000-80e2-0c88ac40ad56"
+    ],
+    "tint": [
+      0.05,
+      0.2,
+      1,
+      1
+    ],
+    "solid": false,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/e6dc706b0f89ac5c.vmdl",
+    "box": [
+      -957.99805,
+      -533.071,
+      -74.80322,
+      934.376,
+      533.0709,
+      169.29126
+    ],
+    "objects": [
+      "59d324fd-4211-4a35-aba2-3ed73d1e03cc"
+    ],
+    "tint": [
+      0.42,
+      0.43,
+      0.43,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/3199f0858f46a264.vmdl",
+    "box": [
+      -21.65332,
+      -114.82617,
+      -29.527588,
+      57.086914,
+      116.168945,
+      37.40149
+    ],
+    "objects": [
+      "d14788b1-f3de-49ac-9b86-b2a7d5eeae57"
+    ],
+    "tint": [
+      0.03,
+      0.08,
+      0.26,
+      1
+    ],
+    "solid": false,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/384ecdebd952963c.vmdl",
+    "box": [
+      -21.65332,
+      -3.5236816,
+      -29.527588,
+      57.086914,
+      7.270874,
+      37.40149
+    ],
+    "objects": [
+      "06e3b49e-b849-4540-8795-1a161662b923"
+    ],
+    "tint": [
+      0.45,
+      0.05,
+      0.05,
+      1
+    ],
+    "solid": false,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/76ac32d54c69c714.vmdl",
+    "box": [
+      0,
+      -23.621948,
+      3.9368896,
+      23.621094,
+      55.118164,
+      59.055176
+    ],
+    "objects": [
+      "f8d6d95f-f42f-4201-a4f6-7e59bb21e95e"
+    ],
+    "tint": [
+      0.86,
+      0.8,
+      0.72,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/ca5defe80e9d75f4.vmdl",
+    "box": [
+      -15.749023,
+      -17.716553,
+      -19.685059,
+      -14.9609375,
+      49.212646,
+      13.779419
+    ],
+    "objects": [
+      "7796f86d-f67b-49c9-ab9d-4efb0e097eb6"
+    ],
+    "tint": [
+      0.035,
+      0.07,
+      0.16,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/5df9f135cd79b7a9.vmdl",
+    "box": [
+      -492.125,
+      -519.68506,
+      -98.42517,
+      559.05566,
+      531.49615,
+      200.78735
+    ],
+    "objects": [
+      "ef77f982-8d4d-4e22-a2d0-9195ace167b1"
+    ],
+    "tint": [
+      0.92,
+      0.86,
+      0.8,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/f9402b7e5d1f810b.vmdl",
+    "box": [
+      -484.25195,
+      -511.81104,
+      -137.79529,
+      551.18066,
+      523.6222,
+      125.98425
+    ],
+    "objects": [
+      "91b599a0-3563-4e02-acdb-3fb844d2059f"
+    ],
+    "tint": [
+      0.8,
+      0.76,
+      0.66,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/4b2b43cd73f2ea74.vmdl",
+    "box": [
+      -321.2578,
+      -545.6693,
+      -31.496094,
+      668.11035,
+      478.74026,
+      86.61426
+    ],
+    "objects": [
+      "031f1c0f-c05c-4b9d-8a8d-e35da4b4f5f0"
+    ],
+    "tint": [
+      0.13,
+      0.11,
+      0.09,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/9ecd860f0d2d15f4.vmdl",
+    "box": [
+      -358.1084,
+      -503.77954,
+      -29.330688,
+      626.5752,
+      515.59064,
+      84.44885
+    ],
+    "objects": [
+      "fc0c5ff8-8c27-4ce2-ae17-003b2ea30f14"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "Off",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/e225390d3392d314.vmdl",
+    "box": [
+      -455.11816,
+      -522.04724,
+      -137.79529,
+      600.7881,
+      533.8584,
+      166.5354
+    ],
+    "objects": [
+      "55e6f42c-873c-443b-8a5c-b1daf31837b5"
+    ],
+    "tint": [
+      0.8,
+      0.76,
+      0.68,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/3a6940caf5d10604.vmdl",
+    "box": [
+      -586.61426,
+      -359.0551,
+      -153.14954,
+      278.34668,
+      461.41727,
+      53.543335
+    ],
+    "objects": [
+      "a6064bf9-14cd-4283-9ac6-8d14acec1396"
+    ],
+    "tint": [
+      0.8,
+      0.81,
+      0.83,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/74ceb9093f8bafd3.vmdl",
+    "box": [
+      -1019.6846,
+      -229.52753,
+      2.3623047,
+      18.896484,
+      315.7479,
+      47.637817
+    ],
+    "objects": [
+      "08cafe6b-ee64-433c-9379-c1c276f1f874"
+    ],
+    "tint": [
+      0.85,
+      0.55,
+      0.06,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/9d895fabd45cc472.vmdl",
+    "box": [
+      -913.38574,
+      -311.02368,
+      -7.8740234,
+      157.48047,
+      716.53564,
+      6.2991943
+    ],
+    "objects": [
+      "f4e70d07-7957-4aee-b5a7-eed4fe3cf95c"
+    ],
+    "tint": [
+      0.72,
+      0.71,
+      0.68,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/6493249d404be259.vmdl",
+    "box": [
+      -7.875,
+      -1019.6851,
+      5.9055176,
+      1019.6846,
+      7.874196,
+      5.9055176
+    ],
+    "objects": [
+      "aa2b330b-d595-4824-9225-bdb92192fe0f"
+    ],
+    "tint": [
+      0.86,
+      0.85,
+      0.82,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/1632a583a0e9cfaf.vmdl",
+    "box": [
+      -7.875,
+      3.9369507,
+      7.8740234,
+      1019.6846,
+      1031.4962,
+      7.8740234
+    ],
+    "objects": [
+      "b63d396b-aa5e-424a-aa08-32d9edec58d8"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/4daa54e5501e3b94.vmdl",
+    "box": [
+      -588.583,
+      -655.51196,
+      -190.55115,
+      419.29102,
+      352.3624,
+      44.48828
+    ],
+    "objects": [
+      "9d6b68f5-3978-4c7a-bdaa-09f5ef74dcb6"
+    ],
+    "tint": [
+      0.36,
+      0.39,
+      0.41,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/200cbde60a531884.vmdl",
+    "box": [
+      -348.81836,
+      -397.24414,
+      11.02356,
+      348.81836,
+      420.8661,
+      11.889648
+    ],
+    "objects": [
+      "53c54008-0081-4500-9dd4-0c0147115c45"
+    ],
+    "tint": [
+      1,
+      0.97,
+      0.9,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/ceeffa6592a49b24.vmdl",
+    "box": [
+      -346.69336,
+      -393.937,
+      14.173218,
+      346.69336,
+      417.55902,
+      44.881836
+    ],
+    "objects": [
+      "9a16472d-978e-42e6-a384-6eb87bac8e21"
+    ],
+    "tint": [
+      0.03,
+      0.03,
+      0.03,
+      1
+    ],
+    "solid": false,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/bb7ecd250fecfad0.vmdl",
+    "box": [
+      9.448242,
+      -68.897644,
+      -72.44092,
+      22.046875,
+      68.89764,
+      67.322754
+    ],
+    "objects": [
+      "b70d21bb-cdcc-402e-b779-0f243bce043e"
+    ],
+    "tint": [
+      0.55,
+      0.05,
+      0.03,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/48552dec1ce0b968.vmdl",
+    "box": [
+      0.39257812,
+      -22.047241,
+      16.141724,
+      11.417969,
+      22.047241,
+      18.11023
+    ],
+    "objects": [
+      "7397febf-6027-4ea1-accc-a299c250668a"
+    ],
+    "tint": [
+      0.045,
+      0.045,
+      0.05,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/dacae5e5a02625f4.vmdl",
+    "box": [
+      1.1806641,
+      2.3621979,
+      18.11023,
+      10.629883,
+      21.259842,
+      21.653564
+    ],
+    "objects": [
+      "a1ed3601-e2d2-4f74-8a86-560705b82c9a"
+    ],
+    "tint": [
+      1,
+      0.07,
+      0.03,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/e5fe12c06e3525f4.vmdl",
+    "box": [
+      1.1806641,
+      -21.259842,
+      18.11023,
+      10.629883,
+      -2.3621979,
+      21.653564
+    ],
+    "objects": [
+      "a942202f-166d-4be7-b0ed-97720b49419b"
+    ],
+    "tint": [
+      0.05,
+      0.2,
+      1,
+      1
+    ],
+    "solid": false,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/015adda2f34987e4.vmdl",
+    "box": [
+      -62.992188,
+      -31.496002,
+      0,
+      102.362305,
+      -1.9684439,
+      3.1495361
+    ],
+    "objects": [
+      "e99d8706-3d3f-4625-a6a2-253edb507682"
+    ],
+    "tint": [
+      0.8,
+      0.66,
+      0.5,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/d43cd3c7f74c3b52.vmdl",
+    "box": [
+      -129.91992,
+      -236.22046,
+      -177.1654,
+      629.9209,
+      1059.0552,
+      181.1023
+    ],
+    "objects": [
+      "f7db330d-cdca-45b0-9741-a853262edcad"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/81822eec2b327f23.vmdl",
+    "box": [
+      -444.88184,
+      -354.3308,
+      -137.79529,
+      314.96094,
+      944.88184,
+      185.03943
+    ],
+    "objects": [
+      "c5c25f3c-26d6-4305-aed5-4748c06d688d"
+    ],
+    "tint": [
+      0.93,
+      0.9,
+      0.82,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/647f635f985b0137.vmdl",
+    "box": [
+      -720.47266,
+      -472.44092,
+      -137.79529,
+      39.370117,
+      826.7717,
+      220.47241
+    ],
+    "objects": [
+      "596ea56f-140f-4553-838b-025f6f9e7f8c"
+    ],
+    "tint": [
+      0.6,
+      0.5,
+      0.37,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/2fccb06637b44b34.vmdl",
+    "box": [
+      -298.4248,
+      -247.24414,
+      -192.91333,
+      466.9287,
+      440.94482,
+      72.83472
+    ],
+    "objects": [
+      "15b74645-4bd4-4f9b-a296-840bf45af85e"
+    ],
+    "tint": [
+      0.06,
+      0.13,
+      0.1,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/3037cfc7dbc9d214.vmdl",
+    "box": [
+      -358.99512,
+      -229.0747,
+      -33.5354,
+      386.55566,
+      423.0315,
+      31.299316
+    ],
+    "objects": [
+      "4c173309-0621-40e2-8eb5-2fa80871ef91"
+    ],
+    "tint": [
+      0.72,
+      0.69,
+      0.6,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/be44e07f94dc0f63.vmdl",
+    "box": [
+      -314.5664,
+      -224.01587,
+      -1.9685059,
+      420.8662,
+      425.19678,
+      72.83472
+    ],
+    "objects": [
+      "1c4ece0e-3a91-420b-97cd-c43abc31c90b"
+    ],
+    "tint": [
+      0.02,
+      0.022,
+      0.025,
+      1
+    ],
+    "solid": false,
+    "shadow": "On",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/293e786b1dfd7b22.vmdl",
+    "box": [
+      -241.10156,
+      -347.4016,
+      -133.85815,
+      504.56738,
+      909.4487,
+      110.03943
+    ],
+    "objects": [
+      "aec4b0f8-9848-4d5d-ba3a-fbbc1e7eb802"
+    ],
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "solid": true,
+    "shadow": "Off",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/d7a03a8d529d9ffc.vmdl",
+    "box": [
+      -187.00781,
+      -214.5669,
+      -87.00781,
+      592.9131,
+      514.17334,
+      119.68506
+    ],
+    "objects": [
+      "924553d0-0b14-474d-b3fe-a5f285300b9b"
+    ],
+    "tint": [
+      0.8,
+      0.76,
+      0.68,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/1fde71a2abbf68f4.vmdl",
+    "box": [
+      -566.9297,
+      -453.5432,
+      -129.92126,
+      199.80371,
+      787.4016,
+      161.81104
+    ],
+    "objects": [
+      "1843be3a-09aa-4027-8345-cbbbe9d75512"
+    ],
+    "tint": [
+      0.62,
+      0.61,
+      0.58,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/b0c2d8ba69bdb6d4.vmdl",
+    "box": [
+      -62.20508,
+      -226.37793,
+      -35.432983,
+      198.3584,
+      147.6377,
+      122.834595
+    ],
+    "objects": [
+      "f32cb615-1c8c-4552-a550-3de9989d677d"
+    ],
+    "tint": [
+      0.3,
+      0.07,
+      0.045,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/ffdd037bcc72cc01.vmdl",
+    "box": [
+      -283.46582,
+      -430.31494,
+      -66.9292,
+      468.5039,
+      389.76392,
+      15.748047
+    ],
+    "objects": [
+      "a96377e0-05f8-47e3-b585-2ebfeb549c89"
+    ],
+    "tint": [
+      0.86,
+      0.85,
+      0.82,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/b682b64d2512eacc.vmdl",
+    "box": [
+      -173.22852,
+      1.1813965,
+      -26.771606,
+      50.393555,
+      22.440918,
+      181.88977
+    ],
+    "objects": [
+      "6b045736-39a1-47ad-a26a-c60b14337409"
+    ],
+    "tint": [
+      0.045,
+      0.045,
+      0.05,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/f68a1ec0833a7734.vmdl",
+    "box": [
+      -331.3291,
+      -122.83447,
+      -51.18103,
+      151.70508,
+      167.32275,
+      138.97632
+    ],
+    "objects": [
+      "a5047dd1-9fc0-449b-8e60-1d71f77d0377"
+    ],
+    "tint": [
+      0.72,
+      0.5,
+      0.14,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/1d4cedc2456e6c83.vmdl",
+    "box": [
+      -401.57617,
+      -267.71655,
+      -33.464478,
+      350.39355,
+      39.370117,
+      110.236206
+    ],
+    "objects": [
+      "681b87c1-40c9-49ed-9d7d-0c9f392da17a"
+    ],
+    "tint": [
+      0.62,
+      0.7,
+      0.62,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/3e9defbafded8443.vmdl",
+    "box": [
+      -440.9463,
+      -225.19702,
+      -33.464478,
+      311.02344,
+      385.82666,
+      110.236206
+    ],
+    "objects": [
+      "4b303448-fac6-4792-93d4-3c4edc72c035"
+    ],
+    "tint": [
+      0.74,
+      0.62,
+      0.46,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/f008da870b507734.vmdl",
+    "box": [
+      -86.61426,
+      -77.04004,
+      -38.897583,
+      53.779297,
+      114.566895,
+      16.351196
+    ],
+    "objects": [
+      "239ff215-cf51-4b12-bba4-1c8c2be10d14"
+    ],
+    "tint": [
+      0.95,
+      0.94,
+      0.9,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/3acd77130bcab0c4.vmdl",
+    "box": [
+      -102.362305,
+      -403.14966,
+      -70.86609,
+      14.9609375,
+      177.16528,
+      41.3385
+    ],
+    "objects": [
+      "21f4744b-7b54-460c-afb8-bf8191a6dd99"
+    ],
+    "tint": [
+      0.8,
+      0.66,
+      0.5,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/c824f3f2fb4b95f4.vmdl",
+    "box": [
+      14.40918,
+      -47.243896,
+      -21.653564,
+      14.566406,
+      31.496094,
+      21.653564
+    ],
+    "objects": [
+      "a8a2cb62-f56e-4ec0-8c4b-99f48a424635"
+    ],
+    "tint": [
+      0.52,
+      0.36,
+      0.2,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/d67fe3de4310139c.vmdl",
+    "box": [
+      -340.15723,
+      -776.3779,
+      -112.20471,
+      475.19727,
+      474.40942,
+      154.72437
+    ],
+    "objects": [
+      "d493ed6a-20b3-4e0e-a60b-775c66481e8a"
+    ],
+    "tint": [
+      0.8,
+      0.81,
+      0.83,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/45ac493d048af494.vmdl",
+    "box": [
+      -329.52734,
+      -695.6692,
+      -50.551147,
+      313.7793,
+      424.01575,
+      13.858276
+    ],
+    "objects": [
+      "64b44c63-c584-493c-b642-b664160e4ea5"
+    ],
+    "tint": [
+      1,
+      0.97,
+      0.9,
+      1
+    ],
+    "solid": false,
+    "shadow": "Off",
+    "fixedInPlace": false
+  },
+  {
+    "model": "models/ironvale/downtown_police/478ff626ccd364ac.vmdl",
+    "box": [
+      -13.583008,
+      -153.54346,
+      -3.9368896,
+      -11.614258,
+      137.79517,
+      68.89758
+    ],
+    "objects": [
+      "d93694ee-f4fd-4b36-90fc-21698ec5629c"
+    ],
+    "tint": [
+      0.3,
+      0.34,
+      0.36,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/965f512a860ef554.vmdl",
+    "box": [
+      -163.38672,
+      -191.33862,
+      -31.496094,
+      318.89746,
+      181.49585,
+      59.52173
+    ],
+    "objects": [
+      "ca360420-4b46-4924-a617-0d644b47dc25"
+    ],
+    "tint": [
+      0.36,
+      0.39,
+      0.41,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/45a740066acc01f4.vmdl",
+    "box": [
+      -168.5039,
+      -184.25195,
+      -26.771606,
+      120.86621,
+      140.55103,
+      60.336914
+    ],
+    "objects": [
+      "d6f9a79a-ea25-4ea3-a834-14b8a712e617"
+    ],
+    "tint": [
+      0.62,
+      0.47,
+      0.3,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/98358248bc6702a7.vmdl",
+    "box": [
+      -129.91992,
+      -433.0708,
+      -98.42517,
+      629.9209,
+      157.48035,
+      188.97632
+    ],
+    "objects": [
+      "8b58cc28-fa26-4fc8-8a6d-fe3049c21502"
+    ],
+    "tint": [
+      0.8,
+      0.68,
+      0.5,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/86ce4c819cc8fdba.vmdl",
+    "box": [
+      -23.621094,
+      -314.9607,
+      -110.236206,
+      785.4336,
+      271.65356,
+      44.881836
+    ],
+    "objects": [
+      "8d1b12c7-a46a-466d-a2ad-1c434c8ce303"
+    ],
+    "tint": [
+      0.72,
+      0.71,
+      0.68,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/7680970c7158b1f4.vmdl",
+    "box": [
+      -14.958984,
+      -346.45654,
+      -15.748047,
+      -11.810547,
+      149.60632,
+      31.495972
+    ],
+    "objects": [
+      "d5b0f71a-a18b-4e42-b81b-765acb3db895"
+    ],
+    "tint": [
+      0.035,
+      0.07,
+      0.16,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/45b6ae8d1aca9adc.vmdl",
+    "box": [
+      12.598633,
+      -99.606445,
+      3.9371338,
+      18.896484,
+      115.35437,
+      49.212646
+    ],
+    "objects": [
+      "02aa7f80-e885-4003-9365-b9a895f184d6"
+    ],
+    "tint": [
+      0.85,
+      0.55,
+      0.06,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  },
+  {
+    "model": "models/ironvale/downtown_police/a5ce8297d5ecd2b8.vmdl",
+    "box": [
+      -80.31543,
+      -247.33276,
+      -114.64685,
+      11.112305,
+      455.51172,
+      232.28357
+    ],
+    "objects": [
+      "21430a6a-a7a3-45ab-a531-bc81ec3e444f"
+    ],
+    "tint": [
+      0.42,
+      0.43,
+      0.43,
+      1
+    ],
+    "solid": true,
+    "shadow": "On",
+    "fixedInPlace": true
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "guid": "fd5248fe-c0b5-4d91-b56e-ab0c86fb95c6",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ef 6900C 5F 38E 62D 4",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ef6900c5f38e62d4",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.onewaysign#442030"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

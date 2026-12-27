@@ -1,0 +1,151 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "PhysicsShapeList"
+				children = 
+				[
+					{
+						_class = "PhysicsMeshFromRender"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					{
+						_class = "RenderPrimitiveMesh"
+						physics_hint = "Mesh"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 16
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ -110.3125, -58.5625, -53.149658 ],
+											[ 280.550781, -193.146484, -53.149658 ],
+											[ 395.910156, 141.876953, -53.149658 ],
+											[ 5.046875, 276.462891, -53.149658 ],
+											[ 280.550781, -193.146484, -53.149658 ],
+											[ 522.515625, -276.462891, -53.149658 ],
+											[ 637.871094, 58.5625, -53.149658 ],
+											[ 395.910156, 141.876953, -53.149658 ],
+											[ 5.046875, 276.462891, 83.4646 ],
+											[ 637.871094, 58.5625, 83.4646 ],
+											[ 522.515625, -276.462891, 83.4646 ],
+											[ -110.3125, -58.5625, 83.4646 ],
+											[ -110.3125, -58.5625, 87.401611 ],
+											[ 522.515625, -276.462891, 87.401611 ],
+											[ 637.871094, 58.5625, 92.125977 ],
+											[ 5.046875, 276.462891, 92.125977 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 16
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ -0.0, 0.0, -1.0 ],
+											[ -0.0, 0.0, -1.0 ],
+											[ -0.0, 0.0, -1.0 ],
+											[ -0.0, 0.0, -1.0 ],
+											[ -0.004341, -0.012606, 0.999911 ],
+											[ -0.004341, -0.012606, 0.999911 ],
+											[ -0.004341, -0.012606, 0.999911 ],
+											[ -0.004341, -0.012606, 0.999911 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ -3.541667, 1.875 ],
+											[ 0.833333, 1.875 ],
+											[ 0.833333, -1.875 ],
+											[ -3.541667, -1.875 ],
+											[ 0.625, 1.40625 ],
+											[ 2.65625, 1.40625 ],
+											[ 2.65625, -1.40625 ],
+											[ 0.625, -1.40625 ],
+											[ -2.65625, -1.40625 ],
+											[ 2.65625, -1.40625 ],
+											[ 2.65625, 1.40625 ],
+											[ -2.65625, 1.40625 ],
+											[ -2.614419, 1.384104 ],
+											[ 2.614419, 1.384104 ],
+											[ 2.614419, -1.384104 ],
+											[ -2.614419, -1.384104 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/sbox/floor/tile_c.vmat",
+								"materials/concrete/floor/floor_concrete_a.vmat",
+								"materials/sbox/wall/concrete_rough_a.vmat",
+								"materials/sbox/roof/roof_bitumen_panels.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+								{
+									group_index = 1
+									vertices = [ 4, 5, 6, 7 ]
+								},
+								{
+									group_index = 2
+									vertices = [ 8, 9, 10, 11 ]
+								},
+								{
+									group_index = 3
+									vertices = [ 12, 13, 14, 15 ]
+								},
+							]
+						}
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}
