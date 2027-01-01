@@ -1,0 +1,32 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "7Cd 70D 0F 200Ba 4Ac",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "7cd70d0f200ba4ac",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.plasterbark#441255",
+        "facepunch.wood_trim_painted#441400",
+        "facepunch.metal_trim_painted_01#441359"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  },
+  "guid": "15864f1a-ccc7-45e3-9c28-344bf36af0ec"
+}

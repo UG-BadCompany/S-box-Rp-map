@@ -1,0 +1,30 @@
+{
+  "guid": "f17af0c7-013b-4d06-b0c5-df899fb4677b",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Oak Tree Plaza Round",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "oak_tree_plaza_round",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.oak_tree_3#447757"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

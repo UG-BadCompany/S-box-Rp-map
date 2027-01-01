@@ -1,0 +1,30 @@
+{
+  "guid": "555dabfb-4195-4ce6-8310-fc1e1c4c23fc",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Aea 32D 04C 22Ced 42",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "aea32d04c22ced42",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floortilec#440991"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "guid": "b1700a60-15ed-49a4-bd1a-2c2c10d06ee5",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ore Heap Wide",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ore_heap_wide",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.cliff_rock_b#440778",
+        "facepunch.cliff_rock_a#440776"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

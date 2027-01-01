@@ -1,0 +1,30 @@
+{
+  "guid": "e99d6a31-9a60-4284-8b23-5cd25f103b98",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "A 53F 220D 8663Cb 94",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "a53f220d8663cb94",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wooden_door_01a#442138"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

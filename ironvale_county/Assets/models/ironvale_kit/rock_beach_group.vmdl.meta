@@ -1,0 +1,30 @@
+{
+  "guid": "c0968dc1-3cc6-46c3-a658-33cd486ded25",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Rock Beach Group",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "rock_beach_group",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.cliff_rock_c#440779"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

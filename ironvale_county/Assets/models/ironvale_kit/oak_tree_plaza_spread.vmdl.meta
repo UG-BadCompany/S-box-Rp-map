@@ -1,0 +1,30 @@
+{
+  "guid": "b35e531f-20a2-4c0c-aa10-0e0798c885ac",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Oak Tree Plaza Spread",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "oak_tree_plaza_spread",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.oak_tree_3#447757"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "guid": "e55f1a6c-ce58-431f-b422-bb13f61e77ee",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "1Be 41711Bb 0871Fa",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "1be41711bb0871fa",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.concretebare01blenddirt#440810",
+        "facepunch.floor_concrete_a#440794",
+        "facepunch.concrete_trim_02#441342",
+        "facepunch.concrete_pol_01#440788",
+        "facepunch.steel_diamond_plate_blend_a#440984"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

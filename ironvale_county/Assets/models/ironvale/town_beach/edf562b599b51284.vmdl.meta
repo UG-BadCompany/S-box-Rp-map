@@ -1,0 +1,30 @@
+{
+  "guid": "6b929ef8-4171-4e0a-b70f-e8f0f51128c6",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Edf 562B 599B 51284",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "edf562b599b51284",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_trim_weathered_blend_01#441407"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

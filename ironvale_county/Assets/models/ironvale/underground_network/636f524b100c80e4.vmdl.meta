@@ -1,0 +1,32 @@
+{
+  "guid": "09bd2a9c-6d46-4199-91ce-466bb23981f6",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "636F 524B 100C 80E 4",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "636f524b100c80e4",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_concrete_a#440794",
+        "facepunch.concrete_trim_02#441342",
+        "facepunch.constructionzonesign#442019"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

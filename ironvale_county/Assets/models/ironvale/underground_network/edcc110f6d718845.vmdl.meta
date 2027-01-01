@@ -1,0 +1,35 @@
+{
+  "guid": "4ee77282-b40e-4270-8ead-6598c1a89e4a",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Edcc 110F 6D 718845",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "edcc110f6d718845",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wall_brick_older_bottom_dirt#441071",
+        "facepunch.wall_brick_e#441052",
+        "facepunch.stonebricktile01dirty#441281",
+        "facepunch.floor_concrete_a#440794",
+        "facepunch.concrete_c_damaged_hs#441172",
+        "facepunch.concrete_pol_01#440788"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

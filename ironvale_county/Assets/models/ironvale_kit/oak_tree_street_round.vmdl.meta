@@ -1,0 +1,30 @@
+{
+  "guid": "85dd52f0-5e70-4696-9f62-3d176ef3f28b",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Oak Tree Street Round",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "oak_tree_street_round",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.oak_tree_3#447757"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "guid": "9ae7903b-48ef-4cbe-bfcd-010b01754fb9",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Oak Tree Street Oval",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "oak_tree_street_oval",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.oak_tree_3#447757"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

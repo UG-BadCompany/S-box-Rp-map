@@ -1,0 +1,30 @@
+{
+  "guid": "06a7a749-d662-4991-8c73-c24aaebae01d",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Dcf 720A 9E 7Fe 761E",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "dcf720a9e7fe761e",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_dirt_a#440953"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

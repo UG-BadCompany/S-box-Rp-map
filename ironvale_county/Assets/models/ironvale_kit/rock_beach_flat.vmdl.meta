@@ -1,0 +1,30 @@
+{
+  "guid": "ea60459c-22f9-4b9f-9f33-677ef664efe5",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Rock Beach Flat",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "rock_beach_flat",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.cliff_rock_c#440779"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

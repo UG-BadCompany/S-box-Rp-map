@@ -1,0 +1,30 @@
+{
+  "guid": "56c25df4-39ed-4363-ad63-350c45a54e81",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Oak Tree Street Vase",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "oak_tree_street_vase",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.oak_tree_3#447757"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "guid": "7d1ecc87-061f-408a-9d05-a096d6d46b59",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ede 3Ac 625E 9F 8300",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ede3ac625e9f8300",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.constructionzonesign#442019"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

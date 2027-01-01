@@ -1,0 +1,32 @@
+{
+  "guid": "4edf9453-0a73-4b7d-ba1d-eec191aebba0",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "C 60651Beee 75A 8E 4",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "c60651beee75a8e4",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_concrete_a#440794",
+        "facepunch.concrete_trim_02#441342",
+        "facepunch.constructionzonesign#442019"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

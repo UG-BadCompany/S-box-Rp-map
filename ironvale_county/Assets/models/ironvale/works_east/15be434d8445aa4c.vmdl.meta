@@ -1,0 +1,30 @@
+{
+  "guid": "cc41d601-8934-457f-982e-b2776469946e",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "15Be 434D 8445Aa 4C",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "15be434d8445aa4c",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_painted_c#441002"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

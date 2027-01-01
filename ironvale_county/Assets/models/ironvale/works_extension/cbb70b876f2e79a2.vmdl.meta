@@ -1,0 +1,30 @@
+{
+  "guid": "71a0917d-14e9-4fe7-aef7-2e1c536410cb",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Cbb 70B 876F 2E 79A 2",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "cbb70b876f2e79a2",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_dirt_a#440953"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

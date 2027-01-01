@@ -1,0 +1,28 @@
+{
+  "guid": "f801aced-20f2-4008-a228-85f19fcdc90f",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Boulder Sharp",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "boulder_sharp",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

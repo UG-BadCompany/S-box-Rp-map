@@ -1,0 +1,30 @@
+{
+  "guid": "957a1e8c-9e82-421f-bf4b-300db038c0bf",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Fdda 7B 974A 562D 5C",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "fdda7b974a562d5c",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.constructionzonesign#442019"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

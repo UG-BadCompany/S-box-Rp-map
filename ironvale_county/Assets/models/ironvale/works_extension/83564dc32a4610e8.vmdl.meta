@@ -1,0 +1,32 @@
+{
+  "guid": "43480627-9482-4403-950d-29793da05702",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "83564Dc 32A 4610E 8",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "83564dc32a4610e8",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.decal_asphalt_crack_line#440830",
+        "facepunch.decal_stain_a#440872",
+        "facepunch.decal_tire_mark_a#440885"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

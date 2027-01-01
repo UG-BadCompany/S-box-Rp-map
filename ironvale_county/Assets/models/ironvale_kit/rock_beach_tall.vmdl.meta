@@ -1,0 +1,30 @@
+{
+  "guid": "be6a1860-b36e-421b-89c7-ec796e668ccc",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Rock Beach Tall",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "rock_beach_tall",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.cliff_rock_c#440779"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

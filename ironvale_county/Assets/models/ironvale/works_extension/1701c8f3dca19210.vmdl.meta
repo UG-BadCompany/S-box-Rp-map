@@ -1,0 +1,30 @@
+{
+  "guid": "f934b296-7c48-4771-9ae7-862019e5eb86",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "1701C 8F 3Dca 19210",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "1701c8f3dca19210",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_painted_c#441002"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

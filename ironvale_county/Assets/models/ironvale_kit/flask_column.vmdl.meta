@@ -1,0 +1,30 @@
+{
+  "guid": "a83b65ed-d08b-4f04-aa9b-d275d9bfa5c2",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Flask Column",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "flask_column",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.cliff_rock_a#440776"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

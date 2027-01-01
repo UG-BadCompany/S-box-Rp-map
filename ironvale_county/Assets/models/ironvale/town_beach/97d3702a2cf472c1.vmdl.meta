@@ -1,0 +1,30 @@
+{
+  "guid": "30e9f078-6ff6-4d05-bb25-fadcb8975d35",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "97D 3702A 2Cf 472C 1",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "97d3702a2cf472c1",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.cliff_rock_c#440779"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

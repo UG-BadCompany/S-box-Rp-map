@@ -1,0 +1,28 @@
+{
+  "guid": "a92c17de-57cb-4029-a577-6496ed8abdfa",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Boulder Big",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "boulder_big",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

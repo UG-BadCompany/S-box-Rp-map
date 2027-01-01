@@ -1,0 +1,31 @@
+{
+  "guid": "b14c6b90-6756-4501-aef3-9d37d9b2c7ca",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "F 365A 15Dbe 23Aba 5",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "f365a15dbe23aba5",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.concrete_trim_02#441342",
+        "facepunch.steel_diamond_plate_blend_a#440984"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

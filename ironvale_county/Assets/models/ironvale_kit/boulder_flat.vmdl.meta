@@ -1,0 +1,28 @@
+{
+  "guid": "ecb41bb6-81e5-413b-94bc-d7c4cbde9d73",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Boulder Flat",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "boulder_flat",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

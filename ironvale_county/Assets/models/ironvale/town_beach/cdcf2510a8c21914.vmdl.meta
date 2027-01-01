@@ -1,0 +1,30 @@
+{
+  "guid": "bd7cec97-18dc-4adc-a379-c75e0139a670",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Cdcf 2510A 8C 21914",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "cdcf2510a8c21914",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.plasterbark#441255"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}
