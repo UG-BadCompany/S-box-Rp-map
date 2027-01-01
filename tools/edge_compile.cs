@@ -1,0 +1,3 @@
+// Compiles what edge.cs has written, without waiting for the background build, and shows it. Repeat until everything is true.
+var o = new List<string>(); foreach ( var p in new[] { "materials/ironvale_living/water_far.vmat", "terrain/ironvale_sky.terrain", "terrain/ironvale_far.terrain", "scenes/ironvale_sky.scene" } ) { var a = Editor.AssetSystem.FindByPath( p ); bool was = a.IsCompiledAndUpToDate, now = was || a.Compile( false ); o.Add( $"{p}: up to date {was}, compiled {now}, now {a.IsCompiledAndUpToDate}" ); }
+return o;

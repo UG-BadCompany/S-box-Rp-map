@@ -1,0 +1,4505 @@
+{
+"aircon": {
+"front": 90,
+"kind": "wallpiece",
+"kit": false
+},
+"aircon_unit_large_wall": {
+"front": 90,
+"kind": "wallpiece",
+"kit": false
+},
+"aircon_unit_medium_wall": {
+"front": 90,
+"kind": "wall_piece"
+},
+"altar_table": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"arcade_ball_lane": {
+"front": 270,
+"kind": "machine",
+"kit": true
+},
+"arcade_prize": {
+"front": 270,
+"kind": "machine",
+"kit": true
+},
+"arcade_racer": {
+"front": 270,
+"kind": "machine",
+"kit": true
+},
+"arcade_upright": {
+"front": 270,
+"kind": "machine",
+"kit": true
+},
+"armchair_club": {
+"front": 270,
+"kind": "armchair",
+"kit": true
+},
+"armchair_lounge": {
+"front": 270,
+"kind": "armchair",
+"kit": true
+},
+"armchair_tub": {
+"front": 270,
+"kind": "armchair",
+"kit": true
+},
+"armchair_wing": {
+"front": 270,
+"kind": "armchair",
+"kit": true
+},
+"awning_camp": {
+"front": 270,
+"kind": "other"
+},
+"axe_felling": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"axe_stump": {
+"front": 270,
+"kind": "other"
+},
+"barrel_broken": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"barrel_half": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"barrel_oak": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"basin_cabinet": {
+"front": 270,
+"kind": "basin",
+"kit": true
+},
+"basin_pedestal": {
+"front": 270,
+"kind": "basin",
+"kit": true
+},
+"basket_towels": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"bathtub_01": {
+"front": 0,
+"kind": "bath",
+"kit": false
+},
+"bathtub_claw": {
+"front": 270,
+"kind": "bath",
+"kit": true
+},
+"bathtub_panel": {
+"front": 270,
+"kind": "bath",
+"kit": true
+},
+"bean_canes": {
+"front": 270,
+"kind": "other"
+},
+"bed_bunk": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"bed_camp": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"bed_divan_double": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"bed_divan_single": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"bed_frame_01": {
+"front": 0,
+"kind": "bed",
+"kit": false
+},
+"bed_gurney": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"bed_hospital": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"bed_iron_double": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"bed_iron_single": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"bed_log_double": {
+"front": 270,
+"kind": "other"
+},
+"bed_log_single": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"bed_panel_double": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"bed_panel_single": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"bed_plank": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"bed_sleigh_king": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"bed_upholstered_double": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"beech_hedge_40x32": {
+"front": 0,
+"kind": "plant",
+"kit": false
+},
+"beech_shrub_wide_small": {
+"front": 0,
+"kind": "plant",
+"kit": false
+},
+"beer_bottle": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"bench_changing": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"bench_curved": {
+"front": 270,
+"kind": "seat"
+},
+"bench_curved_stone": {
+"front": 270,
+"kind": "seat"
+},
+"bench_log_split": {
+"front": 270,
+"kind": "none"
+},
+"bench_log_whole": {
+"front": 270,
+"kind": "none"
+},
+"bench_park_cast": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"bench_plank": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"bench_plank_rustic": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"bench_potting": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"bench_shoes": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"bench_steel_wall": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"bench_stone_block": {
+"front": 270,
+"kind": "none"
+},
+"bench_table_01": {
+"front": null,
+"kind": "none"
+},
+"bench_timber_block": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"bench_timber_heavy": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"bench_waiting_beam": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"bench_waiting_beam_four": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"bench_waiting_timber": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"bentwood_chair": {
+"front": 0,
+"kind": "seat",
+"kit": false
+},
+"bentwood_chair_damaged": {
+"front": 0,
+"kind": "seat",
+"kit": false
+},
+"bicycle_cruiser": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"bicycle_road": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"bicycle_trail": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"bike_basket": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"bike_frame": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"bike_rack": {
+"front": null,
+"kind": "none"
+},
+"bin_basket": {
+"front": 270,
+"kind": "machine"
+},
+"bin_bearproof": {
+"front": 270,
+"kind": "machine"
+},
+"bin_hooded": {
+"front": 270,
+"kind": "machine"
+},
+"bin_slatted": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"bin_square": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"bin_wheelie": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"bird_bath": {
+"front": 270,
+"kind": "none"
+},
+"bird_of_paradise": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"blackbin": {
+"front": 90,
+"kind": "bin"
+},
+"blasting_box": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"board_cork": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"board_cork_wide": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"board_tools": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"board_tools_shadow": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"boat_cabin_cruiser": {
+"front": 270,
+"kind": "vehicle"
+},
+"boat_covered": {
+"front": 270,
+"kind": "vehicle"
+},
+"boat_cradle": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"boat_cruiser": {
+"front": 270,
+"kind": "vehicle"
+},
+"boat_dinghy_sail": {
+"front": 270,
+"kind": "vehicle"
+},
+"boat_dory": {
+"front": 90,
+"kind": "vehicle"
+},
+"boat_dory_cradle": {
+"front": 90,
+"kind": "vehicle"
+},
+"boat_fishing": {
+"front": 270,
+"kind": "vehicle"
+},
+"boat_hoist": {
+"front": 270,
+"kind": "vehicle"
+},
+"boat_jetski": {
+"front": 270,
+"kind": "vehicle"
+},
+"boat_kayak_rack": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"boat_launch_varnished": {
+"front": 270,
+"kind": "vehicle"
+},
+"boat_pedal": {
+"front": 270,
+"kind": "vehicle"
+},
+"boat_rowing_clinker": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"boat_skiff": {
+"front": 270,
+"kind": "vehicle"
+},
+"boat_sloop": {
+"front": 270,
+"kind": "vehicle"
+},
+"boat_tender": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"boat_trailer": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"boat_wreck": {
+"front": 270,
+"kind": "vehicle"
+},
+"boiler_shell": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"bollard_cast": {
+"front": 270,
+"kind": "none"
+},
+"bollard_guard": {
+"front": 270,
+"kind": "none"
+},
+"bollard_steel": {
+"front": 270,
+"kind": "none"
+},
+"bollard_stone": {
+"front": 270,
+"kind": "none"
+},
+"bollard_timber": {
+"front": 270,
+"kind": "none"
+},
+"book_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"bookcase_ladder": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"bookcase_low": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"bookcase_wide": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"books_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"books_02": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"books_03": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"booth_seat": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"booth_ticket": {
+"front": 270,
+"kind": "machine"
+},
+"bottles_bar_row": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"bottles_row": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"boulder_big": {
+"front": 270,
+"kind": "none"
+},
+"boulder_flat": {
+"front": 270,
+"kind": "none"
+},
+"boulder_sharp": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"box_buried": {
+"front": 270,
+"kind": "other"
+},
+"boxes_deposit": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"breathing_set": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"brick_chunk_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"brick_scatter_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"bucket_tin": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"bucket_wood": {
+"front": 270,
+"kind": "none"
+},
+"budleja": {
+"front": 0,
+"kind": "plant",
+"kit": false
+},
+"bunk_cell": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"bunk_cell_double": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"bus_shelter_arched": {
+"front": 270,
+"kind": "machine"
+},
+"bus_shelter_flat": {
+"front": 270,
+"kind": "machine"
+},
+"bus_stop_flag": {
+"front": 270,
+"kind": "sign"
+},
+"button_cinema": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"cabana_linen": {
+"front": 270,
+"kind": "other"
+},
+"cabinet_a3": {
+"front": 0,
+"kind": "cupboard",
+"kit": false
+},
+"cabinet_b": {
+"front": 0,
+"kind": "cupboard",
+"kit": false
+},
+"cabinet_bedside": {
+"front": 270,
+"kind": "nightstand",
+"kit": true
+},
+"cabinet_file_four": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"cabinet_file_lateral": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"cabinet_steel_doors": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"cabinet_tools": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"cabinet_transformer": {
+"front": 270,
+"kind": "machine"
+},
+"cabinet_utility_double": {
+"front": 270,
+"kind": "machine"
+},
+"cabinet_utility_slim": {
+"front": 270,
+"kind": "machine"
+},
+"cable_drum": {
+"front": 270,
+"kind": "none"
+},
+"cable_drum_steel": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"cable_floor_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"cable_reel": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"cafeteria_table": {
+"front": 0,
+"kind": "table",
+"kit": false
+},
+"cage_mine": {
+"front": 270,
+"kind": "other"
+},
+"cairn_small": {
+"front": 270,
+"kind": "none"
+},
+"cairn_tall": {
+"front": 270,
+"kind": "none"
+},
+"camp_cooler": {
+"front": 270,
+"kind": "other"
+},
+"camp_cooler_steel": {
+"front": 270,
+"kind": "other"
+},
+"can_long": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"canoe_outrigger": {
+"front": 90,
+"kind": "vehicle"
+},
+"canoe_stand": {
+"front": 270,
+"kind": "vehicle"
+},
+"car_door": {
+"front": 270,
+"kind": "other"
+},
+"car_parts": {
+"front": 270,
+"kind": "other"
+},
+"car_seat": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"cardboard_box": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"cardboard_box_02": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"cardboard_box_03": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"cardboard_carton_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"cardboard_carton_02": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"cart_hot_dog": {
+"front": 270,
+"kind": "machine"
+},
+"cart_ice_cream": {
+"front": 270,
+"kind": "machine"
+},
+"carwash_brushes": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"case_books_low": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"case_books_mixed": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"case_books_tall": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"cash_register": {
+"front": 270,
+"kind": "till",
+"kit": true
+},
+"cctv": {
+"front": 270,
+"kind": "wallpiece",
+"kit": false
+},
+"ceiling_aircon_a": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"ceilingfan_a": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"cement_mixer": {
+"front": null,
+"kind": "none"
+},
+"cereal_closed": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"chair_adirondack": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chair_beach_sling": {
+"front": 270,
+"kind": "seat"
+},
+"chair_bentwood": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chair_bistro": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chair_camp": {
+"front": 270,
+"kind": "seat"
+},
+"chair_ladder": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chair_ladderback": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chair_log": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chair_low_pair": {
+"front": 270,
+"kind": "seat"
+},
+"chair_office_manager": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chair_office_task": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chair_restaurant_hoop": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chair_rope_round": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chair_spindle": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chair_stack_ply": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chair_stack_shell": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chair_teak_dining": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chair_upholstered": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chair_visitor_cantilever": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chair_visitor_timber": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"chest_freezer": {
+"front": 0,
+"kind": "appliance",
+"kit": false
+},
+"chest_gold": {
+"front": 270,
+"kind": "other"
+},
+"chest_iron": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"chest_plank": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"chopping_board_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"clip_sign_01": {
+"front": 90,
+"kind": "wallpiece",
+"kit": false
+},
+"clock_01": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"clock_facade": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"clock_street": {
+"front": 270,
+"kind": "other"
+},
+"clothes_line": {
+"front": 270,
+"kind": "other"
+},
+"coat_stand": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"coffeetable_a": {
+"front": 0,
+"kind": "coffeetable",
+"kit": false
+},
+"cola_can": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"compressor_air": {
+"front": 270,
+"kind": "machine"
+},
+"computer_drive_unit": {
+"front": 0,
+"kind": "screen",
+"kit": false
+},
+"computer_keyboard": {
+"front": 0,
+"kind": "screen",
+"kit": false
+},
+"computer_monitor_01": {
+"front": 0,
+"kind": "screen",
+"kit": false
+},
+"cone_traffic": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"consumer_unit": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"cook_set": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"cook_tripod": {
+"front": 270,
+"kind": "other"
+},
+"cooker": {
+"front": 0,
+"kind": "cooker",
+"kit": false
+},
+"cooker_enamel": {
+"front": 270,
+"kind": "cooker",
+"kit": true
+},
+"cooker_range": {
+"front": 270,
+"kind": "cooker",
+"kit": true
+},
+"cooler_hard": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"cooler_wheeled": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"corrugated_wall_a_128": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"corrugated_wall_windowframe_a_128": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"couch_exam": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"crag_block": {
+"front": 270,
+"kind": "other"
+},
+"crag_ledge": {
+"front": 270,
+"kind": "other"
+},
+"crag_tower": {
+"front": 270,
+"kind": "other"
+},
+"crag_wall": {
+"front": 270,
+"kind": "other"
+},
+"crate_box": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"crate_broken": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"crate_open": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"crate_packing": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"crate_slat": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"crate_slatted": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"crop_beans": {
+"front": 270,
+"kind": "none"
+},
+"crop_cabbage": {
+"front": 270,
+"kind": "none"
+},
+"crop_carrot": {
+"front": 270,
+"kind": "none"
+},
+"crop_lettuce": {
+"front": 270,
+"kind": "none"
+},
+"cups_row": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"curtain_half": {
+"front": 270,
+"kind": "curtain",
+"kit": true
+},
+"curtain_pair": {
+"front": 270,
+"kind": "curtain",
+"kit": true
+},
+"curtain_tied": {
+"front": 270,
+"kind": "curtain",
+"kit": true
+},
+"curtain_ward": {
+"front": 270,
+"kind": "curtain",
+"kit": true
+},
+"curtain_ward_short": {
+"front": 270,
+"kind": "curtain",
+"kit": true
+},
+"cylinder_gas": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"daybed_woven": {
+"front": 270,
+"kind": "seat"
+},
+"debris_concrete_chunk_07": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"debris_wood_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"dentist_chair": {
+"front": 0,
+"kind": "seat",
+"kit": false
+},
+"desk_bank_writing": {
+"front": 270,
+"kind": "desk",
+"kit": true
+},
+"desk_executive": {
+"front": 270,
+"kind": "desk",
+"kit": true
+},
+"desk_frame": {
+"front": 270,
+"kind": "desk",
+"kit": true
+},
+"desk_lamp": {
+"front": 0,
+"kind": "lamp",
+"kit": false
+},
+"desk_open_modern": {
+"front": 270,
+"kind": "desk",
+"kit": true
+},
+"desk_papers": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"desk_pedestal": {
+"front": 270,
+"kind": "desk",
+"kit": true
+},
+"desk_steel_pedestal": {
+"front": 270,
+"kind": "desk",
+"kit": true
+},
+"desk_timber_clerk": {
+"front": 270,
+"kind": "desk",
+"kit": true
+},
+"desk_writing": {
+"front": 270,
+"kind": "desk",
+"kit": true
+},
+"disc_harrow": {
+"front": 270,
+"kind": "other"
+},
+"door_03": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"door_b": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"door_metal_a": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"doorframe_double": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"doorframe_metal_double": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"doorframe_metal_single": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"doorframe_single": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"dresser_legs": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"dresser_tall": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"dresser_wide": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"driftwood_fork": {
+"front": 270,
+"kind": "none"
+},
+"driftwood_log": {
+"front": 270,
+"kind": "none"
+},
+"driftwood_root": {
+"front": 270,
+"kind": "none"
+},
+"drip_stand": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"drum_dented": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"drum_fire": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"drum_plastic": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"drum_steel": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"dune_grass": {
+"front": 0,
+"kind": "plant",
+"kit": false
+},
+"dynamite": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"dynamite_crate": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"electric_enclosure_old_basket": {
+"front": 0,
+"kind": "machine"
+},
+"electrical_industrial_panel_1": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"electrical_industrial_panel_2": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"electrical_lever": {
+"front": 0,
+"kind": "wall_piece"
+},
+"electrical_lever_old": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"electrical_meter": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"engine/cash_register": {
+"front": 0,
+"kind": "till",
+"kit": false
+},
+"engine_block": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"extinguisher_stand": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"extinguisher_wall": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"fence_dune": {
+"front": 270,
+"kind": "other"
+},
+"fence_dune_worn": {
+"front": 270,
+"kind": "other"
+},
+"fender_long": {
+"front": 270,
+"kind": "other"
+},
+"ferris_wheel": {
+"front": 270,
+"kind": "other"
+},
+"fire_circle": {
+"front": 270,
+"kind": "none"
+},
+"fire_circle_stone": {
+"front": 270,
+"kind": "none"
+},
+"fire_exit_light": {
+"front": 0,
+"kind": "lamp",
+"kit": false
+},
+"fire_extinguisher": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"fire_finder": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"fire_ring": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"fire_ring_stone": {
+"front": 270,
+"kind": "none"
+},
+"firebowl_stone": {
+"front": 270,
+"kind": "none"
+},
+"firepit_bowl": {
+"front": 270,
+"kind": "none"
+},
+"fish_trap": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"flag_beach": {
+"front": 270,
+"kind": "none"
+},
+"flag_pole": {
+"front": 270,
+"kind": "none"
+},
+"flag_stand": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"flagpole_yard": {
+"front": 270,
+"kind": "none"
+},
+"floats_string": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"flourbag": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"fountain_anchor": {
+"front": 270,
+"kind": "none"
+},
+"fountain_drink_pillar": {
+"front": 270,
+"kind": "machine"
+},
+"fountain_drink_steps": {
+"front": 270,
+"kind": "machine"
+},
+"fountain_round": {
+"front": 270,
+"kind": "none"
+},
+"fountain_town": {
+"front": 270,
+"kind": "none"
+},
+"fridge": {
+"front": 0,
+"kind": "fridge",
+"kit": false
+},
+"fridge_retro": {
+"front": 270,
+"kind": "fridge",
+"kit": true
+},
+"fridge_tall": {
+"front": 270,
+"kind": "fridge",
+"kit": true
+},
+"frying_pan": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"fuel_pump": {
+"front": 270,
+"kind": "machine"
+},
+"furnace_assay": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"game_hoop": {
+"front": 270,
+"kind": "other"
+},
+"game_table_tennis": {
+"front": 270,
+"kind": "none"
+},
+"gas_cylinder_01a": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"gas_cylinder_tall": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"gate_field_steel": {
+"front": 270,
+"kind": "other"
+},
+"gate_field_timber": {
+"front": 270,
+"kind": "other"
+},
+"gate_speed": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"gearbox_stand": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"generator_diesel": {
+"front": 270,
+"kind": "machine",
+"kit": true
+},
+"generator_portable": {
+"front": 270,
+"kind": "machine",
+"kit": true
+},
+"grass_clump_a": {
+"front": 0,
+"kind": "plant",
+"kit": false
+},
+"grave_cross_wood": {
+"front": 270,
+"kind": "other"
+},
+"gravestone_broken": {
+"front": 270,
+"kind": "sign"
+},
+"gravestone_cross": {
+"front": 270,
+"kind": "sign"
+},
+"gravestone_round": {
+"front": 270,
+"kind": "sign"
+},
+"gravestone_shoulder": {
+"front": 270,
+"kind": "sign"
+},
+"grill_gas": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"grill_kettle": {
+"front": 270,
+"kind": "machine"
+},
+"grit_bin": {
+"front": 0,
+"kind": "bin"
+},
+"guitar_wall": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"hand_dryer": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"hay_bale": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"hay_bale_round": {
+"front": 270,
+"kind": "none"
+},
+"hay_bale_square": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"hay_bale_stack": {
+"front": 270,
+"kind": "none"
+},
+"hay_loose": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"hay_wagon": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"headstone_cross": {
+"front": 270,
+"kind": "sign"
+},
+"headstone_round": {
+"front": 270,
+"kind": "sign"
+},
+"headstone_square": {
+"front": 270,
+"kind": "sign"
+},
+"hose_reel": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"hydrant_classic": {
+"front": 270,
+"kind": "machine"
+},
+"hydrant_slim": {
+"front": 270,
+"kind": "machine"
+},
+"ibc_water_tank": {
+"front": null,
+"kind": "none"
+},
+"industrial_light": {
+"front": 0,
+"kind": "lamp",
+"kit": false
+},
+"industrial_strip_light": {
+"front": 0,
+"kind": "lamp",
+"kit": false
+},
+"ingots_gold": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"jerry_can": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"kayak": {
+"front": 90,
+"kind": "vehicle"
+},
+"kennel_dog": {
+"front": 270,
+"kind": "other"
+},
+"kettle_camp": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"keyboard_desk": {
+"front": 270,
+"kind": "screen",
+"kit": true
+},
+"kickstool": {
+"front": 0,
+"kind": "seat",
+"kit": false
+},
+"kitchen_shelving_01": {
+"front": 0,
+"kind": "cupboard",
+"kit": false
+},
+"kitchen_work_counter_03": {
+"front": 0,
+"kind": "cupboard",
+"kit": false
+},
+"kitchen_work_counter_04": {
+"front": 0,
+"kind": "cupboard",
+"kit": false
+},
+"ladder_timber": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"lamp_desk_arm": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"lamp_desk_bank": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"lamp_floor_reading": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"lamp_floor_tripod": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"lamp_globe_twin": {
+"front": 270,
+"kind": "none"
+},
+"lamp_street_arm": {
+"front": 270,
+"kind": "lamp_arm"
+},
+"lamp_street_slim": {
+"front": 270,
+"kind": "lamp_arm"
+},
+"lamp_table_column": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"lamp_table_task": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"lamp_table_vase": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"lamp_theatre": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"lamp_theatre_small": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"landing_net": {
+"front": 270,
+"kind": "other"
+},
+"lantern": {
+"front": 0,
+"kind": "lamp",
+"kit": false
+},
+"lantern_cylinder": {
+"front": 270,
+"kind": "wall_piece"
+},
+"lantern_teak": {
+"front": 270,
+"kind": "other"
+},
+"laptop": {
+"front": 270,
+"kind": "screen",
+"kit": true
+},
+"large_saucepan": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"lectern_steel": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"lectern_timber": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"lifebuoy_post": {
+"front": 270,
+"kind": "other"
+},
+"lift_two_post": {
+"front": 270,
+"kind": "machine",
+"kit": true
+},
+"light_arms_grand_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_arms_grand_m": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_arms_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_arms_m": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_arms_small_m": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_basket_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_basket_m": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_basket_s": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_bowl_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_bowl_m": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_bowl_s": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_caged_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_caged_s": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_cluster_l": {
+"front": 270,
+"kind": "other"
+},
+"light_cone_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_cone_m": {
+"front": 270,
+"kind": "other"
+},
+"light_cone_x": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_deep_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_deep_m": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_deep_s": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_dome_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_dome_m": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_dome_s": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_dome_x": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_downlight": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_drum_m": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_drum_s": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_festoon_long": {
+"front": 270,
+"kind": "other"
+},
+"light_festoon_short": {
+"front": 270,
+"kind": "other"
+},
+"light_finned_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_finned_m": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_finned_s": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_float_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_float_s": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_flush": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_flush_drum": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_globe_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_globe_s": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_lantern_hung_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_lantern_hung_s": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_louvre": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_mine_bulb": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_mine_cage": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_mine_well": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_panel": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_path_teak": {
+"front": 270,
+"kind": "none"
+},
+"light_pier": {
+"front": 270,
+"kind": "none"
+},
+"light_post_globes": {
+"front": 270,
+"kind": "none"
+},
+"light_post_globes_five": {
+"front": 270,
+"kind": "none"
+},
+"light_post_lantern": {
+"front": 270,
+"kind": "none"
+},
+"light_post_timber": {
+"front": 270,
+"kind": "lamp_arm"
+},
+"light_post_twin": {
+"front": 270,
+"kind": "none"
+},
+"light_rattan_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_rattan_m": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_rattan_s": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_ring_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_ring_m": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_ring_rotunda": {
+"front": 270,
+"kind": "other"
+},
+"light_ring_small_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_ring_small_m": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_ring_small_s": {
+"front": 270,
+"kind": "other"
+},
+"light_ring_x": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_saucer_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_saucer_m": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_saucer_s": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_schoolhouse": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_table_drum": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_table_jug": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_table_reading": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_track": {
+"front": 270,
+"kind": "other"
+},
+"light_tube": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_tube_hung_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_tube_hung_m": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_tube_hung_s": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_wagon_l": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_wagon_s": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_wall_globe": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_wall_half": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_wall_lantern": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_wall_ship": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"light_wall_swan": {
+"front": 270,
+"kind": "lamp",
+"kit": true
+},
+"locker_deck_teak": {
+"front": 270,
+"kind": "wall_piece"
+},
+"locker_group_01": {
+"front": 0,
+"kind": "cupboard",
+"kit": false
+},
+"locker_open_duty": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"locker_row": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"locker_row_two": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"locker_tall": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"locker_two_tier": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"log_deck": {
+"front": 270,
+"kind": "other"
+},
+"log_kerb": {
+"front": 270,
+"kind": "other"
+},
+"logpile_heap": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"logpile_long": {
+"front": 270,
+"kind": "other"
+},
+"logpile_short": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"lounger_low": {
+"front": 270,
+"kind": "seat"
+},
+"lounger_low_pair": {
+"front": 270,
+"kind": "seat"
+},
+"lounger_sling": {
+"front": 270,
+"kind": "seat"
+},
+"lounger_teak": {
+"front": 270,
+"kind": "seat"
+},
+"lumber_stack": {
+"front": 270,
+"kind": "other"
+},
+"m_pipe_valve_wheel": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"machine_anaesthesia": {
+"front": 270,
+"kind": "machine",
+"kit": true
+},
+"machine_bandsaw": {
+"front": 270,
+"kind": "machine"
+},
+"machine_drill": {
+"front": 270,
+"kind": "machine"
+},
+"machine_dryer": {
+"front": 270,
+"kind": "appliance",
+"kit": true
+},
+"machine_espresso": {
+"front": 270,
+"kind": "appliance",
+"kit": true
+},
+"machine_lathe": {
+"front": 270,
+"kind": "machine"
+},
+"machine_washer": {
+"front": 270,
+"kind": "appliance",
+"kit": true
+},
+"mailbox_arched": {
+"front": 270,
+"kind": "machine"
+},
+"mailbox_bank": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"mailbox_gable": {
+"front": 270,
+"kind": "machine"
+},
+"mailbox_square": {
+"front": 270,
+"kind": "machine"
+},
+"mailbox_wall": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"map_board": {
+"front": 270,
+"kind": "sign"
+},
+"mast_flood": {
+"front": 270,
+"kind": "other"
+},
+"mat_door": {
+"front": 270,
+"kind": "rug",
+"kit": true
+},
+"mattress": {
+"front": 0,
+"kind": "bed",
+"kit": false
+},
+"metal_chair": {
+"front": 0,
+"kind": "seat",
+"kit": false
+},
+"metal_door_01a": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"metal_door_02a": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"metal_door_03a": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"metal_door_04a": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"metal_ladder_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"metal_wheely_bin": {
+"front": 90,
+"kind": "bin"
+},
+"metal_wheely_bin_02": {
+"front": 90,
+"kind": "none",
+"kit": false
+},
+"metal_wheely_bin_03": {
+"front": 90,
+"kind": "bin"
+},
+"metal_wheely_bin_04": {
+"front": 90,
+"kind": "bin"
+},
+"microwave": {
+"front": 0,
+"kind": "appliance",
+"kit": false
+},
+"milk_can": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"milk_churn": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"minecart_empty": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"minecart_full": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"minecart_tipped": {
+"front": 270,
+"kind": "other"
+},
+"mirror_arch": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"mirror_barber": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"mirror_plain": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"mirror_round": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"modern_shelving_a6": {
+"front": 0,
+"kind": "cupboard",
+"kit": false
+},
+"modern_shelving_wall_a1": {
+"front": 0,
+"kind": "cupboard",
+"kit": false
+},
+"modern_shelving_wall_b1": {
+"front": 0,
+"kind": "cupboard",
+"kit": false
+},
+"monitor_flat": {
+"front": 270,
+"kind": "screen",
+"kit": true
+},
+"monitor_patient": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"monitor_screen": {
+"front": 270,
+"kind": "screen",
+"kit": true
+},
+"monitor_tube": {
+"front": 270,
+"kind": "screen",
+"kit": true
+},
+"mugs_enamel": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"newsbox_pedestal": {
+"front": 270,
+"kind": "machine"
+},
+"newsbox_rack": {
+"front": 270,
+"kind": "machine"
+},
+"nightstand_drawers": {
+"front": 270,
+"kind": "nightstand",
+"kit": true
+},
+"nightstand_open": {
+"front": 270,
+"kind": "nightstand",
+"kit": true
+},
+"nightstand_round": {
+"front": 270,
+"kind": "nightstand",
+"kit": true
+},
+"notice_board": {
+"front": 270,
+"kind": "sign"
+},
+"oar_wall": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"oars_leaning": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"office_chair": {
+"front": 0,
+"kind": "seat",
+"kit": false
+},
+"office_desk": {
+"front": 0,
+"kind": "desk",
+"kit": false
+},
+"oil_drum_a": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"oilbody": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"old_bench": {
+"front": 270,
+"kind": "seat",
+"kit": false
+},
+"old_window": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"ore_heap": {
+"front": 270,
+"kind": "other"
+},
+"ore_heap_wide": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"paint_can": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"pallet": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"pallet_broken": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"pallet_stack": {
+"front": 270,
+"kind": "none"
+},
+"pallet_timber": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"pan_skillet": {
+"front": 270,
+"kind": "other"
+},
+"panel_cinema": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"panel_desk": {
+"front": 270,
+"kind": "machine",
+"kit": true
+},
+"panel_headwall": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"panel_headwall_narrow": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"panel_locker": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"parasol_cafe": {
+"front": 270,
+"kind": "none"
+},
+"parasol_palapa_table": {
+"front": 270,
+"kind": "none"
+},
+"parasol_rib": {
+"front": 270,
+"kind": "none"
+},
+"parasol_square_timber": {
+"front": 270,
+"kind": "none"
+},
+"parasol_tilt": {
+"front": 270,
+"kind": "none"
+},
+"park_bin": {
+"front": null,
+"kind": "none"
+},
+"parking_meter_single": {
+"front": 270,
+"kind": "none"
+},
+"parking_meter_twin": {
+"front": 270,
+"kind": "none"
+},
+"parts_drawers": {
+"front": 0,
+"kind": "cupboard",
+"kit": false
+},
+"pastry_tray": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"petrol_can_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"petrol_can_02": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"pew_timber": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"phone_booth": {
+"front": 270,
+"kind": "machine"
+},
+"phone_pedestal": {
+"front": 270,
+"kind": "machine"
+},
+"pickaxe": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"picnic_long": {
+"front": 270,
+"kind": "none"
+},
+"picnic_round": {
+"front": 270,
+"kind": "none"
+},
+"picture_blocks": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"picture_frame_01": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"picture_frame_02": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"picture_frame_03": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"picture_hills": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"picture_sea": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"picture_trio": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"pine_shrub_tall_a": {
+"front": 0,
+"kind": "plant",
+"kit": false
+},
+"pipe_stack": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"plant_fern": {
+"front": 270,
+"kind": "plant",
+"kit": true
+},
+"plant_fig": {
+"front": 270,
+"kind": "plant",
+"kit": true
+},
+"plant_palm": {
+"front": 270,
+"kind": "plant",
+"kit": true
+},
+"plant_snake": {
+"front": 270,
+"kind": "plant",
+"kit": true
+},
+"planter_bowl": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"planter_square": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"planter_trough": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"plastic_chair": {
+"front": 0,
+"kind": "seat",
+"kit": false
+},
+"play_dome": {
+"front": 270,
+"kind": "none"
+},
+"play_rider_seahorse": {
+"front": 270,
+"kind": "other"
+},
+"play_rider_tug": {
+"front": 270,
+"kind": "other"
+},
+"play_roundabout": {
+"front": 270,
+"kind": "none"
+},
+"play_sandpit": {
+"front": 270,
+"kind": "none"
+},
+"play_seesaw": {
+"front": 270,
+"kind": "none"
+},
+"play_slide_steel": {
+"front": 270,
+"kind": "other"
+},
+"play_swing_nest": {
+"front": 270,
+"kind": "other"
+},
+"play_swing_steel": {
+"front": 270,
+"kind": "other"
+},
+"plywood_stack": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"post_lantern_rough": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"post_mooring": {
+"front": 270,
+"kind": "other"
+},
+"post_number": {
+"front": 270,
+"kind": "sign"
+},
+"postbox": {
+"front": 0,
+"kind": "machine"
+},
+"postbox_round": {
+"front": 270,
+"kind": "machine"
+},
+"postbox_square": {
+"front": 270,
+"kind": "machine"
+},
+"pot_belly": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"pot_dutch": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"pot_round": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"pot_tall": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"press_baling": {
+"front": 270,
+"kind": "machine"
+},
+"prop_stack": {
+"front": 270,
+"kind": "other"
+},
+"pump_end_suction": {
+"front": 270,
+"kind": "machine",
+"kit": true
+},
+"pump_fuel": {
+"front": 270,
+"kind": "none"
+},
+"pump_fuel_old": {
+"front": 270,
+"kind": "none"
+},
+"rack_boards_drying": {
+"front": 270,
+"kind": "machine"
+},
+"rack_evidence": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"rack_files": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"rack_hoops": {
+"front": 270,
+"kind": "machine"
+},
+"rack_radio": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"rack_rifles": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"rack_ring": {
+"front": 270,
+"kind": "machine"
+},
+"rack_rods": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"rack_surfboard": {
+"front": 270,
+"kind": "machine"
+},
+"rack_tyres": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"rack_wave": {
+"front": 270,
+"kind": "machine"
+},
+"rack_workshop": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"radar_sail": {
+"front": 270,
+"kind": "other"
+},
+"radiator": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"radio_old": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"radio_set": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"rail_buffer": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"rail_wetsuit": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"rake_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"rescue_board": {
+"front": 270,
+"kind": "other"
+},
+"rescue_can": {
+"front": 270,
+"kind": "other"
+},
+"ride_carousel": {
+"front": 270,
+"kind": "other"
+},
+"ring_buoy": {
+"front": 270,
+"kind": "other"
+},
+"rock_beach_flat": {
+"front": 270,
+"kind": "none"
+},
+"rock_beach_group": {
+"front": 270,
+"kind": "none"
+},
+"rock_beach_tall": {
+"front": 270,
+"kind": "none"
+},
+"rock_drill": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"rock_scatter_pile_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"rock_scatter_pile_05": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"rod_leaning": {
+"front": 270,
+"kind": "wall_piece"
+},
+"rod_rack": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"rope_coil": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"rope_coil_old": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"rope_hank": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"rucksack": {
+"front": 270,
+"kind": "other"
+},
+"rucksack_canvas": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"rug_border": {
+"front": 270,
+"kind": "rug",
+"kit": true
+},
+"rug_kilim": {
+"front": 270,
+"kind": "rug",
+"kit": true
+},
+"rug_round": {
+"front": 270,
+"kind": "rug",
+"kit": true
+},
+"sack_grain": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"sack_open": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"sack_pile": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"sack_truck": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"safe_open": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"sandcastle": {
+"front": 270,
+"kind": "none"
+},
+"satellite_dish": {
+"front": 0,
+"kind": "machine"
+},
+"sawhorse_plank": {
+"front": 270,
+"kind": "other"
+},
+"sbox_procedural_model": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"scale_balance": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"screen_cinema": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"screen_welding": {
+"front": 270,
+"kind": "other"
+},
+"seat_theatre_eleven": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"seat_theatre_four": {
+"front": 270,
+"kind": "seat",
+"kit": true
+},
+"security_light": {
+"front": 90,
+"kind": "lamp",
+"kit": false
+},
+"sheave_wheel": {
+"front": 270,
+"kind": "other"
+},
+"sheet_stack": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"shelf_linen_door": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"shelf_medical_bins": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"shelf_medical_linen": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"shelf_medical_packs": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"shelf_shop_bottles": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"shelf_shop_bulk": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"shelf_shop_gondola": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"shelf_shop_packets": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"shelf_shop_produce": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"shelf_shop_tins": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"shelf_tins": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"shipping_container_01": {
+"front": 0,
+"kind": "container"
+},
+"shipping_container_02": {
+"front": 0,
+"kind": "container"
+},
+"shipping_container_03": {
+"front": 0,
+"kind": "container"
+},
+"shipping_container_04": {
+"front": 0,
+"kind": "container"
+},
+"shipping_container_05": {
+"front": 0,
+"kind": "container"
+},
+"shipping_container_06": {
+"front": 0,
+"kind": "container"
+},
+"shipping_container_open": {
+"front": 0,
+"kind": "container"
+},
+"shopping_basket": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"shower_post_steel": {
+"front": 270,
+"kind": "other"
+},
+"shower_post_timber": {
+"front": 270,
+"kind": "other"
+},
+"shower_post_twin": {
+"front": 270,
+"kind": "other"
+},
+"shower_teak": {
+"front": 270,
+"kind": "other"
+},
+"sign_crossing_timber": {
+"front": 270,
+"kind": "sign"
+},
+"sign_dead_end": {
+"front": 0,
+"kind": "sign"
+},
+"sign_map_timber": {
+"front": 270,
+"kind": "sign"
+},
+"sign_mast_blade": {
+"front": 270,
+"kind": "sign"
+},
+"sign_no_entry": {
+"front": 0,
+"kind": "sign"
+},
+"sign_plate_large": {
+"front": 270,
+"kind": "sign"
+},
+"sign_plate_small": {
+"front": 270,
+"kind": "sign"
+},
+"sign_route_board": {
+"front": 270,
+"kind": "sign"
+},
+"sign_speed_20": {
+"front": 0,
+"kind": "sign"
+},
+"sign_speed_5": {
+"front": 0,
+"kind": "sign"
+},
+"sign_stop": {
+"front": 0,
+"kind": "sign"
+},
+"sign_street_pole": {
+"front": 270,
+"kind": "sign"
+},
+"sign_timber_post": {
+"front": 270,
+"kind": "sign"
+},
+"sign_timber_wide": {
+"front": 270,
+"kind": "sign"
+},
+"signage_assemblypoint_02": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"signage_cctv_01": {
+"front": 0,
+"kind": "sign"
+},
+"signage_constructionzone_01": {
+"front": 0,
+"kind": "sign"
+},
+"signage_danger_01": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"signage_danger_02": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"signage_danger_03": {
+"front": 0,
+"kind": "sign"
+},
+"signage_danger_04": {
+"front": 0,
+"kind": "sign"
+},
+"signage_fireexit": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"signage_keepclear_01": {
+"front": 0,
+"kind": "sign"
+},
+"signage_noparking_03": {
+"front": 0,
+"kind": "sign"
+},
+"signage_nosmoking_01": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"signage_warehousenotice": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"signal_arm": {
+"front": 270,
+"kind": "sign"
+},
+"signal_head": {
+"front": 270,
+"kind": "sign"
+},
+"signal_pole": {
+"front": 270,
+"kind": "sign"
+},
+"signal_walk": {
+"front": 270,
+"kind": "sign"
+},
+"signboard_church": {
+"front": 270,
+"kind": "sign"
+},
+"signboard_farm": {
+"front": 270,
+"kind": "sign"
+},
+"signboard_trail": {
+"front": 270,
+"kind": "sign"
+},
+"signpost_name": {
+"front": 270,
+"kind": "sign"
+},
+"signpost_stake": {
+"front": 270,
+"kind": "sign"
+},
+"sink_01": {
+"front": 0,
+"kind": "basin",
+"kit": false
+},
+"sink_02": {
+"front": 0,
+"kind": "basin",
+"kit": false
+},
+"sink_03": {
+"front": 0,
+"kind": "basin",
+"kit": false
+},
+"sink_scrub": {
+"front": 270,
+"kind": "basin",
+"kit": true
+},
+"skip": {
+"front": null,
+"kind": "none"
+},
+"sky_wheely_bin_01": {
+"front": 270,
+"kind": "bin"
+},
+"sleeping_bag": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"soap_dispenser": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"sofa": {
+"front": 0,
+"kind": "sofa",
+"kit": false
+},
+"sofa_club": {
+"front": 270,
+"kind": "sofa",
+"kit": true
+},
+"sofa_loose": {
+"front": 270,
+"kind": "sofa",
+"kit": true
+},
+"sofa_teak_low": {
+"front": 270,
+"kind": "sofa",
+"kit": true
+},
+"sofa_tuxedo": {
+"front": 270,
+"kind": "sofa",
+"kit": true
+},
+"solar_rack": {
+"front": 270,
+"kind": "other"
+},
+"speaker_stack": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"spread_couple": {
+"front": 270,
+"kind": "other"
+},
+"spread_family": {
+"front": 270,
+"kind": "other"
+},
+"spread_reader": {
+"front": 270,
+"kind": "other"
+},
+"spread_surfer": {
+"front": 270,
+"kind": "other"
+},
+"square_metal_stack": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"stall_dogs": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"stall_ice": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"stall_tickets": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"stall_toss": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"stanchion_rope": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"stand_shaping": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"star_bin": {
+"front": null,
+"kind": "none"
+},
+"step_ladder_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"step_ladder_02": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"stock_bottles": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"stock_packets": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"stock_tins": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"stool_back": {
+"front": 270,
+"kind": "stool",
+"kit": true
+},
+"stool_bar_dished": {
+"front": 270,
+"kind": "stool",
+"kit": true
+},
+"stool_bar_padded": {
+"front": 270,
+"kind": "stool",
+"kit": true
+},
+"stool_bar_pressed": {
+"front": 270,
+"kind": "stool",
+"kit": true
+},
+"stool_bar_timber": {
+"front": 270,
+"kind": "stool",
+"kit": true
+},
+"stool_bar_trio": {
+"front": 270,
+"kind": "none"
+},
+"stool_camp": {
+"front": 270,
+"kind": "stool",
+"kit": true
+},
+"stool_stump": {
+"front": 270,
+"kind": "stool",
+"kit": true
+},
+"storage_box_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"storage_plastic_box_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"stove_box": {
+"front": 270,
+"kind": "cooker",
+"kit": true
+},
+"stove_pipe": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"stove_pipe_cap": {
+"front": 270,
+"kind": "machine"
+},
+"stove_potbelly": {
+"front": 270,
+"kind": "cooker",
+"kit": true
+},
+"street_bin": {
+"front": null,
+"kind": "none"
+},
+"street_cabinet_large": {
+"front": 0,
+"kind": "machine"
+},
+"street_cabinet_medium": {
+"front": 0,
+"kind": "plant",
+"kit": false
+},
+"street_cabinet_old": {
+"front": 0,
+"kind": "machine"
+},
+"street_lamp_short": {
+"front": 0,
+"kind": "lamp_arm"
+},
+"street_lamp_tall": {
+"front": 0,
+"kind": "lamp_arm"
+},
+"studio_light_projector": {
+"front": 0,
+"kind": "lamp",
+"kit": false
+},
+"stump_felled": {
+"front": 270,
+"kind": "none"
+},
+"summer_flowers_01": {
+"front": 0,
+"kind": "plant",
+"kit": false
+},
+"summer_flowers_02": {
+"front": 0,
+"kind": "plant",
+"kit": false
+},
+"summer_flowers_03": {
+"front": 0,
+"kind": "plant",
+"kit": false
+},
+"surfboard_fish_up": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"surfboard_long": {
+"front": 270,
+"kind": "other"
+},
+"surfboard_long_up": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"surfboard_quiver": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"surfboard_quiver_three": {
+"front": 270,
+"kind": "other"
+},
+"surfboard_short": {
+"front": 270,
+"kind": "other"
+},
+"surfboard_short_up": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"survey_stakes": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"survey_tripod": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"swing_porch": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"table_books_display": {
+"front": 270,
+"kind": "table",
+"kit": true
+},
+"table_cafe_cast": {
+"front": 270,
+"kind": "table",
+"kit": true
+},
+"table_cafe_round": {
+"front": 270,
+"kind": "table",
+"kit": true
+},
+"table_coffee_frame": {
+"front": 270,
+"kind": "coffeetable",
+"kit": true
+},
+"table_coffee_oval": {
+"front": 270,
+"kind": "coffeetable",
+"kit": true
+},
+"table_coffee_plank": {
+"front": 270,
+"kind": "coffeetable",
+"kit": true
+},
+"table_farmhouse": {
+"front": 270,
+"kind": "table",
+"kit": true
+},
+"table_garden_round": {
+"front": 270,
+"kind": "table",
+"kit": true
+},
+"table_garden_slat": {
+"front": 270,
+"kind": "none"
+},
+"table_meeting": {
+"front": 270,
+"kind": "table",
+"kit": true
+},
+"table_modern": {
+"front": 270,
+"kind": "table",
+"kit": true
+},
+"table_operating": {
+"front": 270,
+"kind": "bed",
+"kit": true
+},
+"table_pedestal": {
+"front": 270,
+"kind": "table",
+"kit": true
+},
+"table_plank_trestle": {
+"front": 270,
+"kind": "table",
+"kit": true
+},
+"table_pool": {
+"front": 270,
+"kind": "table",
+"kit": true
+},
+"table_reading": {
+"front": 270,
+"kind": "table",
+"kit": true
+},
+"table_restaurant_cloth": {
+"front": 270,
+"kind": "table",
+"kit": true
+},
+"table_restaurant_long": {
+"front": 270,
+"kind": "table",
+"kit": true
+},
+"table_restaurant_square": {
+"front": 270,
+"kind": "table",
+"kit": true
+},
+"table_round_a": {
+"front": 0,
+"kind": "table",
+"kit": false
+},
+"table_side_drum": {
+"front": 270,
+"kind": "nightstand",
+"kit": true
+},
+"table_side_shelf": {
+"front": 270,
+"kind": "nightstand",
+"kit": true
+},
+"table_side_teak": {
+"front": 270,
+"kind": "none"
+},
+"table_slab": {
+"front": 270,
+"kind": "none"
+},
+"table_teak_dining": {
+"front": 270,
+"kind": "none"
+},
+"table_teak_low": {
+"front": 270,
+"kind": "table",
+"kit": true
+},
+"table_teak_round": {
+"front": 270,
+"kind": "table",
+"kit": true
+},
+"table_welding": {
+"front": 270,
+"kind": "none"
+},
+"tackle_box": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"tallgrass_a": {
+"front": 0,
+"kind": "plant",
+"kit": false
+},
+"tallgrass_b": {
+"front": 0,
+"kind": "plant",
+"kit": false
+},
+"tallgrass_c": {
+"front": 0,
+"kind": "plant",
+"kit": false
+},
+"tank_corrugated": {
+"front": 270,
+"kind": "none"
+},
+"tank_day": {
+"front": 270,
+"kind": "machine",
+"kit": true
+},
+"tank_fuel_bunded": {
+"front": 270,
+"kind": "machine"
+},
+"tank_fuel_farm": {
+"front": 270,
+"kind": "machine"
+},
+"tank_pressure": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"tank_propane": {
+"front": 270,
+"kind": "machine"
+},
+"taps_beer": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"telephone_box_no_door": {
+"front": 90,
+"kind": "machine"
+},
+"telephone_desk": {
+"front": 270,
+"kind": "screen",
+"kit": true
+},
+"telescope_tripod": {
+"front": 270,
+"kind": "other"
+},
+"tent_bell": {
+"front": 270,
+"kind": "other"
+},
+"tent_dome": {
+"front": 270,
+"kind": "other"
+},
+"tent_ridge": {
+"front": 270,
+"kind": "other"
+},
+"ticket_machine": {
+"front": 0,
+"kind": "machine",
+"kit": false
+},
+"tiki_post": {
+"front": 270,
+"kind": "other"
+},
+"timber_park_bench": {
+"front": 0,
+"kind": "seat",
+"kit": false
+},
+"tippler_mine": {
+"front": 270,
+"kind": "other"
+},
+"toaster": {
+"front": 0,
+"kind": "appliance",
+"kit": false
+},
+"toilet_02": {
+"front": 0,
+"kind": "toilet",
+"kit": false
+},
+"toilet_a": {
+"front": 0,
+"kind": "toilet",
+"kit": false
+},
+"toilet_close": {
+"front": 270,
+"kind": "toilet",
+"kit": true
+},
+"toolchest": {
+"front": 0,
+"kind": "cupboard",
+"kit": false
+},
+"tools_leaning": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"towel_bunched": {
+"front": 270,
+"kind": "other"
+},
+"towel_flat": {
+"front": 270,
+"kind": "other"
+},
+"towel_hung": {
+"front": 270,
+"kind": "other"
+},
+"towel_pair": {
+"front": 270,
+"kind": "other"
+},
+"towel_rail": {
+"front": 0,
+"kind": "wallpiece",
+"kit": false
+},
+"towel_roll": {
+"front": 270,
+"kind": "other"
+},
+"towel_rumpled": {
+"front": 270,
+"kind": "other"
+},
+"tractor_wheel": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"trailer_camper": {
+"front": 270,
+"kind": "vehicle"
+},
+"transformer_yard": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"trap_cage": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"trap_jaw": {
+"front": 270,
+"kind": "wall_piece"
+},
+"trestle_steel": {
+"front": 270,
+"kind": "other"
+},
+"trolley": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"trolley_drawers": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"trolley_platform": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"trolley_ward": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"trough_feed": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"trough_steel": {
+"front": 270,
+"kind": "other"
+},
+"trough_stone": {
+"front": 270,
+"kind": "other"
+},
+"trough_timber": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"truck_taco": {
+"front": 270,
+"kind": "vehicle"
+},
+"tv": {
+"front": 0,
+"kind": "tv",
+"kit": false
+},
+"tv_lowboard": {
+"front": 270,
+"kind": "tv",
+"kit": true
+},
+"tv_old": {
+"front": 270,
+"kind": "tv",
+"kit": true
+},
+"tv_trestle": {
+"front": 270,
+"kind": "tv",
+"kit": true
+},
+"tyre": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"tyre_old": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"tyre_stack": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"tyre_with_rim": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"umbrella_stand": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"upholstered_armchair": {
+"front": 0,
+"kind": "armchair",
+"kit": false
+},
+"upholstered_sofa": {
+"front": 0,
+"kind": "sofa",
+"kit": false
+},
+"valve_wheel": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"van_camper": {
+"front": 180,
+"kind": "vehicle"
+},
+"vista_car": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"vista_flatbed": {
+"front": 0,
+"kind": "vehicle"
+},
+"vista_pickup": {
+"front": 0,
+"kind": "vehicle"
+},
+"vista_truck": {
+"front": 0,
+"kind": "vehicle"
+},
+"vista_van": {
+"front": 0,
+"kind": "vehicle"
+},
+"volleyball_net": {
+"front": 270,
+"kind": "none"
+},
+"wagon_broken": {
+"front": 270,
+"kind": "other"
+},
+"wall_light": {
+"front": 180,
+"kind": "lamp",
+"kit": false
+},
+"wardrobe_01": {
+"front": 0,
+"kind": "cupboard",
+"kit": false
+},
+"wardrobe_cottage": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"wardrobe_panel": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"wardrobe_slab": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"washing_machine": {
+"front": 0,
+"kind": "appliance",
+"kit": false
+},
+"water_drum_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"water_tank_stave": {
+"front": 270,
+"kind": "other"
+},
+"water_tower_timber": {
+"front": 270,
+"kind": "other"
+},
+"watering_can": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"wateringcanplasticsmall": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"weapon_crate": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"weapon_crate_stacka": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"weed_tree_small": {
+"front": 0,
+"kind": "plant",
+"kit": false
+},
+"welder_set": {
+"front": 270,
+"kind": "machine"
+},
+"well_covered": {
+"front": 270,
+"kind": "other"
+},
+"wetsuit_hung": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"wheel_truck": {
+"front": 270,
+"kind": "other"
+},
+"wheel_wagon": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"wheelbarrow": {
+"front": 180,
+"kind": "none",
+"kit": false
+},
+"wheelbarrow_garden": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"wheelchair_beach": {
+"front": 270,
+"kind": "other"
+},
+"wheelie_bin": {
+"front": 90,
+"kind": "none",
+"kit": false
+},
+"whiteboard_blank": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"whiteboard_stand": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"whiteboard_wall": {
+"front": 270,
+"kind": "wallpiece",
+"kit": true
+},
+"wind_generator": {
+"front": 270,
+"kind": "other"
+},
+"winder_mine": {
+"front": 270,
+"kind": "none",
+"kit": true
+},
+"windpump_head": {
+"front": 270,
+"kind": "other"
+},
+"windsock_pole": {
+"front": 270,
+"kind": "other"
+},
+"woodaxe": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"wooden_chair": {
+"front": 0,
+"kind": "seat",
+"kit": false
+},
+"wooden_chair_a": {
+"front": 0,
+"kind": "seat",
+"kit": false
+},
+"wooden_crate_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"wooden_crate_02": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"wooden_desk_01": {
+"front": 0,
+"kind": "desk",
+"kit": false
+},
+"wooden_desk_02": {
+"front": 0,
+"kind": "desk",
+"kit": false
+},
+"wooden_door_01a": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"wooden_door_01b": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"wooden_door_01c": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"wooden_door_01d": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"wooden_door_01e": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"wooden_door_frame_single_01a": {
+"front": 0,
+"kind": "door",
+"kit": false
+},
+"wooden_table_01": {
+"front": 0,
+"kind": "table",
+"kit": false
+},
+"wooden_table_02": {
+"front": 0,
+"kind": "table",
+"kit": false
+},
+"wooden_table_03": {
+"front": 0,
+"kind": "table",
+"kit": false
+},
+"woodencrate_01": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"woodencrate_02": {
+"front": 0,
+"kind": "none",
+"kit": false
+},
+"workbench_plank": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"workbench_steel": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"workbench_timber": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"workbench_tools": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"workbench_vice": {
+"front": 270,
+"kind": "cupboard",
+"kit": true
+},
+"wrack_heap": {
+"front": 270,
+"kind": "none"
+},
+"wrack_long": {
+"front": 270,
+"kind": "none"
+},
+"wrack_thin": {
+"front": 270,
+"kind": "none"
+},
+"xray_set": {
+"front": 270,
+"kind": "machine",
+"kit": true
+},
+"yard_compost": {
+"front": 270,
+"kind": "other"
+},
+"yard_goal": {
+"front": 270,
+"kind": "other"
+},
+"yard_line_long": {
+"front": 270,
+"kind": "other"
+},
+"yard_line_rotary": {
+"front": 270,
+"kind": "other"
+},
+"yard_scarecrow": {
+"front": 270,
+"kind": "other"
+}
+}

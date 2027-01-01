@@ -1,0 +1,21 @@
+"""Walking lines through the houses of Fernhollow and Alder Court (every upper room), written to .build/house_routes.json; then run
+python sb.py cs lib.cs house_check.cs. House frames as in suburbs.cs and suburbs2.cs. Birch Road writes its own lines (birch_check.cs)."""
+import json, math
+from sb import ROOT
+G, F, F2, A2 = 75.12, 75.45, 78.35, 78.65; out = []
+def house(name, x0, y0, turn, lines):
+    c, s = math.cos(math.radians(turn)), math.sin(math.radians(turn))
+    for n, p in lines.items(): out.append({"name": f"{name}: {n}", "pts": [[x0 + x * c - y * s, y0 + x * s + y * c, z] for x, y, z in p]})
+house("Colonial 11", -804, 545.5, 180, {
+    "door, stair, back rooms": [(5.2, -3, G), (5.2, -1, F), (5.2, 1.3, F), (5.5, 1.56, F), (5.76, 1.6, F), (5.76, 6.4, F2), (4.55, 6.6, F2), (4.55, 6.92, F2), (2.8, 6.92, F2)], "landing to west room": [(4.55, 6.6, F2), (4.55, 4.22, F2), (2.4, 4.22, F2)],
+    "landing to front east room": [(4.55, 6.6, F2), (4.55, 1.02, F2), (7.6, 1.02, F2)], "landing to back east room": [(4.55, 7.03, F2), (7.8, 7.03, F2)], "hall to kitchen": [(5.2, 1.5, F), (4.56, 1.52, F), (4.56, 6.36, F), (7.4, 6.36, F)], "hall to toilet": [(4.56, 5, F), (4.56, 6.35, F), (4.72, 6.6, F), (4.72, 7.25, F)]})
+for no, b in ((21, .2), (23, 6.75)):
+    house(f"Townhouse {no}", -823, 669, 0, {"door, stair, back bedroom": [(b + 1.55, -2.6, G), (b + 1.55, -.6, F), (b + 1.55, 1.1, F), (b + .58, 1.5, F), (b + .58, 6.55, F2), (b + 3.3, 6.55, F2)], "landing to front bedroom": [(b + 1.86, 6.5, F2), (b + 1.86, 3.82, F2), (b + 3.2, 3.82, F2)],
+        "landing to bath": [(b + 1.57, 6.55, F2), (b + 1.57, 7.7, F2)], "hall to living": [(b + 1.55, 1.1, F), (b + 1.6, 1.45, F), (b + 1.92, 1.7, F), (b + 1.92, 3.3, F), (b + 3.0, 3.3, F)], "hall to kitchen": [(b + 1.86, 3.3, F), (b + 1.86, 6.6, F), (b + 3.2, 6.6, F)], "hall to toilet": [(b + 1.92, 6, F), (b + 1.92, 6.6, F), (b + 1.57, 6.72, F), (b + 1.57, 7.75, F)]})
+house("Alder House 20", -866, 670, 0, {"door, stair, landing": [(13.5, -3.2, G), (13.5, -1, F), (13.5, 1.2, F), (14.95, 1.6, F), (14.95, 7.2, A2), (13, 7.2, A2)], "to master bedroom": [(13, 7.2, A2), (13, 1.75, A2), (10.75, 1.75, A2)], "to front east bedroom": [(13, 1.75, A2), (13.3, 1.15, A2), (16.6, 1.15, A2)], "to back east bedroom": [(13, 7.22, A2), (16.5, 7.22, A2)],
+    "to bath": [(12.15, 7.1, A2), (12.15, 8.4, A2)], "hall to dining": [(13.5, 2.1, F), (12.6, 2.3, F), (10.7, 2.3, F)], "hall to kitchen": [(12.6, 2.3, F), (13, 7.2, F), (13, 8.8, F), (16.4, 8.8, F)], "terrace": [(13, 8.8, F), (14.2, 8.9, F), (14.2, 10.25, 75.43)]})
+house("Gambrel 24", -834, 642.5, 180, {"door, stair, landing, bedrooms": [(1.8, -2.8, G), (1.8, -.7, F), (1.8, .9, F), (.78, 1.2, F), (.78, 6.35, F2), (1.95, 6.35, F2), (1.95, 4.48, F2), (5.42, 4.48, F2), (7.3, 4.48, F2)], "to front bedroom": [(5.42, 4.48, F2), (5.42, 3, F2)], "to bath": [(5.42, 4.48, F2), (5.42, 5.9, F2)], "hall to living": [(1.8, .9, F), (1.85, 1.4, F), (2.1, 1.65, F), (2.1, 3.2, F), (3.6, 3.2, F)], "hall to kitchen": [(2.05, 3.2, F), (2.05, 6.28, F), (3.6, 6.28, F)]})
+house("Ranch 14", -826.5, 576, 0, {"door, living, dining, garden": [(11.55, -2.9, G), (11.55, -1, F), (11.55, 1.6, F), (9.6, 3.6, F), (9.5, 5.6, F), (9.3, 6.8, F), (9.28, 7.6, F), (8.74, 7.75, F), (8.74, 8.75, F)], "bedroom passage": [(9.5, 4.1, F), (6.4, 4.2, F), (4.45, 4.2, F), (4.45, 2.9, F)], "second bedroom": [(4.45, 4.2, F), (3.15, 4.2, F), (3.15, 5.6, F)], "bath": [(4.68, 4.2, F), (4.68, 5.7, F)]})
+house("Porch 18", -866, 574, 0, {"door, living, kitchen": [(6.65, 2.6, F), (6.65, 4.6, F), (6.4, 4.85, F), (4.4, 4.75, F), (2.9, 5.4, F), (2.9, 6.9, F)], "bedroom": [(6.4, 4.85, F), (6.4, 6.95, F), (8.28, 6.95, F), (8.28, 5.7, F)], "bath": [(6.22, 6.95, F), (6.3, 8.1, F)], "back room": [(8.28, 6.95, F), (8.92, 6.95, F), (8.92, 8.4, F)]})
+house("Bungalow 26", -893, 669, 0, {"door, living, kitchen": [(4.25, 1.2, F), (4.25, 3, F), (4.2, 4.4, F), (4.0, 6.6, F), (2.45, 6.65, F), (2.45, 7.9, F)], "passage, bedroom": [(4.2, 6.67, F), (6.12, 6.67, F), (6.12, 5.3, F)], "bath": [(6.12, 6.67, F), (6.12, 7.9, F)]})
+(ROOT / ".build" / "house_routes.json").write_text(json.dumps(out), "utf-8"); print(len(out), "lines")

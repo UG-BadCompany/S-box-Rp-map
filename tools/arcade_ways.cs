@@ -1,0 +1,13 @@
+// Lucky Gull: is every way 1.2 m wide with all machines standing? Moves an upright capsule 1.19 m wide along the ways against the built things and the footprints of the places. Read-only.   python sb.py cs arcade_ways.cs
+var sc = Editor.SceneEditorSession.Active.Scene; const float U = 39.37008f; var bad = new List<string>(); int steps = 0; var o = new Vector3( -133, -929, 14.2f );
+var foot = System.IO.File.ReadAllLines( System.IO.Path.Combine( Project.Current.RootDirectory.FullName, "../tools/arcade_plan.txt" ) ).Where( l => l.Length > 0 && !l.StartsWith( "scoreboard_wall" ) ).Select( l => { var c = l.Split( ' ' ); var n = c.Skip( 1 ).Select( q => float.Parse( q, System.Globalization.CultureInfo.InvariantCulture ) ).ToArray(); return (Name: c[0], x: (n[5] + n[7]) / 2, y: (n[6] + n[8]) / 2, hx: (n[7] - n[5]) / 2, hy: (n[8] - n[6]) / 2); } ).ToArray();
+foreach ( var (name, pts) in new (string, Vector2[])[] {
+	("front aisle", new Vector2[] { new( 3f, 1.4f ), new( 5.1f, 1.36f ), new( 5.4f, 2.06f ), new( 9.4f, 2.06f ), new( 9.5f, 2.6f ), new( 9.4f, 4.4f ), new( 17.6f, 4.4f ) }), ("main", new Vector2[] { new( 7.5f, 1.6f ), new( 7.5f, 6.2f ), new( 6.6f, 7f ), new( 6.5f, 9.6f ), new( 6.6f, 11f ) }), ("behind windows", new Vector2[] { new( 9.85f, 1.4f ), new( 14.1f, 1.38f ) }),
+	("west aisle", new Vector2[] { new( 2.9f, 1.5f ), new( 2.85f, 7.4f ), new( 3.2f, 8f ), new( 3.2f, 10.2f ), new( 3.7f, 10.9f ), new( 6.6f, 10.9f ) }), ("island north end", new Vector2[] { new( 2.9f, 7.6f ), new( 6.4f, 7.6f ) }),
+	("lanes to prizes", new Vector2[] { new( 9.0f, 4.4f ), new( 9.0f, 7.2f ) }), ("prizes", new Vector2[] { new( 6.6f, 10.9f ), new( 9.4f, 10.4f ), new( 15.6f, 10.4f ), new( 15.6f, 14.6f ) }), ("east aisle", new Vector2[] { new( 17.4f, 4.4f ), new( 17.4f, 7.5f ), new( 17.62f, 8.6f ) }) } )
+	for ( int i = 0; i + 1 < pts.Length; i++ ) for ( float s = 0; s <= 1; s += .05f / MathF.Max( .05f, (pts[i + 1] - pts[i]).Length ) )
+	{
+		var p = pts[i] + (pts[i + 1] - pts[i]) * s; steps++; var c = (new Vector3( p.x, p.y, 0 ) + o) * U; var r = sc.Trace.Capsule( new Capsule( Vector3.Up * .62f * U, Vector3.Up * 1.2f * U, .595f * U ), c, c + Vector3.Up * .1f ).Run(); if ( r.Hit || r.StartedSolid ) bad.Add( $"{name} {p.x:0.0},{p.y:0.0}: {r.GameObject?.Name}" );
+		foreach ( var f in foot ) if ( new Vector2( MathF.Max( 0, MathF.Abs( f.x - p.x ) - f.hx ), MathF.Max( 0, MathF.Abs( f.y - p.y ) - f.hy ) ).Length < .595f ) bad.Add( $"{name} {p.x:0.0},{p.y:0.0}: {f.Name}" );
+	}
+return new { steps, footprints = foot.Length, problems = bad.Count, bad = bad.Where( ( b, i ) => i % Math.Max( 1, bad.Count / 24 ) == 0 ).ToArray() };

@@ -1,0 +1,2 @@
+// After a picture with an hour (edge_look.py): the far sea and its veil back to their day colour in the editor. In the game the script does it.
+var c = new Color( .055f, .186f, .186f ); foreach ( var n in new[] { "water_far", "sea_veil", "sea_veil_soft" } ) Material.Load( $"materials/ironvale_living/{n}.vmat" ).Set( "g_vSelfIllumTint", c ); return "day";

@@ -1,0 +1,4 @@
+// .build/edge_toggle.txt: "water off" / "land off" / "sky off" / "on". Only for looking; end with "on".
+var s = Editor.SceneEditorSession.Active.Scene; using var scope = s.Push(); var t = System.IO.File.ReadAllText( System.IO.Path.Combine( Project.Current.RootDirectory.FullName, "../.build/edge_toggle.txt" ) ).Trim();
+s.GetAllObjects( false ).SelectMany( g => g.Components.GetAll<WaterBody>( FindMode.EverythingInSelf ) ).First( w => w.GameObject.Name == "Sable Sound" ).Enabled = t != "water off";
+var e = s.Children.First( g => g.Name == "World Edge" ); e.Children.First( g => g.Name == "Ironvale Far Land" ).Enabled = t != "land off"; e.Children.First( g => g.Name == "Ranges and Islands" ).Enabled = t != "sky off"; return t;

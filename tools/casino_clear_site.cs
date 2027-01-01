@@ -1,0 +1,4 @@
+// Takes the old construction site "C3 Foundry Point site" out of "Downtown Apartments" (agreed with its owner, 2026-12-29). Nothing else is touched.
+var sc = Editor.SceneEditorSession.Active.Scene; if ( sc.Source?.ResourcePath != "scenes/ironvale_county.scene" ) throw new Exception( "wrong scene" );
+var top = sc.Children.First( g => g.Name == "Downtown Apartments" ); var old = top.Children.Where( g => g.Name == "C3 Foundry Point site" ).ToArray(); int n = old.Sum( g => g.GetAllObjects( false ).Count() ); foreach ( var g in old ) g.DestroyImmediate();
+return new { removedObjects = n, left = top.Children.Select( g => g.Name ).ToArray() };

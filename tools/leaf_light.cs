@@ -1,0 +1,9 @@
+// Green oaks instead of white ones against the sun: puts the component of Assets/scripts/ironvale_leaves.csx into the open scene (master, or the play scene before play_scene.cs), one object "Leaf Light" at the top. Trees are not touched.
+// Safe to run again. The bake carries the object over. The editor itself goes on showing the engine's look; the values work in play mode and in the game. Run: python sb.py cs leaf_light.cs
+var ses = Editor.SceneEditorSession.Active; var s = ses.Scene; if ( Game.IsPlaying || s.Source?.ResourcePath is not ("scenes/ironvale_county.scene" or "scenes/ironvale_play.scene") ) throw new Exception( "open the master or the play scene, not playing" );
+var type = TypeLibrary.GetType( "IronvaleLeaves" ) ?? throw new Exception( "ironvale_leaves.csx did not compile: run living_check.cs" ); var leaf = Material.Load( "models/props/nature/weeds/oak_branches_3.vmat" ); if ( leaf is null || leaf.IsError ) throw new Exception( "leaf material missing" );
+using var scope = s.Push(); int was = 0; foreach ( var g in s.Children.Where( g => g.Name == "Leaf Light" ).ToArray() ) { g.DestroyImmediate(); was++; }
+var root = new GameObject( true, "Leaf Light" ); root.NetworkMode = NetworkMode.Snapshot; var c = root.Components.Create( type, false ); c.GetType().GetProperty( "Leaf" ).SetValue( c, leaf ); c.Enabled = true; ses.HasUnsavedChanges = true;
+var single = s.GetAllComponents<ModelRenderer>().Where( r => r.Model is not null && r.Model.Materials.Contains( leaf ) ).GroupBy( r => System.IO.Path.GetFileNameWithoutExtension( r.Model.Name ) ).ToDictionary( g => g.Key, g => g.Count() ); var store = s.GetSystem<Sandbox.Clutter.ClutterGridSystem>().Storage;
+var painted = store.ModelPaths.Where( p => Model.Load( p ).Materials.Contains( leaf ) ).ToDictionary( p => System.IO.Path.GetFileNameWithoutExtension( p ), p => store.GetInstances( p ).Count() );
+return new { scene = s.Source.ResourcePath, replaced = was, single, painted };

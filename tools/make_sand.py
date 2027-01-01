@@ -52,5 +52,5 @@ for y in range(N):
 for n, c, d in (("ironvale_sand_color.png", 3, col), ("ironvale_sand_normal.png", 3, nor), ("ironvale_sand_rough.png", 1, rough), ("ironvale_sand_ao.png", 1, ao), ("ironvale_sand_height.png", 1, hgt)):
     png(n, c, d)
 P = "materials/ironvale_terrain/ironvale_sand_"
-(OUT / "ironvale_sand.tmat").write_text(json.dumps({"AlbedoImage": P + "color.png", "RoughnessImage": P + "rough.png", "NormalImage": P + "normal.png", "HeightImage": P + "height.png", "AOImage": P + "ao.png", "UVScale": 5, "Metalness": 0, "NormalStrength": 0.6, "HeightBlendStrength": 1, "Surface": "surfaces/sand.surface", "__references": [], "__version": 0}, indent=2), "utf-8")
+(OUT / "ironvale_sand.tmat").write_text(json.dumps({"AlbedoImage": P + "color.png", "RoughnessImage": P + "rough.png", "NormalImage": P + "normal.png", "HeightImage": P + "height.png", "AOImage": P + "ao.png", "UVScale": 5, "Metalness": 0, "NoTiling": True, "NormalStrength": 0.6, "HeightBlendStrength": 1, "Surface": "surfaces/sand.surface", "__references": [], "__version": 0}, indent=2), "utf-8")
 print("sand written to", OUT)

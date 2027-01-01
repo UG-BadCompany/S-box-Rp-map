@@ -1,0 +1,4 @@
+param([string]$out,[string[]]$names)
+Add-Type -AssemblyName System.Drawing; $s='C:\Users\USER\Desktop\buildrp map\docs\shots'; $r=[math]::Ceiling($names.Count/2); $o=New-Object Drawing.Bitmap 1600,(400*$r); $g=[Drawing.Graphics]::FromImage($o); $g.InterpolationMode='HighQualityBicubic'; $f=New-Object Drawing.Font 'Arial',14
+for($i=0;$i -lt $names.Count;$i++){ $m=[Drawing.Image]::FromFile("$s\$($names[$i]).png"); $x=($i%2)*800; $y=[math]::Floor($i/2)*400; $g.DrawImage($m,$x,$y,800,400); $g.DrawString($names[$i],$f,[Drawing.Brushes]::Red,$x+4,$y+4); $m.Dispose() }
+$o.Save("$s\$out.jpg",[Drawing.Imaging.ImageFormat]::Jpeg); $g.Dispose(); $o.Dispose()

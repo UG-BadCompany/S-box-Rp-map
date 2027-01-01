@@ -5,7 +5,7 @@ int meshes = 0, facesTotal = 0, noTriangles = 0, slivers = 0; var rows = new Lis
 foreach ( var c in s.GetAllComponents<MeshComponent>() )
 {
 	if ( c.Mesh is null ) continue; cancellationToken.ThrowIfCancellationRequested(); meshes++; var m = c.Mesh; var drawn = new HashSet<string>();
-	int tris = c.Model is null ? 0 : c.Model.GetIndices().Length / 3;
+	int tris = (c.Model?.GetIndices()?.Length ?? 0) / 3; if ( tris == 0 && m.FaceHandles.Any() ) errors[$"no triangles at all: {c.GameObject.Root?.Name}/{c.GameObject.Name}"] = m.FaceHandles.Count();
 	for ( int t = 0; t < tris; t++ ) { try { var f = m.TriangleToFace( t ); if ( f.IsValid ) drawn.Add( f.ToString() ); } catch ( Exception e ) { errors[e.Message] = errors.GetValueOrDefault( e.Message ) + 1; break; } }
 	foreach ( var f in m.FaceHandles )
 	{

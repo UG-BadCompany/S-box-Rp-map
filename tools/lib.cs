@@ -1,4 +1,4 @@
-// Shared builder library, joined in front of build scripts by `sb.py cs lib.cs <script>`.
+﻿// Shared builder library, joined in front of build scripts by `sb.py cs lib.cs <script>`.
 // Metres in, inches out. Faces are wound counter-clockwise seen from outside.
 const float U = 39.37008f;
 var scene = Editor.SceneEditorSession.Active.Scene;
@@ -97,6 +97,29 @@ GameObject Put( string id, Vector3 at, float yaw, GameObject parent, float scale
 	var r = go.Components.Create<ModelRenderer>(); r.Model = m; if ( tint is Color t ) r.Tint = t;
 	if ( solid && (m.Physics?.Parts.Count ?? 0) > 0 ) { var c = go.Components.Create<ModelCollider>(); c.Model = m; c.Static = true; }
 	go.Enabled = true; return go;
+}
+// ---- Ironvale's own models (docs/KIT_GUIDE.md). KitPut places one model in one colour version. KitAny picks from a list of "model" or "model:version"
+// and avoids what already stands near, so that no spot shows rows of the same thing. Rows that must match (a cinema, one cafe's set) use KitPut.
+var kitSeen = new List<(string id, string version, Vector3 at)>();
+GameObject KitPut( string id, Vector3 at, float yaw, GameObject parent, string version = null, float scale = 1, Rotation? rot = null, bool solid = true, Color? tint = null )
+{
+	if ( modelCache.TryGetValue( id, out var same ) && !(same?.Name ?? "").Contains( "ironvale_kit" ) ) { modelCache.TryGetValue( "kit/" + id, out same ); if ( same is null ) { same = Model.Load( $"models/ironvale_kit/{id}.vmdl" ); if ( same is null || same.IsError ) throw new Exception( "kit model " + id ); modelCache["kit/" + id] = same; } id = "kit/" + id; }   // an engine model has the same name
+	if ( !modelCache.TryGetValue( id, out var m ) ) { m = Model.Load( $"models/ironvale_kit/{id}.vmdl" ); if ( m is null || m.IsError ) throw new Exception( "kit model " + id ); modelCache[id] = m; }
+	if ( version is not null && version != "default" && !Enumerable.Range( 0, m.MaterialGroupCount ).Any( i => m.GetMaterialGroupName( i ) == version ) ) throw new Exception( $"kit model {id} has no version {version}" );
+	var g = Put( id, at, yaw, parent, scale, rot, solid, tint ); if ( version is not null && version != "default" ) g.Components.Get<ModelRenderer>().MaterialGroup = version; kitSeen.Add( (id, version ?? "default", at) ); return g;
+}
+GameObject KitAny( string choices, Vector3 at, float yaw, GameObject parent, float near = 9, bool solid = true )
+{
+	var c = choices.Split( ' ', StringSplitOptions.RemoveEmptyEntries ).Select( s => s.Split( ':' ) ).Select( s => (id: s[0], version: s.Length > 1 ? s[1] : "default") ).ToArray();
+	float Cost( (string id, string version) q ) => kitSeen.Where( k => k.id == q.id && (k.at - at).Length < near ).Sum( k => (k.version == q.version ? 3f : 1f) * (1.2f - (k.at - at).Length / near) );
+	int seed = Math.Abs( HashCode.Combine( (int)MathF.Round( at.x * 4 ), (int)MathF.Round( at.y * 4 ) ) % 9973 ); var best = c.Select( ( q, i ) => (q, cost: Cost( q ) + ((seed + i * 37) % 101) / 400f) ).OrderBy( x => x.cost ).First().q;
+	return KitPut( best.id, at, yaw, parent, best.version, 1, null, solid );
+}
+// Hanging kit lights (light_dome, light_drum ...): at = point on the ceiling, drop = wanted height from there to the lowest point. Takes _s, _m or _l, whichever is nearest.
+GameObject HangAny( string choices, Vector3 at, float drop, GameObject parent, float yaw = 0, float near = 9 )
+{
+	string Sized( string q ) { var c = q.Split( ':' ); string best = null; float off = 1e9f; foreach ( var s in new[] { "_s", "_m", "_l", "_x" } ) { var id = c[0] + s; if ( !modelCache.TryGetValue( id, out var m ) ) { var p = $"models/ironvale_kit/{id}.vmdl"; if ( Editor.AssetSystem.FindByPath( p ) is null ) continue; m = Model.Load( p ); if ( m is null || m.IsError ) continue; modelCache[id] = m; } float d = MathF.Abs( -m.Bounds.Mins.z / U - drop ); if ( d < off ) { off = d; best = id; } } return (best ?? throw new Exception( "no hanging light " + c[0] )) + (c.Length > 1 ? ":" + c[1] : ""); }
+	return KitAny( string.Join( ' ', choices.Split( ' ', StringSplitOptions.RemoveEmptyEntries ).Select( Sized ) ), at, yaw, parent, near, false );
 }
 PointLight Lamp( Vector3 at, float metres, Color c, GameObject parent, bool shadows = false )
 {

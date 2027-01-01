@@ -4,8 +4,8 @@ const string S = "models/sbox/", MS = "materials/sbox/", ST = S + "street/street
 const string WALK = "conc_pol_pnt_01", PAVER = "pavement_tile_01", PLAIN = "floor_painted_asphalt", ASPH = "floor_asphalt_b", METAL = "metal_painted_c", TACTILE = "pavement_tactile_trim_a";
 const string DIRT = "floor_dirt_a", GLASS = MS + "glass/glass_a.vmat", EMIT = MS + "fx/light_100.vmat", BRICK = "wall_brick_d", CRACK = "decal_asphalt_crack_line", PATCHD = "decal_asphalt_patch_a";
 await Mats( WALK, PAVER, PLAIN, ASPH, METAL, TACTILE, DIRT, GLASS, EMIT, BRICK, CRACK, PATCHD );
-const string BENCH = S + "park/timber_park_bench/timber_park_bench.vmdl", CABL = S + "street/street_cabinets/street_cabinet_large.vmdl", STOP = ST + "sign_stop.vmdl", GRIT = S + "street/grit_bin/grit_bin.vmdl";
-await Models( $"street_lamp_short oak_tree_3 street_bin street_cabinet_medium street_cabinet_small pavement_sewer_element_a bike_rack beech_bush_regular_small beech_hedge_40x128 {BENCH} {CABL} {STOP} {GRIT}" );
+const string STOP = ST + "sign_stop.vmdl", GRIT = S + "street/grit_bin/grit_bin.vmdl";
+await Models( $"oak_tree_3 models/ironvale_kit/oak_tree_street_oval.vmdl models/ironvale_kit/oak_tree_street_round.vmdl models/ironvale_kit/oak_tree_street_vase.vmdl models/ironvale_kit/oak_tree_street_slim.vmdl pavement_sewer_element_a tallgrass_c grass_clump_a beech_bush_regular_small beech_hedge_40x128 {STOP} {GRIT}" );
 repeat[ASPH] = 4; repeat[WALK] = 3; repeat[PLAIN] = 2; repeat[METAL] = 2;
 var root = Root( "Downtown Streets" );
 Vector3 V3( float x, float y, float z ) => new( x, y, z );
@@ -199,17 +199,17 @@ void Chain( string name, (string id, bool back)[] sides, bool closed, float widt
 		B( flat && car ? "walkdark" : "walk" ); for ( int r = 1; r < rings.Length; r++ ) Up( WALK, Pt( a, r ), Pt( b, r ), Pt( b, r + 1 ), Pt( a, r + 1 ) );
 		var ba = Pt( a, 9 ); var bb = Pt( b, 9 ); if ( (ba - bb).Length > .02f ) { B( "walk" ); Quad( WALK, bb - Vector3.Up * .35f, ba - Vector3.Up * .35f, ba, bb ); }
 		// gutter pan
-		B( "gutter" ); Vector3 Gu( (Vector2 k, Vector2 d, Vector2 b, float ez) e, float r ) { var p = e.k - e.d * r; float z = RoadZ( p.x, p.y ); return V3( p.x, p.y, (float.IsNaN( z ) ? e.ez : MathF.Max( z, e.ez )) + .008f ); } Up( WALK, Gu( ea, -.01f ), Gu( eb, -.01f ), Gu( eb, .28f ), Gu( ea, .28f ) );
+		B( "gutter" ); Vector3 Gu( (Vector2 k, Vector2 d, Vector2 b, float ez) e, float r ) { var p = e.k - e.d * r; float z = RoadZ( p.x, p.y ); return V3( p.x, p.y, (float.IsNaN( z ) ? e.ez : MathF.Max( z, e.ez )) + .013f ); } Up( WALK, Gu( ea, -.01f ), Gu( eb, -.01f ), Gu( eb, .28f ), Gu( ea, .28f ) );
 		// joint lines along the pavement
-		B( "joint" ); int last = rings.Length - 1; void Line( Vector3 p, Vector3 q ) { var e = q - p; if ( e.Length < .1f ) return; var sd = new Vector3( -e.y, e.x, 0 ).Normal * .007f; var up = Vector3.Up * .005f; Up( PLAIN, p - sd + up, q - sd + up, q + sd + up, p + sd + up ); }
+		B( "joint" ); int last = rings.Length - 1; void Line( Vector3 p, Vector3 q ) { var e = q - p; if ( e.Length < .1f ) return; var sd = new Vector3( -e.y, e.x, 0 ).Normal * .007f; var up = Vector3.Up * .011f; Up( PLAIN, p - sd + up, q - sd + up, q + sd + up, p + sd + up ); }
 		Vector3 Across( float s, float t ) => Vector3.Lerp( Pt( s, last ), Pt( s, 9 ), t ); if ( !core ) Line( Pt( a, 1 ), Pt( b, 1 ) ); if ( rings.Length == 2 ) Line( Across( a, .5f ), Across( b, .5f ) );
 	}
 	// cross joints every 1.5 m, kerb stones every 1.8 m, a few relaid slabs
 	{
 		int last = rings.Length - 1; for ( float s = .75f; s < len - .1f; s += 1.5f )
 		{
-			var p = Pt( s, last ); var q = Pt( s, 9 ); var e = q - p; if ( e.Length < .4f ) continue; var up = Vector3.Up * .005f; B( "joint" ); void J( Vector3 g, Vector3 h ) { var c = h - g; var sd = new Vector3( -c.y, c.x, 0 ).Normal * .007f; Up( PLAIN, g - sd + up, h - sd + up, h + sd + up, g + sd + up ); } J( p, q ); if ( last == 2 ) J( Pt( s, 1 ), p );
-			if ( rnd.NextDouble() < .07 && s + 1.5f < len && (V2( Pt( s + 1.5f, 9 ) - q )).Length > 1.2f && last == 1 ) { var p1 = Pt( s + 1.5f, last ); var q1 = Pt( s + 1.5f, 9 ); bool inner = rnd.NextDouble() < .5; float t0 = inner ? 0 : .5f, t1 = inner ? .5f : 1; var lf = Vector3.Up * .0025f; B( "slab" ); Up( WALK, Vector3.Lerp( p, q, t0 ) + lf, Vector3.Lerp( p1, q1, t0 ) + lf, Vector3.Lerp( p1, q1, t1 ) + lf, Vector3.Lerp( p, q, t1 ) + lf ); }
+			var p = Pt( s, last ); var q = Pt( s, 9 ); var e = q - p; if ( e.Length < .4f ) continue; var up = Vector3.Up * .011f; B( "joint" ); void J( Vector3 g, Vector3 h ) { var c = h - g; var sd = new Vector3( -c.y, c.x, 0 ).Normal * .007f; Up( PLAIN, g - sd + up, h - sd + up, h + sd + up, g + sd + up ); } J( p, q ); if ( last == 2 ) J( Pt( s, 1 ), p );
+			if ( rnd.NextDouble() < .07 && s + 1.5f < len && (V2( Pt( s + 1.5f, 9 ) - q )).Length > 1.2f && last == 1 ) { var p1 = Pt( s + 1.5f, last ); var q1 = Pt( s + 1.5f, 9 ); bool inner = rnd.NextDouble() < .5; float t0 = inner ? 0 : .5f, t1 = inner ? .5f : 1; var lf = Vector3.Up * .0055f; B( "slab" ); Up( WALK, Vector3.Lerp( p, q, t0 ) + lf, Vector3.Lerp( p1, q1, t0 ) + lf, Vector3.Lerp( p1, q1, t1 ) + lf, Vector3.Lerp( p, q, t1 ) + lf ); }
 		}
 		for ( float s = .3f; s < len - .05f; s += 1.8f ) { if ( Drop( s ) > 0 ) continue; var p = Pt( s, -1 ); var q = Pt( s, 0 ); var ev = Ev( s ); var sd = new Vector3( -ev.d.y, ev.d.x, 0 ) * .005f; var up = Vector3.Up * .003f; var o = V3( ev.d.x, ev.d.y, 0 ) * -.003f; B( "joint" ); Up( PLAIN, p - sd + up + o, q - sd + up, q + sd + up, p + sd + up + o ); var lo = p.WithZ( ev.ez ); Quad( PLAIN, lo - sd * -1 + o, lo - sd + o, p - sd + up + o, p + sd + up + o ); }
 	}
@@ -320,6 +320,7 @@ float Yaw( Vector2 v ) => MathF.Atan2( v.y, v.x ) * 57.29578f;
 
 // doors that other blocks have already hung near the pavement stay clear; trees also keep off large lettering
 var noTree = kerbs.Keys.ToDictionary( k => k, k => new List<(float s, float half)>() ); int doorsSeen = 0;
+var treeOff = kerbs.Keys.ToDictionary( k => k, k => new List<(float s, float half)>() );   // kept free of trees only: views of signs, stops and lamps
 void Avoid( Vector3 at, float half, bool all ) { var p = V2( at ); foreach ( var (c, l) in kerbs ) { int b = -1; float bd = 9; for ( int i = 0; i < l.Count; i++ ) { float d = (V2( l[i].k ) - p).Length; if ( d < bd && Vector2.Dot( p - V2( l[i].k ), l[i].d ) > 3 ) { bd = d; b = i; } } if ( b >= 0 ) { if ( all ) { occ[c].Add( (b * .5f, half) ); doorsSeen++; } else noTree[c].Add( (b * .5f, half) ); } } }
 foreach ( var d in scene.GetAllComponents<Sandbox.Mapping.Door>() ) { var at = d.WorldPosition / U; if ( d.GameObject.Root != root && at.z > 42.8f && at.z < 45.5f && at.x > -530 && at.x < -128 && at.y > -392 && at.y < 12 ) Avoid( at, 1f, true ); }
 foreach ( var x in scene.GetAllComponents<TextRenderer>() ) { var at = x.WorldPosition / U; if ( x.GameObject.Root != root && x.Scale * .7f * x.TextScope.FontSize / U > .34f && at.z > 43.4f && at.z < 51 && at.x > -530 && at.x < -128 && at.y > -392 && at.y < 12 ) Avoid( at, Math.Clamp( x.TextScope.Text.Length * x.Scale * .7f * x.TextScope.FontSize / U * .32f, 1.2f, 4.5f ), false ); }
@@ -329,13 +330,11 @@ for ( int i = 0; i < 8; i++ ) Avoid( V3( -392.8f + i * 5.4f, -280.5f, 43 ), 1.6f
 // ---------- signals ----------
 int signals = 0; var sigObjects = Group( "Junction models" );
 void Head( Vector3 top, Vector3 face, int lit )
-{
-	var f = (V3( top.x, top.y, 0 ) + face * .1f, V3( -face.y, face.x, 0 ), face); B( "black" ); OB( f, METAL, -.17f, .17f, -.1f, .1f, top.z - 1.08f, top.z ); OB( f, METAL, -.28f, .28f, -.115f, -.1f, top.z - 1.2f, top.z + .12f ); var r = V3( -face.y, face.x, 0 );
-	for ( int i = 0; i < 3; i++ ) { var c = V3( top.x, top.y, top.z - .19f - i * .35f ) + face * .2f; B( i != lit ? "darkpipe" : i == 0 ? "red" : i == 1 ? "amber" : "green" ); Face( i == lit ? EMIT : METAL, Enumerable.Range( 0, 12 ).Select( j => c + (r * MathF.Cos( j * MathF.Tau / 12 ) + Vector3.Up * MathF.Sin( j * MathF.Tau / 12 )) * .125f + face * .02f ).ToArray() ); B( "darkpipe" ); for ( int j = 0; j < 6; j++ ) { float t0 = MathF.PI * (-.1f + 1.2f * j / 6), t1 = MathF.PI * (-.1f + 1.2f * (j + 1) / 6); Vector3 Q( float t, float d ) => c + (r * MathF.Cos( t ) + Vector3.Up * MathF.Sin( t )) * .15f + face * d; Face( METAL, new[] { Q( t0, 0 ), Q( t1, 0 ), Q( t1, .22f ), Q( t0, .22f ) } ); Face( METAL, new[] { Q( t0, .22f ), Q( t1, .22f ), Q( t1, 0 ), Q( t0, 0 ) } ); } }
-}
+	=> KitPut( "signal_head", top, Yaw( V2( face ) ) + 90, sigObjects, lit == 0 ? null : lit == 1 ? "amber" : "green" );	// kit models face -y, hence the 90
 void Blade( Vector3 c, Vector3 face, string s, float cap = .15f, bool both = true )
 {
-	float w = s.Length * cap * .47f + .12f; var f = (c.WithZ( 0 ), V3( -face.y, face.x, 0 ), face); B( "signgreen" ); OB( f, PLAIN, -w, w, -.012f, .012f, c.z - cap * 1.05f, c.z + cap * 1.05f ); Text( s, c + face * .028f + Vector3.Up * .005f, face, cap, Color.White ); if ( both ) Text( s, c - face * .028f + Vector3.Up * .005f, -face, cap, Color.White );
+	// lettering only: the boards belong to the models sign_mast_blade and sign_street_pole
+	float o = cap > .15f ? .026f : .012f; Text( s, c + face * o + Vector3.Up * .005f, face, cap, Color.White ); if ( both ) Text( s, c - face * o + Vector3.Up * .005f, -face, cap, Color.White );
 }
 for ( int v = 0; v < 5; v++ ) for ( int h = 0; h < 5; h++ )
 {
@@ -345,95 +344,99 @@ for ( int v = 0; v < 5; v++ ) for ( int h = 0; h < 5; h++ )
 		bool cf = v == 2 && h == 2; var (_, outd) = OnRoad( a.road, a.s + a.dir * (a.half + 5), a.dir ); var go = -outd; var right = new Vector2( go.y, -go.x ); float hv = HalfAt( a.road, a.s + a.dir * (a.half + 5) ); bool ns = MathF.Abs( go.y ) > .7f;
 		if ( cf && (ns ? go.y > 0 : go.x > 0) ) continue;	// both of these are on the pole that downtown.cs already has
 		var want = J + go * (a.half + 1.5f) + right * (hv + 1.5f); var (c, s, dist) = Nearest( want ); if ( c == "C3R2" && dist > 6 ) continue; var pole = In( c, s, 1.05f ); occ[c].Add( (s, .9f) ); signals++;
-		var face = D3( -go ); B( "pipe" ); Lathe( METAL, pole, 12, (.2f, 0), (.2f, .06f), (.13f, .08f), (.1f, 6.4f), (.03f, 6.5f) ); float lat = Vector2.Dot( V2( pole ) - J, right ), len = lat - .5f; var dir = D3( -right ); var o = pole + Vector3.Up * 5.75f; Tube( METAL, o, o + dir * len + Vector3.Up * .35f, .075f, .04f, 10 );
+		var face = D3( -go ); KitPut( "signal_pole", pole, Yaw( V2( face ) ) + 90, sigObjects, "black" ); float lat = Vector2.Dot( V2( pole ) - J, right ), len = lat - .5f; var dir = D3( -right ); var o = pole + Vector3.Up * 5.75f; KitPut( "signal_arm", o, Yaw( V2( dir ) ), sigObjects, "black" ).WorldScale = new Vector3( len / 6f, 1, 1 );
 		foreach ( float t in new[] { len - .35f, MathF.Max( len - 3.2f, 1.2f ) } ) Head( o + dir * t + Vector3.Up * (.35f * t / len - .15f), face, cf ? 0 : ns ? 2 : 0 );
-		var sg = o + dir * 2.1f + Vector3.Up * .1f + face * .09f; B( "pipe" ); var fs = (sg.WithZ( 0 ), V3( -face.y, face.x, 0 ), face); foreach ( float x in new[] { -.55f, .55f } ) OB( fs, METAL, x - .02f, x + .02f, -.04f, -.012f, sg.z - .55f, sg.z + .04f ); Blade( sg - Vector3.Up * .36f, face, names[a.cross], .17f );
-		foreach ( var pf in new[] { face, dir } ) { var f = (pole.WithZ( 0 ) + pf * .2f, V3( -pf.y, pf.x, 0 ), pf); B( "black" ); OB( f, METAL, -.22f, .22f, -.1f, .1f, 45.7f, 46.14f ); OB( f, METAL, -.07f, .07f, -.12f, .03f, 44.1f, 44.32f ); bool walk = ns == (pf == face) && !cf; B( walk ? "white" : "red" ); OB( f, EMIT, -.05f, .05f, .1f, .105f, 45.82f, 46.04f, false ); foreach ( float x in new[] { -.11f, .09f } ) OB( f, EMIT, x, x + .025f, .1f, .105f, 45.86f, 46.06f, false ); }
+		var sg = o + dir * 2.1f + Vector3.Up * (.35f * 2.1f / len); KitPut( "sign_mast_blade", sg, Yaw( V2( face ) ) + 90, sigObjects ); Blade( sg - Vector3.Up * .36f, face, names[a.cross], .17f );
+		foreach ( var pf in new[] { face, dir } ) { bool walk = ns == (pf == face) && !cf; KitPut( "signal_walk", pole.WithZ( 45.93f ) + pf * .115f, Yaw( V2( pf ) ) + 90, sigObjects, walk ? "walk" : null ); }
 	}
 	else
 	{	// a name post on one corner, both blades readable from both sides
-		var q = new Vector2( v == 0 ? 1 : -1, h == 4 ? 1 : v == 4 ? 1 : -1 ); if ( h == 0 ) q.y = -1; var (c, s, _) = Nearest( J + new Vector2( q.x * 6.5f, q.y * 6.5f ) ); var p = In( c, s, .8f ); occ[c].Add( (s, .6f) ); B( "pipe" ); Tube( METAL, p, p + Vector3.Up * 3.35f, .035f, -1, 8 );
-		Blade( p + Vector3.Up * 3.02f, V3( 0, -1, 0 ), names[Hs[h]] ); Blade( p + Vector3.Up * 3.36f, V3( -1, 0, 0 ), names[Vs[v]] );
+		var q = new Vector2( v == 0 ? 1 : -1, h == 4 ? 1 : v == 4 ? 1 : -1 ); if ( h == 0 ) q.y = -1; var (c, s, _) = Nearest( J + new Vector2( q.x * 6.5f, q.y * 6.5f ) ); var p = In( c, s, .8f ); occ[c].Add( (s, .6f) ); KitPut( "sign_street_pole", p, 0, sigObjects );
+		Blade( p + Vector3.Up * 2.70f, V3( 0, -1, 0 ), names[Hs[h]], .105f ); Blade( p + Vector3.Up * 2.46f, V3( -1, 0, 0 ), names[Vs[v]], .105f );
 	}
 }
 foreach ( var (p, face) in stops ) { var (c, s, _) = Nearest( p ); foreach ( var e in ramps.Where( q => q.car ) ) { var (c2, s2, d2) = Nearest( e.p ); if ( c2 == c && d2 < 2 && MathF.Abs( s - s2 ) < e.half + .7f ) s = s2 + MathF.Sign( s - s2 ) * (e.half + .7f); } occ[c].Add( (s, .5f) ); Put( STOP, In( c, s, .65f ), Yaw( face ), sigObjects ); }
 
 {	// stop sign and names where Blackpine Road comes out
-	var (c, s, _) = Nearest( new Vector2( -321.8f, -402.4f ) ); var d = roads["throat"].t[6]; var p = In( c, s, .6f ); area = c; occ[c].Add( (s, .6f) ); Put( STOP, p, Yaw( d ), sigObjects ); B( "pipe" ); Tube( METAL, p + Vector3.Up * 2.6f, p + Vector3.Up * 3.45f, .03f, -1, 8 ); Blade( p + Vector3.Up * 3.02f, D3( d ), "Granite St" ); Blade( p + Vector3.Up * 3.36f, D3( Left( d ) ), "Blackpine Rd" );
+	var (c, s, _) = Nearest( new Vector2( -321.8f, -402.4f ) ); var d = roads["throat"].t[6]; var p = In( c, s, .6f ); area = c; occ[c].Add( (s, .6f) ); Put( STOP, p, Yaw( d ), sigObjects ); var np = In( c, s + 1.3f, .7f ); occ[c].Add( (s + 1.3f, .5f) ); KitPut( "sign_street_pole", np, Yaw( d ) + 90, sigObjects ); Blade( np + Vector3.Up * 2.70f, D3( d ), "Granite St", .105f ); Blade( np + Vector3.Up * 2.46f, D3( Left( d ) ), "Blackpine Rd", .105f );
 }
 
 // ---------- furniture ----------
 var rng = new Random( 41 ); float TREE = 6.6f / (modelCache["oak_tree_3"].Bounds.Size.z / U);	// scale 1 is a tree 6.6 m tall
+string[] STREET = { "oak_tree_street_oval", "oak_tree_street_round", "oak_tree_street_slim", "oak_tree_street_vase" };	// kit_tree.py: no twig under 4.1 m from 0.8 m off the trunk on, at the smallest scale used here (0.94)
  var furniture = Group( "Furniture" ); var lampRoot = Group( "Lamps" ); var treeRoot = Group( "Trees" ); int lampCount = 0, trees = 0, meters = 0, shelters = 0; var lampAt = new List<Vector3>();
 bool Bay( string chain, string road ) => road == "capitol" && chain[1] == '1' || road == "union" && chain[1] == '4' || road == "canal" && chain[^1] == '2' || road == "market" && chain[^1] == '3';
 var shelterSides = new HashSet<string> { "C2R1 civic", "C3R3 civic", "C1R2 foundry", "C3R3 foundry", "C2R3 foundry", "C2R2 civic", "C4R4 market", "C1R4 market", "C2R1 canal", "C4R1 canal" };
-void Tree( Vector3 p, Vector2 d, float scale )
+const string BINS = "bin_hooded:black bin_square bin_slatted bin_hooded bin_hooded:grey bin_square:teak";
+// middle of every fire escape on a street: trees beside them get the slim crown (2.7 m from the trunk, the others up to 3.6)
+var escapes = new Vector2[] { new( -499.55f, -301.7f ), new( -488.55f, -301.7f ), new( -377.55f, -301.7f ), new( -319.9f, -31.2f ), new( -237.5f, -48f ) };
+void Tree( Vector3 p, Vector2 d, float scale, bool ring )
 {
-	var f = Fr( p.x, p.y, -d.x, -d.y ); float z = p.z; B( "dirt" ); FQ( f, DIRT, V3( -.58f, .5f, z + .01f ), V3( .58f, .5f, z + .01f ), V3( .58f, -.5f, z + .01f ), V3( -.58f, -.5f, z + .01f ) );
-	B( "iron" ); void Fl( float a0, float a1, float d0, float d1 ) => FQ( f, METAL, V3( a0, d1, z + .018f ), V3( a1, d1, z + .018f ), V3( a1, d0, z + .018f ), V3( a0, d0, z + .018f ) ); Fl( -.62f, .62f, .47f, .54f ); Fl( -.62f, .62f, -.54f, -.47f ); Fl( -.62f, -.55f, -.47f, .47f ); Fl( .55f, .62f, -.47f, .47f );
-	for ( int i = 0; i < 9; i++ ) { float a = -.48f + i * .12f; if ( MathF.Abs( a ) > .2f ) Fl( a - .03f, a + .03f, -.47f, .47f ); else { Fl( a - .03f, a + .03f, .2f, .47f ); Fl( a - .03f, a + .03f, -.47f, -.2f ); } }
-	var t = Put( "oak_tree_3", p - Vector3.Up * .04f, rng.Next( 360 ), treeRoot, scale * TREE, null, false ); var cap = t.Components.Create<CapsuleCollider>(); cap.Start = Vector3.Zero; cap.End = Vector3.Up * 60 / TREE; cap.Radius = 5 / TREE; cap.Static = true; trees++;
+	KitPut( ring ? "tree_grate_round" : "tree_grate_bars", p + Vector3.Up * .012f, Yaw( d ), treeRoot );
+	KitPut( escapes.Any( q => (q - V2( p )).Length < 10 ) ? "oak_tree_street_slim" : STREET[(int)MathF.Abs( p.x * .37f + p.y * .53f ) % 4], p - Vector3.Up * .04f, rng.Next( 360 ), treeRoot, null, .94f + (scale - 1.15f) * .4f ); trees++;
 }
-void Meter( Vector3 p, Vector2 d )
-{
-	var n = D3( d ); var u = D3( Left( d ) ); B( "darkpipe" ); Tube( METAL, p, p + Vector3.Up * 1.05f, .03f, -1, 6, false ); Lathe( METAL, p, 8, (.07f, 0), (.03f, .04f) );
-	foreach ( int s in new[] { -1, 1 } ) { B( "darkpipe" ); var c = p + u * s * .11f + Vector3.Up * 1.02f; Lathe( METAL, c, 8, (.05f, 0), (.085f, .1f), (.09f, .26f), (.03f, .42f) ); var f = Fr( c.x, c.y, d.x, d.y ); B( "alu" ); FQ( f, METAL, V3( -.045f, .092f, c.z + .13f ), V3( .045f, .092f, c.z + .13f ), V3( .045f, .092f, c.z + .23f ), V3( -.045f, .092f, c.z + .23f ) ); }
-	B( "darkpipe" ); Bar( METAL, p - u * .12f + Vector3.Up * 1.02f, p + u * .12f + Vector3.Up * 1.02f, .05f, .05f ); meters++;
-}
-void Hydrant( Vector3 hy, Vector2 d )
-{
-	B( "redpipe" ); Lathe( METAL, hy, 12, (.15f, 0), (.15f, .05f), (.105f, .06f), (.105f, .5f), (.135f, .51f), (.135f, .56f), (.105f, .66f), (.05f, .72f), (.03f, .73f), (.03f, .78f) ); foreach ( var e in new[] { Left( d ), -Left( d ), -d } ) { var o = hy + Vector3.Up * .4f; var v = D3( e ); Tube( METAL, o + v * .08f, o + v * .16f, .055f, -1, 10 ); Tube( METAL, o + v * .16f, o + v * .19f, .065f, -1, 10 ); }
-}
+// Kit models face -y: a piece looking along v stands at Yaw( v ) + 90.
+void Meter( Vector3 p, Vector2 d, string road ) { KitPut( road is "canal" or "market" ? "parking_meter_single" : "parking_meter_twin", p, Yaw( d ) + 90, furniture, road is "union" ? "navy" : road is "market" ? "green" : null ); meters++; }
+void Hydrant( Vector3 hy, Vector2 d ) => KitAny( "hydrant_classic hydrant_slim hydrant_classic:butter hydrant_slim:butter", hy, Yaw( -d ) + 90, furniture, 120 );
 void Mailbox( Vector3 p, Vector2 d )
-{	// round-topped collection box, opening to the pavement
-	var f = Fr( p.x, p.y, d.x, d.y ); B( "blue" ); foreach ( float a in new[] { -.24f, .24f } ) foreach ( float e in new[] { -.24f, .24f } ) OB( f, METAL, a - .03f, a + .03f, e - .03f, e + .03f, p.z, p.z + .16f, false ); const int n = 8; var sec = new List<Vector2> { new( -.29f, .15f ), new( .29f, .15f ) }; for ( int i = 0; i <= n; i++ ) { float t = MathF.PI * i / n; sec.Add( new( .29f * MathF.Cos( t ), .98f + .29f * MathF.Sin( t ) ) ); }
-	for ( int i = 0; i < sec.Count; i++ ) { var q = sec[i]; var r = sec[(i + 1) % sec.Count]; FQ( f, METAL, V3( .27f, q.x, p.z + q.y ), V3( .27f, r.x, p.z + r.y ), V3( -.27f, r.x, p.z + r.y ), V3( -.27f, q.x, p.z + q.y ) ); } FQ( f, METAL, sec.Select( q => V3( .27f, q.x, p.z + q.y ) ).Reverse().ToArray() ); FQ( f, METAL, sec.Select( q => V3( -.27f, q.x, p.z + q.y ) ).ToArray() );
-	B( "alu" ); OB( f, METAL, -.17f, .17f, .285f, .32f, p.z + .93f, p.z + .97f ); Text( "MAIL", p + D3( d ) * .296f + Vector3.Up * .6f, D3( d ), .1f, Color.White, 700 );
+{	// letter collection box, opening to the pavement
+	bool round = KitAny( "postbox_round postbox_square postbox_round:green postbox_square:red", p, Yaw( d ) + 90, furniture, 150 ).Name == "postbox_round"; Text( "MAIL", p + D3( d ) * (round ? .300f : .246f) + Vector3.Up * (round ? .64f : .60f), D3( d ), .09f, Color.White, 700 );
 }
 void Shelter( string c, float s, string road )
 {
-	var k = K( c, s ); var p = In( c, s, 0 ); var f = Fr( p.x, p.y, -k.d.x, -k.d.y ); float z = p.z; B( "darkpipe" ); foreach ( float a in new[] { -1.95f, 0, 1.95f } ) OB( f, METAL, a - .035f, a + .035f, -2.03f, -1.96f, z, z + 2.35f, false ); foreach ( float a in new[] { -1.95f, 1.95f } ) OB( f, METAL, a - .035f, a + .035f, -.92f, -.85f, z, z + 2.35f, false );
-	OB( f, METAL, -2.1f, 2.1f, -2.15f, -.7f, z + 2.35f, z + 2.45f ); OB( f, METAL, -1.95f, 1.95f, -2.02f, -1.97f, z + .22f, z + .28f ); OB( f, METAL, -1.93f, -1.89f, -1.96f, -.9f, z + .22f, z + .28f ); B( "alu" ); OB( f, METAL, -1.3f, 1.3f, -1.9f, -1.52f, z + .44f, z + .49f ); foreach ( float a in new[] { -1f, 1f } ) OB( f, METAL, a - .03f, a + .03f, -1.75f, -1.68f, z, z + .44f, false ); OB( f, METAL, -2.12f, 2.12f, -.7f, -.68f, z + 2.3f, z + 2.5f );
-	B( "glass" ); foreach ( var (a0, a1) in new[] { (-1.91f, -.04f), (.04f, 1.91f) } ) OB( f, GLASS, a0, a1, -2f, -1.99f, z + .28f, z + 2.3f ); OB( f, GLASS, -1.95f, -1.94f, -1.95f, -.93f, z + .28f, z + 2.3f );
-	B( "white" ); OB( f, PLAIN, 1.05f, 1.75f, -1.985f, -1.97f, z + .95f, z + 1.95f ); var n = f.n; Text( "CITY BUS", At( f, 0, -.672f, z + 2.4f ), n, .11f, ink, 700 ); Text( "ROUTE 4", At( f, 1.4f, -1.965f, z + 1.75f ), n, .07f, ink, 700 ); Text( "Downtown Loop", At( f, 1.4f, -1.965f, z + 1.6f ), n, .045f, ink ); Text( names[road], At( f, 1.4f, -1.965f, z + 1.48f ), n, .045f, ink );
-	// flag pole and a painted stop box on the road
-	var fp = At( f, 3.1f, -.5f, z ); B( "pipe" ); Tube( METAL, fp, fp + Vector3.Up * 2.8f, .03f, -1, 8 ); var g = (fp.WithZ( 0 ) + f.u * .24f, f.n, -f.u); B( "blue" ); OB( g, METAL, -.2f, .2f, -.01f, .01f, z + 2.25f, z + 2.75f ); foreach ( int e in new[] { -1, 1 } ) Text( "BUS", At( g, 0, e * .02f, z + 2.5f ), g.Item3 * e, .1f, Color.White, 700 ); shelters++;
+	var k = K( c, s ); var p = In( c, s, 0 ); bool arch = shelters % 2 == 1; var n = D3( -k.d ); float yaw = Yaw( -k.d ) + 90; var u = Rotation.FromYaw( yaw ).Forward; var o = p - n * 1.35f;
+	KitPut( arch ? "bus_shelter_arched" : "bus_shelter_flat", o, yaw, furniture, shelters % 4 == 2 ? "grey" : shelters % 4 == 3 ? "black" : null );
+	var board = o + u * (arch ? 1.25f : 1.32f) - n * (arch ? .655f : .648f); foreach ( var (t, dz, cap, w) in new[] { ("CITY BUS", 1.85f, .075f, 700), ("ROUTE 4", 1.70f, .07f, 700), ("Downtown Loop", 1.57f, .042f, 600), (names[road], 1.47f, .042f, 600) } ) Text( t, board + Vector3.Up * dz, n, cap, ink, w );
+	if ( !arch ) Text( "CITY BUS", o + n * .797f + Vector3.Up * 2.4f, n, .095f, ink, 700 );
+	var fp = In( c, s + (Vector2.Dot( V2( u ), V2( In( c, s + 1, 0 ) - p ) ) > 0 ? 3.1f : -3.1f), .5f ); KitPut( "bus_stop_flag", fp, Yaw( k.d ), furniture ); foreach ( int e in new[] { -1, 1 } ) Text( "BUS", fp + D3( k.d ) * .25f + u * (e * .017f) + Vector3.Up * 2.48f, u * e, .1f, Color.White, 700 ); shelters++;
+}
+void Cycles( string c, float s, int kind )
+{	// a rack with one or two bicycles, clear of the walking line
+	var k = K( c, s ); float y = Yaw( k.d ) + 90; string b = "bicycle_trail bicycle_road bicycle_cruiser bicycle_road:black bicycle_trail:grey bicycle_cruiser:red bicycle_trail:green";
+	if ( kind == 0 ) { KitPut( "rack_hoops", In( c, s, 1.15f ), y, furniture, "black" ); KitAny( b, In( c, s - .53f, 1.12f ), y + 2, furniture, 60 ); KitAny( b, In( c, s + .22f, 1.18f ), y + 177, furniture, 60 ); }
+	else if ( kind == 1 ) { KitPut( "rack_wave", In( c, s, 1.0f ), y, furniture, "black" ); KitAny( b, In( c, s - .30f, 1.15f ), y + 1, furniture, 60 ); }
+	else foreach ( float x in new[] { -.9f, .9f } ) { KitPut( "rack_ring", In( c, s + x, .7f ), y, furniture ); if ( x > 0 ) KitAny( b, In( c, s + x, .95f ), y + 90, furniture, 60 ); }
 }
 foreach ( var q in new Vector2[] { new( -321, 24 ), new( -104, -186 ), new( -545, -254 ) } ) { var (c, s, _) = Nearest( q ); occ[c].Add( (s, 7) ); }	// keep the view of the route signs open
+foreach ( var q in stops ) { var (c, s, _) = Nearest( q.p ); treeOff[c].Add( (s, 8.5f) ); }
+foreach ( var q in new Vector2[] { new( -319.9f, -31.2f ), new( -237.5f, -48f ) } ) { var (c, s, _) = Nearest( q ); treeOff[c].Add( (s, 4.7f) ); }	// no tree in front of the fire escapes of Calloway Yard
 foreach ( var (c, road, back, s0, s1) in sidesOf )
 {
 	cancellationToken.ThrowIfCancellationRequested(); bool outer = c.Length == 2; area = c; float len = s1 - s0; if ( len < 8 || c.Length == 4 && c[..2] == "??" ) continue; string id = $"{c} {road}";
 	bool core = !outer && (c[1] is '2' or '3' || c is "C4R2" or "C4R3"), bays = !outer && Bay( c, road );
-	if ( shelterSides.Contains( id ) ) { float s = s0 + len * .3f; if ( Take( c, ref s, 3.6f, s0 + 3, s1 - 3, 9 ) ) Shelter( c, s, road ); }
-	int n = Math.Max( 1, (int)MathF.Round( len / (outer ? 34 : 27) ) ); for ( int i = 0; i < n; i++ ) { float s = s0 + (i + .5f) * len / n; int keep = occ[c].Count; occ[c].AddRange( noTree[c] ); bool ok = Take( c, ref s, .35f, s0, s1, 7 ); var mine = occ[c].Last(); occ[c].RemoveRange( keep, occ[c].Count - keep ); if ( ok ) occ[c].Add( mine ); if ( !ok && !Take( c, ref s, .35f, s0, s1 ) ) continue; var k = K( c, s ); var p = In( c, s, .62f ); Put( "street_lamp_short", p, Yaw( -k.d ), lampRoot ); lampAt.Add( p - D3( k.d ) * 2.2f + Vector3.Up * 7.05f ); lampCount++; }
+	if ( shelterSides.Contains( id ) ) { float s = s0 + len * .3f; if ( Take( c, ref s, 3.6f, s0 + 3, s1 - 3, 9 ) ) { Shelter( c, s, road ); occ[c].Add( (s, 5.6f) ); treeOff[c].Add( (s, 11) ); } }   // the wider strip keeps tree crowns off the stop sign
+	int n = Math.Max( 1, (int)MathF.Round( len / (outer ? 34 : 27) ) ); for ( int i = 0; i < n; i++ ) { float s = s0 + (i + .5f) * len / n; int keep = occ[c].Count; occ[c].AddRange( noTree[c] ); bool ok = Take( c, ref s, .35f, s0, s1, 7 ); var mine = occ[c].Last(); occ[c].RemoveRange( keep, occ[c].Count - keep ); if ( ok ) occ[c].Add( mine ); if ( !ok && !Take( c, ref s, .35f, s0, s1 ) ) continue; var k = K( c, s ); var p = In( c, s, .62f ); KitPut( core || road is "civic" ? "lamp_street_arm" : "lamp_street_slim", p, Yaw( -k.d ) + 90, lampRoot, core && road is "foundry" or "market" ? "green" : null ); lampAt.Add( p - D3( k.d ) * 2.2f + Vector3.Up * 7.05f ); lampCount++; treeOff[c].Add( (s, 3.2f) ); }
 	if ( bays )
 	{
 		B( "paint" ); int m = (int)((len - 21) / 6.3f); float off = s0 + (len - m * 6.3f) / 2; bool prev = false;
 		for ( int i = 0; i <= m; i++ )
 		{
 			float s = off + i * 6.3f; bool open = i < m && !occ[c].Any( o => o.half > 1.9f && MathF.Abs( o.s - s - 3.15f ) < o.half + 2.8f ); if ( open || prev ) { var k = K( c, s ); var kk = V2( k.k ); area = c; B( "paint" ); var d = -k.d; Mark( kk, d, PLAIN, .02f, (-.05f, .45f), (.05f, .45f), (.05f, 2.2f), (-.05f, 2.2f) ); Mark( kk, d, PLAIN, .02f, (-.4f, 2.12f), (.4f, 2.12f), (.4f, 2.22f), (-.4f, 2.22f) ); }
-			if ( (open || prev) && (i % 2 == 1 || !open || !prev) ) { float x = s; if ( Take( c, ref x, .25f, s0, s1, 1.5f ) ) Meter( In( c, x, .42f ), K( c, x ).d ); } prev = open;
+			if ( (open || prev) && (i % 2 == 1 || !open || !prev) ) { float x = s; if ( Take( c, ref x, .25f, s0, s1, 1.5f ) ) Meter( In( c, x, .42f ), K( c, x ).d, road ); } prev = open;
 		}
 	}
 	float r = (float)rng.NextDouble();
 	if ( !outer && !back && road is "depot" or "canal" or "foundry" or "market" or "granite" && !outer && !back ) { float s = s0 + 4.5f; if ( Take( c, ref s, .7f, s0, s1, 6 ) ) Hydrant( In( c, s, .7f ), K( c, s ).d ); }
 	if ( core ) for ( float t = s0 + 9 + r * 6; t < s1 - 6; t += 27 )
 	{
-		float s = t; if ( !Take( c, ref s, 1.9f, s0 + 2, s1 - 2, 4 ) ) continue; var k = K( c, s ); Put( BENCH, In( c, s - .5f, .85f ), Yaw( k.d ), furniture ); Put( "street_bin", In( c, s + 1.2f, .75f ), Yaw( k.d ), furniture );
+		float s = t; if ( !Take( c, ref s, 1.9f, s0 + 2, s1 - 2, 4 ) ) continue; var k = K( c, s ); KitAny( "bench_park_cast bench_timber_block:dark bench_stone_block:dark bench_curved:dark bench_park_cast:green bench_stone_block bench_curved bench_timber_block:grey", In( c, s - .5f, .9f ), Yaw( k.d ) + 90, furniture, 60 ); KitAny( BINS, In( c, s + 1.3f, .75f ), Yaw( k.d ) + 90, furniture, 60 );
 	}
-	else if ( !outer ) { float s = s0 + len * (.25f + .5f * r); if ( Take( c, ref s, .6f, s0, s1, 4 ) ) Put( "street_bin", In( c, s, .75f ), Yaw( K( c, s ).d ), furniture ); }
-	if ( !outer && r < .42f ) { float s = s0 + len * .72f; if ( Take( c, ref s, .8f, s0, s1, 4 ) ) Put( r < .16f ? CABL : r < .3f ? "street_cabinet_medium" : "street_cabinet_small", In( c, s, .65f ), Yaw( K( c, s ).d ), furniture ); }
+	else if ( !outer ) { float s = s0 + len * (.25f + .5f * r); if ( Take( c, ref s, .6f, s0, s1, 4 ) ) KitAny( BINS, In( c, s, .75f ), Yaw( K( c, s ).d ) + 90, furniture, 60 ); }
+	if ( !outer && r < .42f ) { float s = s0 + len * .72f; if ( Take( c, ref s, .8f, s0, s1, 4 ) ) KitPut( r < .16f ? "cabinet_utility_double" : r < .3f ? "cabinet_transformer" : "cabinet_utility_slim", In( c, s, .70f ), Yaw( K( c, s ).d ) + 90, furniture, r < .08f || r > .22f && r < .36f ? null : r < .3f ? "grey" : "green" ); }
 	if ( !outer && r > .72f ) { float s = s0 + len * .4f; if ( Take( c, ref s, .8f, s0, s1, 4 ) ) Mailbox( In( c, s, .7f ), K( c, s ).d ); }
-	if ( core && r is > .45f and < .7f ) { float s = s0 + len * .6f; if ( Take( c, ref s, 1.4f, s0, s1, 4 ) ) foreach ( float x in new[] { -.7f, .7f } ) Put( "bike_rack", In( c, s + x, .75f ), Yaw( Left( K( c, s ).d ) ) + 90, furniture ); }
-	if ( !outer ) { float gap = core ? 13f : 21; for ( float t = s0 + 4; t < s1 - 3; t += gap ) { float s = t; int keep = occ[c].Count; occ[c].AddRange( noTree[c] ); bool ok = Take( c, ref s, 1f, s0 + 1, s1 - 1, 5 ); if ( ok ) occ[c].RemoveRange( keep, noTree[c].Count ); else occ[c].RemoveRange( keep, occ[c].Count - keep ); if ( ok ) Tree( In( c, s, 1f ), K( c, s ).d, .85f + .4f * (float)rng.NextDouble() ); } }
+	if ( core && r is > .45f and < .7f ) { float s = s0 + len * .6f; if ( Take( c, ref s, 1.4f, s0, s1, 4 ) ) Cycles( c, s, r < .55f ? 0 : r < .63f ? 1 : 2 ); }
+	if ( !outer ) { float gap = core ? 13f : 21; for ( float t = s0 + 4; t < s1 - 3; t += gap ) { float s = t; int keep = occ[c].Count; var off = noTree[c].Concat( treeOff[c] ).ToList(); occ[c].AddRange( off ); bool ok = Take( c, ref s, 1f, s0 + 1, s1 - 1, 5 ); if ( ok ) occ[c].RemoveRange( keep, off.Count ); else occ[c].RemoveRange( keep, occ[c].Count - keep ); if ( ok ) Tree( In( c, s, 1f ), K( c, s ).d, 1.15f + .3f * (float)rng.NextDouble(), core && road is "foundry" or "civic" ); } }
+	// newspaper boxes and telephones take what room is left on the busy streets
+	if ( core && r > .3f && r < .85f ) { float s = s0 + len * .52f; if ( Take( c, ref s, .7f, s0 + 2, s1 - 2, 9 ) ) { KitAny( "newsbox_pedestal newsbox_pedestal:sky newsbox_pedestal:green newsbox_pedestal:butter", In( c, s - .3f, .6f ), Yaw( K( c, s ).d ) + 90, furniture, 80 ); KitAny( "newsbox_rack newsbox_rack:white newsbox_rack:coral", In( c, s + .26f, .6f ), Yaw( K( c, s ).d ) + 92, furniture, 80 ); } }
+	if ( core && (r < .25f || r > .8f) ) { float s = s0 + len * .33f; if ( Take( c, ref s, .7f, s0 + 2, s1 - 2, 9 ) ) KitAny( "phone_booth phone_pedestal phone_booth:green phone_pedestal:black", In( c, s, .85f ), Yaw( K( c, s ).d ) + 90, furniture, 150 ); }
 	// a gully in the gutter at the downhill corner
 	foreach ( float s in new[] { s0 + 1.2f } ) { var k = K( c, s ); var p = V2( k.k ) - k.d * .015f; if ( c == "C3R2" && k.k.y < -170 ) continue; Put( "pavement_sewer_element_a", Road( p, .004f ) - Vector3.Up * .085f, Yaw( k.d ), furniture, 1, null, false ); }
 }
 // speed limit plates on the main streets
-void Plate( Vector3 p, Vector3 face, float w, float h, float z, (string s, float dz, float cap, Color c)[] lines, string st = "white" ) { B( "pipe" ); Tube( METAL, p, p + Vector3.Up * (z + h / 2 + .05f), .03f, -1, 8 ); var f = (p.WithZ( 0 ) + face * .035f, V3( -face.y, face.x, 0 ), face); B( st ); OB( f, PLAIN, -w / 2, w / 2, 0, .006f, p.z + z - h / 2, p.z + z + h / 2 ); foreach ( var (s, dz, cap, c) in lines ) Text( s, p + face * .046f + Vector3.Up * (z + dz), face, cap, c, 700 ); }
-foreach ( var (x, y) in new[] { (-324f, -330f), (-336f, -60f), (-480f, -240f), (-160f, -185f), (-324f, -15f), (-435f, -350f), (-223f, -40f), (-480f, -95f) } )
+void Plate( Vector3 p, Vector3 face, float w, float h, float z, (string s, float dz, float cap, Color c)[] lines, string st = "white" ) { KitPut( w > .5f ? "sign_plate_large" : "sign_plate_small", p, Yaw( V2( face ) ) + 90, sigObjects ); foreach ( var (s, dz, cap, c) in lines ) Text( s, p + face * .046f + Vector3.Up * (z + dz), face, cap, c, 700 ); }
+foreach ( var (x, y) in new[] { (-324f, -330f), (-336f, -60f), (-480f, -240f), (-160f, -185f), (-435f, -350f), (-223f, -40f), (-480f, -95f) } )
 {
-	var (c, s, _) = Nearest( new Vector2( x, y ) ); if ( !Take( c, ref s, .3f, s - 6, s + 6, 5 ) ) continue; area = c; var k = K( c, s ); var toward = Left( k.d ); // traffic keeps the kerb on its right, so it drives with the pavement normal on its left turned about
+	var (c, sa, _) = Nearest( new Vector2( x, y ) ); float s = sa; foreach ( float o in new[] { 0f, 2.5f, -2.5f, 5, -5, 7.5f, -7.5f } ) { var at = In( c, sa + o, .6f ) * U; if ( treeRoot.Children.All( g => (g.WorldPosition - at).WithZ( 0 ).Length > 3.3f * U ) ) { s = sa + o; break; } } if ( !Take( c, ref s, .3f, s - 6, s + 6, 5 ) ) continue; area = c; var k = K( c, s ); var toward = -Left( k.d ); // traffic keeps the kerb on its right, so it drives with the pavement normal on its left turned about
 	Plate( In( c, s, .6f ), D3( toward ), .6f, .75f, 2.35f, new[] { ("SPEED", .26f, .08f, ink), ("LIMIT", .13f, .08f, ink), ("25", -.12f, .24f, ink) } );
 }
 // lights: spread as evenly as possible over the lamps, no shadows
@@ -453,7 +456,7 @@ for ( int i = 0; i < 90; i++ ) if ( Spot( 1.8f, false ) is var (p, d, h) )
 }
 for ( int i = 0; i < 44; i++ ) if ( Spot( .8f, true ) is var (p, d, h) )
 {
-	var c = Road( p, 0 ); Vector3[] Disc( float r, float up ) => Enumerable.Range( 0, 16 ).Select( j => Road( p + new Vector2( MathF.Cos( j * MathF.Tau / 16 ), MathF.Sin( j * MathF.Tau / 16 ) ) * r, up ) ).ToArray(); B( "tar" ); Up( PLAIN, Disc( .43f, .006f ) ); B( "iron" ); Up( METAL, Disc( .35f, .009f ) ); B( "tar" ); foreach ( float o in new[] { -.18f, -.06f, .06f, .18f } ) Mark( p, d, PLAIN, .011f, (o - .012f, -.24f), (o + .012f, -.24f), (o + .012f, .24f), (o - .012f, .24f) );
+	var c = Road( p, 0 ); Vector3[] Disc( float r, float up ) => Enumerable.Range( 0, 16 ).Select( j => Road( p + new Vector2( MathF.Cos( j * MathF.Tau / 16 ), MathF.Sin( j * MathF.Tau / 16 ) ) * r, up ) ).ToArray(); B( "tar" ); Up( PLAIN, Disc( .43f, .006f ) ); B( "iron" ); Up( METAL, Disc( .35f, .0115f ) ); B( "tar" ); foreach ( float o in new[] { -.18f, -.06f, .06f, .18f } ) Mark( p, d, PLAIN, .017f, (o - .012f, -.24f), (o + .012f, -.24f), (o + .012f, .24f), (o - .012f, .24f) );
 }
 
 // ---------- the edge of the city ----------
@@ -483,13 +486,18 @@ foreach ( var (c, road, back, s0, s1) in sidesOf.Where( q => q.chain.Length == 2
 		float o = 2.2f + 3.6f * (float)rng.NextDouble(); var (p, d) = E( s, o ); bool big = rng.Next( 3 ) == 0; float g = Ground( p.x, p.y ); if ( kerbs.Any( q => q.Value.Any( k => (V2( k.k ) - p).Length < 4 ) ) || roads["t_forest"].p.Take( 30 ).Any( k => (V2( k ) - p).Length < 6.5f ) ) continue;
 		var hit = scene.Trace.Sphere( 1.2f * U, V3( p.x, p.y, g + 9 ) * U, V3( p.x, p.y, g + 1.6f ) * U ).Run(); if ( hit.Hit ) continue; Put( "oak_tree_3", V3( p.x, p.y, g - .05f ), rng.Next( 360 ), edge, TREE * (big ? 1.7f : 1.2f) * (.85f + .3f * (float)rng.NextDouble()) ); edgeTrees++;
 	}
+	// rough grass and scrub against the outside of the wall, thinning out into the land
+	for ( float s = s0 + 1; s < s1 - 1; s += 1.6f + 3.4f * (float)rng.NextDouble() )
+	{
+		float o = .55f + 4.5f * MathF.Pow( (float)rng.NextDouble(), 2 ); var (p, d) = E( s, o ); int pick = rng.Next( 8 ); float g = Ground( p.x, p.y ); if ( kerbs.Any( q => q.Value.Any( k => (V2( k.k ) - p).Length < 3.5f ) ) || roads["t_forest"].p.Take( 30 ).Any( k => (V2( k ) - p).Length < 5 ) ) continue;
+		Put( pick < 4 ? "tallgrass_c" : pick < 7 ? "grass_clump_a" : "beech_bush_regular_small", V3( p.x, p.y, g - .04f ), rng.Next( 360 ), edge, .5f + .45f * (float)rng.NextDouble(), null, false );
+	}
 	if ( !wall && len > 40 ) for ( float s = s0 + 2; s < s1 - 2; s += 3.7f ) { if ( (int)((s - s0) / 26) % 2 == 1 ) continue; var (p, d) = E( s, 1.05f ); Put( "beech_hedge_40x128", V3( p.x, p.y, Ground( p.x, p.y ) ), Yaw( -d ), edge ); }
 }
 // route signs on the three ways out, facing traffic that leaves the city
 foreach ( var (x, y, a, b, c1) in new[] { (-321f, 24f, "9 NORTH", "Fernhollow", "Harlan Farms"), (-104f, -186f, "9 EAST", "Foundry Works", "Port Sable"), (-545f, -254f, "DRY FORK RD", "Badlands", "Mesa Yard") } )
 {
-	var (c, s, _) = Nearest( new Vector2( x, y ) ); var k = K( c, s ); area = "E" + c; var p = In( c, s, 1.6f ); var face = D3( -new Vector2( k.d.y, -k.d.x ) * -1 ); face = y > 0 ? V3( 0, -1, 0 ) : x > -200 ? V3( -1, 0, 0 ) : V3( .88f, .47f, 0 ); var f = (p.WithZ( 0 ), V3( -face.y, face.x, 0 ), face); B( "pipe" ); foreach ( float o in new[] { -1f, 1f } ) OB( f, METAL, o - .05f, o + .05f, -.12f, -.02f, p.z, p.z + 4.1f, false );
-	B( "white" ); OB( f, PLAIN, -1.5f, 1.5f, -.02f, 0, p.z + 2.5f, p.z + 4.1f ); B( "signgreen" ); OB( f, PLAIN, -1.46f, 1.46f, 0, .008f, p.z + 2.54f, p.z + 4.06f ); var q = p + face * .02f; Text( a, q + Vector3.Up * 3.76f, face, .24f, Color.White, 700 ); Text( b, q + Vector3.Up * 3.27f, face, .2f, Color.White ); Text( c1, q + Vector3.Up * 2.85f, face, .2f, Color.White );
+	var (c, s, _) = Nearest( new Vector2( x, y ) ); var k = K( c, s ); area = "E" + c; var p = In( c, s, 1.6f ); var face = D3( -new Vector2( k.d.y, -k.d.x ) * -1 ); face = y > 0 ? V3( 0, -1, 0 ) : x > -200 ? V3( -1, 0, 0 ) : V3( .88f, .47f, 0 ); KitPut( "sign_route_board", p, Yaw( V2( face ) ) + 90, edge ); var q = p + face * .026f; Text( a, q + Vector3.Up * 3.76f, face, .24f, Color.White, 700 ); Text( b, q + Vector3.Up * 3.27f, face, .2f, Color.White ); Text( c1, q + Vector3.Up * 2.85f, face, .2f, Color.White );
 }
 
 // ---------- output ----------

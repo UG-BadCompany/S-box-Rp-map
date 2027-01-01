@@ -11,7 +11,7 @@ const string S = "models/sbox/";
 const string DRUM = S + "warehouse/oil_drums/oil_drum_a.vmdl", LOCK = S + "industrial/lockers/locker_group_01.vmdl", PARTS = S + "industrial/parts_drawers/parts_drawers.vmdl", ILIGHT = S + "industrial/industrial_light/industrial_light.vmdl", STRIP = S + "industrial/industrial_strip_light/industrial_strip_light.vmdl",
 	GAS = S + "industrial/gas_cylinder_tall/gas_cylinder_tall.vmdl", TYRE = S + "vehicles/wheels/car_tyre/tyre.vmdl", BIGW = S + "vehicles/wheels/tractor_wheel/tractor_wheel.vmdl", BARR = S + "street/concrete_barrier/concrete_barrier.vmdl", CONE = S + "street/traffic_cone/traffic_cone.vmdl",
 	CHAIR = S + "office/office_chair/office_chair.vmdl", MON = S + "office/computer_monitor_01/computer_monitor_01.vmdl", KEYB = S + "office/computer_keyboard/computer_keyboard.vmdl", PC = S + "office/computer_drive_unit/computer_drive_unit.vmdl", PCH = S + "home/plastic_chair/plastic_chair.vmdl", FEX = S + "industrial/fire_extinguisher/fire_extinguisher.vmdl",
-	JERRY = S + "industrial/petrol_can/petrol_can_01.vmdl", V1 = S + "industrial/roof_vents/roof_vent_1.vmdl", S20 = S + "street/street_signs/sign_speed_20.vmdl", SSTOP = S + "street/street_signs/sign_stop.vmdl", SLAD = S + "industrial/metal_ladder_01/metal_ladder_01.vmdl", PAL = S + "warehouse/wooden_pallet/pallet.vmdl", CONT = S + "warehouse/shipping_container/shipping_container_03.vmdl", CRATE = S + "warehouse/woodencrates/woodencrate_01.vmdl", MIX = S + "construction/cement_mixer/cement_mixer.vmdl";
+	JERRY = S + "industrial/petrol_can/petrol_can_01.vmdl", V1 = S + "industrial/roof_vents/roof_vent_1.vmdl", S20 = S + "street/street_signs/sign_speed_20.vmdl", SSTOP = S + "street/street_signs/sign_stop.vmdl", SLAD = S + "industrial/metal_ladder_01/metal_ladder_01.vmdl", PAL = S + "warehouse/wooden_pallet/pallet.vmdl", CONT = S + "warehouse/shipping_container/shipping_container_06.vmdl", CRATE = S + "warehouse/woodencrates/woodencrate_01.vmdl", MIX = S + "construction/cement_mixer/cement_mixer.vmdl";
 await Models( $"{DRUM} {LOCK} {PARTS} {ILIGHT} {STRIP} {GAS} {TYRE} {BIGW} {BARR} {CONE} {CHAIR} {MON} {KEYB} {PC} {PCH} {FEX} {JERRY} {V1} {S20} {SSTOP} {SLAD} {PAL} {CONT} {MIX} {CRATE}" );
 await Models( "metaldoor02a metaldoor03a toolchest modern_shelving_a6 office_desk cabinet_a3 cabinetb fridge microwave water_drum_01 dangersign01 dangersign02 constructionzonesign signagedanger03 signagedanger04 electricalindustrialpanel1 electricalindustrialpanel2 metal_fence_panel ibc_water_tank vista_pickup vista_flatbed square_metal_stack2 pipe_stack sheet_stack step_ladder_02 skip aircon rock_scatter_pile_05 rockscatterpile06 rock_scatter_pile_01 signagenosmoking01 signageassemblypoint02 cardboardbox02 cardboardbox03 storage_box_01 book_01 models/sbox/home/cafeteria_table/cafeteria_table.vmdl paint_can oilcanbody bulkbaga2 wheelbarrow scrap_block street_cabinet_medium keepclearsign02" );
 var root = Root( "Kessler Quarry" ); var rng = new Random( 4141 );
@@ -243,7 +243,7 @@ Group( "Primary crusher", () =>
 	{
 		for ( float x = rx0 - 3; x < rx2 - .3f; x += 1.25f ) for ( int j = 0; j < 8; j++ )
 		{
-			Vector3 Q( float X, int k ) { X = MathF.Min( X, rx2 - .3f ); float y = ry0 + .35f + k * (ry1 - ry0 - .7f) / 8; float z = Top( X ) + .07f * Noise( X * .8f, y * .8f ) - (k is 2 or 6 ? .05f : 0); return V( X, y, X < rx0 ? Ground( X, y ) - .1f + MathF.Max( 0, X - rx0 + 1.25f ) * .06f : z ); }
+			Vector3 Q( float X, int k ) { X = MathF.Min( X, rx2 - .3f ); float y = ry0 + .35f + k * (ry1 - ry0 - .7f) / 8; float z = Top( X ) + .07f * Noise( X * .8f, y * .8f ) - (k is 2 or 6 ? .05f : 0); return V( X, y, X < rx0 ? Ground( X, y ) - .1f + MathF.Max( 0, X - rx0 + 1.25f ) * .06f : MathF.Max( z, Ground( X, y ) + .03f ) ); }
 			Quad( DI, Q( x, j ), Q( x + 1.25f, j ), Q( x + 1.25f, j + 1 ), Q( x, j + 1 ) );
 		}
 	} );
@@ -321,7 +321,7 @@ Group( "Primary crusher", () =>
 	Deck( qx0 - 1.3f, qx0, qy0 - .05f, qy1 + .05f, qz ); Rail( V( qx0 - 1.25f, qy0, qz ), V( qx0 - .05f, qy0, qz ) ); Rail( V( qx0 - 1.25f, qy1, qz ), V( qx0 - .05f, qy1, qz ) ); Rail( V( qx0 - 1.27f, qy0, qz ), V( qx0 - 1.27f, qy0 + 1.35f, qz ) );
 	{ float gx = 921.6f; Stairs( V( gx, -299.0f, Ground( gx, -299 ) ), V( qx0 - 1.3f, -299.0f, qz ), .95f ); }
 	Leaf( "metaldoor03a", V( qx0 + .02f, qy0 + 2.42f, qz ), 100, -100, .88f, .78f ); Put( "office_desk", V( 932.4f, qy0 + .62f, qz ), 90, group ); Put( MON, V( 932.2f, qy0 + .6f, qz + .81f ), 90, group, 1, null, false ); Put( KEYB, V( 932.2f, qy0 + .95f, qz + .81f ), 90, group, 1, null, false ); Put( CHAIR, V( 932.2f, qy0 + 1.55f, qz ), -80, group ); Put( "electricalindustrialpanel1", V( 932.6f, qy1 - .08f, qz + 1.35f ), -90, group, 1, null, false );
-	Put( STRIP, V( 932.2f, -299.7f, qz + 2.3f ), 0, group, 1, null, false ); Lamp( V( 932.2f, -299.7f, qz + 2.05f ), 4.5f, new Color( 1, .93f, .82f ) * 1.3f, group );
+	KitPut( "light_tube", V( 932.2f, -299.7f, qz + 2.45f ), 0, group, "grey", 1, null, false ); Lamp( V( 932.2f, -299.7f, qz + 2.05f ), 4.5f, new Color( 1, .93f, .82f ) * 1.3f, group );
 } );
 
 // ================= Screening tower =================
@@ -405,7 +405,7 @@ Group( "Stockpiles", () =>
 	Heap( DI, 1036.5f, -291.5f, G, 2.7f, 4.6f, 51, 1.7f, .5f ); Heap( RO, 1028f, -284f, G, 3.1f, 4.9f, 57, 1.3f, 1.1f, false );
 	To( "rock", () => { for ( int i = 0; i < 16; i++ ) { float t = Rn( 0, 6.28f ), r = Rn( 3.2f, 6.2f ); float x = 1028 + MathF.Cos( t ) * r, y = -284 + MathF.Sin( t ) * r, s = Rn( .25f, .7f ); Rock( RO, V( x, y, Ground( x, y ) + s * .25f ), s, 1 ); } } );
 	To( "conc", () => { for ( int i = 0; i < 7; i++ ) for ( int k = 0; k < 2; k++ ) { float y = -299.5f + i * 1.62f + k * .4f; if ( k == 1 && i == 6 ) continue; Box( CO, V( 1006.6f, y, G - .1f + k * .8f ), V( 1007.4f, y + 1.59f, G + .69f + k * .8f ) ); } } );
-	Board( V( 1012, -318.2f + 1.6f, G + 1.7f ), -90, 1.7f, .7f, "white", "40 mm", .42f, Color.Black ); Board( V( 984.6f, -290f, G + 1.6f ), -60, 1.7f, .7f, "white", "20 mm", .42f, Color.Black ); Board( V( 966.6f, -289.5f, G + 1.6f ), -90, 1.7f, .7f, "white", "0-4 mm", .42f, Color.Black );
+	Board( V( 1012, -318.2f + 1.6f, G + 1.7f ), -90, 1.7f, .7f, "white", "40 mm", .42f, Color.Black ); Board( V( 984.6f, -290f, G + 1.6f ), -60, 1.7f, .7f, "white", "20 mm", .42f, Color.Black ); Board( V( 966.6f, -289.5f, G + 1.6f ), -90, 1.7f, .7f, "white", "0-4 mm", .36f, Color.Black );
 } );
 
 // ================= Maintenance workshop =================
@@ -480,19 +480,10 @@ Group( "Maintenance workshop", () =>
 	// Bay markings
 	To( "mark", () => { foreach ( float y in new[] { -345.9f, -340.9f, -335.9f } ) Quad( PT, V( 899.4f, y - .05f, F + .012f ), V( 909.2f, y - .05f, F + .012f ), V( 909.2f, y + .05f, F + .012f ), V( 899.4f, y + .05f, F + .012f ) ); Quad( PT, V( 899.3f, -350, F + .012f ), V( 899.4f, -350, F + .012f ), V( 899.4f, -332, F + .012f ), V( 899.3f, -332, F + .012f ) ); } );
 	// Fitters' bench along the west wall
-	void Bench( float ya, float yb )
-	{
-		const float a = x0 + .62f, b = x0 + 1.42f; To( "plain", () => Box( WD, V( a, ya, F + .86f ), V( b, yb, F + .93f ) ) );
-		To( "steel", () => { foreach ( float x in new[] { a + .05f, b - .06f } ) { for ( float y = ya + .1f; y <= yb; y += (yb - ya - .2f) / 2 ) Beam( ST, V( x, y, F ), V( x, y, F + .86f ), .06f, .06f ); Beam( ST, V( x, ya, F + .82f ), V( x, yb, F + .82f ), .05f, .08f ); } Box( ST, V( a, ya + .05f, F + .24f ), V( b - .04f, yb - .05f, F + .27f ) ); } );
-	}
-	Bench( -345.6f, -342.2f ); Bench( -341.4f, -338f );
-	To( "blue", () => { var c = V( x0 + 1.25f, -344.6f, F + .93f ); Box( ST, c + V( -.12f, -.09f, 0 ), c + V( .12f, .09f, .06f ) ); Box( ST, c + V( -.14f, -.07f, .06f ), c + V( .03f, .07f, .2f ) ); Box( ST, c + V( .1f, -.07f, .08f ), c + V( .15f, .07f, .2f ) ); } ); To( "steelR", () => { var c = V( x0 + 1.25f, -344.6f, F + 1.03f ); Cyl( ST, c, c + V( .3f, 0, 0 ), .017f, 8 ); Cyl( ST, c + V( .28f, -.13f, 0 ), c + V( .28f, .13f, 0 ), .01f, 6 ); } );
-	// Shadow board with hand tools
-	To( "plain", () => Box( WD, V( x0 + .5f, -345.4f, F + 1.35f ), V( x0 + .53f, -338.2f, F + 2.6f ) ) );
-	To( "steelR", () => { for ( int i = 0; i < 26; i++ ) { float y = -345.1f + i * .26f, l = .34f - (i % 9) * .026f; var p = V( x0 + .56f, y, F + 2.45f ); Beam( ST, p, p - Z * l, .012f, .03f ); Cyl( ST, p - V( .008f, 0, 0 ), p + V( .008f, 0, 0 ), .032f, 8 ); Cyl( ST, p - Z * l - V( .008f, 0, 0 ), p - Z * l + V( .008f, 0, 0 ), .027f, 8 ); } } );
-	To( "red", () => { for ( int i = 0; i < 12; i++ ) { var p = V( x0 + .56f, -344.9f + i * .24f, F + 1.78f ); Cyl( ST, p, p - Z * .11f, .016f, 6 ); } } ); To( "steelR", () => { for ( int i = 0; i < 12; i++ ) { var p = V( x0 + .56f, -344.9f + i * .24f, F + 1.67f ); Cyl( ST, p, p - Z * (.12f + i % 4 * .03f), .005f, 5 ); } } );
+	{ int k = 0; foreach ( float y in new[] { -344.7f, -342.86f, -340.6f, -338.76f } ) KitPut( "workbench_steel", V( x0 + .55f, y, F ), 90, group, new[] { null, "grey", null, "red" }[k++] ); }
+	foreach ( var (y, v) in new[] { (-344.1f, "white"), (-339.6f, "green") } ) KitPut( "board_tools_shadow", V( x0 + .3f, y, F + 1.35f ), 90, group, v );
 	void P( string id, float x, float y, float z, float yaw, float sc = 1, bool solid = true ) => Put( id, V( x, y, F + z ), yaw, group, sc, null, solid );
-	P( PARTS, 897f, -343.2f, .93f + .34f, 0 ); P( PARTS, 897f, -342.55f, .93f + .34f, 4 ); P( "paint_can", 897.1f, -340.7f, .93f, 30 ); P( "paint_can", 896.95f, -340.4f, .93f, 80 ); P( JERRY, 897.05f, -339.6f, .93f, 100 ); P( "oilcanbody", 897.1f, -341.1f, .93f, 0 ); P( "cardboardbox02", 897.1f, -338.6f, .28f, 15 ); P( "storage_box_01", 897.1f, -344.9f, .28f, 90 ); P( "storage_box_01", 897.1f, -343.9f, .28f, 84 );
+	P( PARTS, 896.57f, -343.2f, .90f + .34f, 0 ); P( PARTS, 896.57f, -342.55f, .90f + .34f, 4 ); P( "paint_can", 896.67f, -340.7f, .90f, 30 ); P( "paint_can", 896.52f, -340.4f, .90f, 80 ); P( JERRY, 896.62f, -339.6f, .90f, 100 ); P( "oilcanbody", 896.67f, -341.1f, .90f, 0 ); P( "cardboardbox02", 896.67f, -338.6f, .28f, 15 ); P( "storage_box_01", 896.67f, -344.9f, .28f, 90 ); P( "storage_box_01", 896.67f, -343.9f, .28f, 84 );
 	P( "toolchest", 897.15f, -336.9f, 0, 0 ); P( "toolchest", 900.4f, -349.3f, 0, 90 ); P( LOCK, 897f, -335.4f, 0, 0 ); P( LOCK, 897f, -333.7f, 0, 0 );
 	P( "modern_shelving_a6", 896.75f, -348.6f, 0, 0, 1.15f ); P( "modern_shelving_a6", 896.75f, -350.75f, 0, 0, 1.1f );
 	foreach ( var (x, y) in new[] { (904.4f, -350.2f), (905.3f, -350.1f), (904.9f, -349.4f) } ) P( DRUM, x, y, 0, Rn( 0, 360 ) ); P( DRUM, 906.4f, -350.1f, 0, 50 );
@@ -500,16 +491,15 @@ Group( "Maintenance workshop", () =>
 	for ( int k = 0; k < 5; k++ ) Put( TYRE, V( 902.3f + Rn( -.03f, .03f ), -332.1f, F + .1f + k * .2f ), 0, group, 1, Rotation.From( 0, Rn( 0, 90 ), 90 ) ); for ( int k = 0; k < 3; k++ ) Put( TYRE, V( 903.1f, -332.1f, F + .1f + k * .2f ), 0, group, 1, Rotation.From( 0, Rn( 0, 90 ), 90 ) );
 	Put( BIGW, V( 904.5f, -331.75f, F + .75f ), 0, group, 1, Rotation.From( 0, 0, 9 ) ); Put( BIGW, V( 906.2f, -331.75f, F + .75f ), 0, group, 1, Rotation.From( 20, 0, 9 ) );
 	P( "step_ladder_02", 907.6f, -349.7f, 0, 60 ); P( PAL, 902.6f, -349.7f, 0, 4 ); P( CRATE, 902.6f, -349.7f, .15f, 6 ); P( FEX, 909.45f, -335.2f, .9f, 180, 1, false ); P( FEX, 909.45f, -345.7f, .9f, 180, 1, false ); P( "sheet_stack", 903.4f, -347.2f, .16f, 90 ); To( "plain", () => { foreach ( float x in new[] { 902.6f, 904.2f } ) Box( WD, V( x - .06f, -347.6f, F ), V( x + .06f, -346.8f, F + .16f ) ); } );
-	P( "electricalindustrialpanel1", x0 + .22f, -337.2f, 1.6f, 0, 1, false ); P( "wheelbarrow", 901.2f, -333.0f, 0, 110 );
+	P( "electricalindustrialpanel1", x0 + .22f, -337.2f, 1.6f, 0, 1, false ); KitPut( "wheelbarrow_garden", V( 901.2f, -333.0f, F ), 110, group, "steel" ); KitPut( "engine_block", V( 907.9f, -332.3f, F ), 100, group ); KitPut( "cable_drum_steel", V( 908.6f, -348.2f, F ), 60, group ); KitPut( "jerry_can", V( 898.6f, -350.7f, F ), 10, group, "red" );
 	// Gearbox out on stands in the middle bay
-	To( "mach", () => { Block( RU, V( 903.4f, -338.4f, F + .72f ), X, Y, Z, V( -.75f, -.42f, 0 ), V( .75f, .42f, .7f ) ); Block( RU, V( 903.4f, -338.4f, F + .72f ), X, Y, Z, V( -.95f, -.3f, .1f ), V( -.75f, .3f, .55f ) ); for ( int i = 0; i < 5; i++ ) Block( ST, V( 902.8f + i * .3f, -338.4f, F + .72f ), X, Y, Z, V( -.015f, -.5f, .02f ), V( .015f, .5f, .66f ) ); Box( ST, V( 902.6f, -338.86f, F + 1.05f ), V( 904.2f, -337.94f, F + 1.1f ) ); } ); To( "steelR", () => { Cyl( ST, V( 902.0f, -338.4f, F + 1.05f ), V( 904.75f, -338.4f, F + 1.05f ), .09f, 14 ); Cyl( ST, V( 904.55f, -338.4f, F + 1.05f ), V( 904.65f, -338.4f, F + 1.05f ), .24f, 18 ); } );
-	To( "steel", () => { foreach ( float x in new[] { 902.85f, 903.95f } ) { Beam( ST, V( x, -338.95f, F + .67f ), V( x, -337.85f, F + .67f ), .09f, .1f ); foreach ( int s in new[] { -1, 1 } ) { Beam( ST, V( x - .22f, -338.4f + s * .55f, F ), V( x, -338.4f + s * .45f, F + .64f ), .05f, .05f ); Beam( ST, V( x + .22f, -338.4f + s * .55f, F ), V( x, -338.4f + s * .45f, F + .64f ), .05f, .05f ); } } } );
+	KitPut( "gearbox_stand", V( 903.4f, -338.4f, F ), 0, group );
 	// Lights
 	foreach ( float y in new[] { -346.0f, -336.2f } ) foreach ( float x in new[] { 900f, 906f } ) { Put( ILIGHT, V( x, y, F + 6.55f ), 0, group, 1, null, false ); Lamp( V( x, y, F + 5.2f ), 10, new Color( 1, .95f, .86f ) * 1.5f, group ); }
 	// Outside: scrap skip, tyres, stock racks on the south and north ends
 	Put( "skip", V( 902.5f, -354.2f, Ground( 902.5f, -354.2f ) ), 3, group ); Put( "scrap_block", V( 906.4f, -353.6f, Ground( 906.4f, -353.6f ) - .15f ), 40, group );
 	for ( int k = 0; k < 4; k++ ) Put( TYRE, V( 908.9f, -352.6f, Ground( 908.9f, -352.6f ) + .1f + k * .2f ), 0, group, 1, Rotation.From( 0, k * 30, 90 ) );
-	foreach ( var (id, x) in new[] { ("pipe_stack", 899.5f), ("square_metal_stack2", 901.4f), ("pipe_stack", 903f) } ) Put( id, V( x, -328.4f, Ground( x, -328.4f ) + .02f ), 0, group ); Put( "aircon", V( x1 + .3f, y0 + 1.2f, F + 5.2f ), 90, group, 1, null, false );
+	foreach ( var (id, x) in new[] { ("pipe_stack", 899.5f), ("square_metal_stack2", 901.4f), ("pipe_stack", 903f) } ) Put( id, V( x, -328.4f, Ground( x, -328.4f ) + .02f ), 0, group ); Put( "aircon", V( x1 + .3f, y0 + 1.2f, F + 5.2f ), -90, group, 1, null, false );
 } );
 
 // ================= Site office =================
@@ -535,32 +525,29 @@ Group( "Site office", () =>
 	// Office: two desks, files, plans
 	P( "office_desk", 1.55f, 3.62f, 0, 90 ); P( MON, 1.2f, 3.75f, .81f, -90, 1, false ); P( KEYB, 1.2f, 3.3f, .81f, -90, 1, false ); P( PC, 2.2f, 3.7f, 0, -90 ); P( CHAIR, 1.3f, 2.55f, 0, 80 );
 	P( "office_desk", 1.55f, .68f, 0, 90 ); P( MON, 1.9f, .5f, .81f, 90, 1, false ); P( KEYB, 1.9f, .95f, .81f, 90, 1, false ); P( CHAIR, 1.9f, 1.7f, 0, -95 ); P( "cabinetb", .4f, 1.7f, 0, 0 ); P( "cabinetb", .4f, 2.2f, 0, 0 ); P( "cabinet_a3", 3.6f, 3.92f, 0, -90 ); P( "book_01", 3.4f, 3.95f, .82f, 20, 1, false );
-	P( PCH, 3.3f, .6f, 0, 100 ); P( "water_drum_01", 5.55f, 3.9f, 0, 0, .8f ); P( FEX, 5.75f, .9f, .9f, 180, 1, false );
+	KitPut( "survey_tripod", V( x0 + 3.4f, y0 + .75f, F ), 40, group ); KitPut( "survey_stakes", V( x0 + 2.9f, y0 + .35f, F ), 180, group ); P( "water_drum_01", 5.55f, 3.9f, 0, 0, .8f ); P( FEX, 5.75f, .9f, .9f, 180, 1, false );
 	To( "white", () => { Box( ST, V( x0 + .1f, y0 + 1.25f, F + 1.05f ), V( x0 + .125f, y0 + 3.05f, F + 2.15f ) ); } ); Text( "KESSLER PIT  -  BENCH PLAN\nLIFT 4   RL 22.2 m\nBLAST  THU 14:00\nHAUL ROAD 20 km/h", V( x0 + .15f, y0 + 2.15f, F + 1.62f ), 0, .13f, new Color( .08f, .12f, .35f ) );
 	// Mess room
-	P( S + "home/cafeteria_table/cafeteria_table.vmdl", 8.1f, 1.45f, 0, 90, .8f ); P( PCH, 7.4f, 2.6f, 0, -90 ); P( PCH, 8.6f, 2.55f, 0, -80 ); P( PCH, 8.0f, .8f, 0, 95 ); P( "fridge", 9.35f, 3.7f, 0, 180, .9f ); P( LOCK, 6.35f, .25f, 0, 0, .85f );
+	P( S + "home/cafeteria_table/cafeteria_table.vmdl", 8.1f, 1.45f, 0, 90, .8f ); P( PCH, 7.4f, 2.6f, 0, -90 ); P( PCH, 8.6f, 2.55f, 0, -80 ); P( PCH, 8.0f, .8f, 0, 95 ); P( "fridge", 9.35f, 3.8f, 0, -90, .9f ); P( LOCK, 6.35f, .25f, 0, 0, .85f );
 	To( "plain", () => Box( WD, V( x0 + 6.6f, y1 - .68f, F + .84f ), V( x0 + 8.8f, y1 - .1f, F + .88f ) ) ); To( "white", () => Box( ST, V( x0 + 6.62f, y1 - .64f, F ), V( x0 + 8.78f, y1 - .1f, F + .84f ) ) ); To( "steel", () => { for ( int i = 1; i < 4; i++ ) Box( ST, V( x0 + 6.62f + i * .54f - .006f, y1 - .648f, F + .1f ), V( x0 + 6.62f + i * .54f + .006f, y1 - .64f, F + .8f ) ); } ); P( "microwave", 7f, W - .36f, .88f, -90 );
 	P( "cardboardbox03", 8.35f, W - .4f, .88f, 12 );
-	foreach ( float x in new[] { 2.9f, 7.9f } ) { P( STRIP, x, W / 2, H - .19f, 90, 1, false ); Lamp( V( x0 + x, y0 + W / 2, F + H - .45f ), 5.5f, new Color( 1, .96f, .88f ) * 1.2f, group ); }
-	Put( "aircon", V( x1 + .18f, y0 + .75f, F + 1.5f ), 90, group, 1, null, false );
+	foreach ( float x in new[] { 2.9f, 7.9f } ) { KitPut( "light_tube", V( x0 + x, y0 + W / 2, F + H - .03f ), 90, group, "grey", 1, null, false ); Lamp( V( x0 + x, y0 + W / 2, F + H - .45f ), 5.5f, new Color( 1, .96f, .88f ) * 1.2f, group ); }
+	Put( "aircon", V( x1 + .18f, y0 + .75f, F + 1.5f ), -90, group, 1, null, false );
 	Board( V( x0 + 7.5f, y0 - .04f, F + 2.32f ), -90, 2.6f, .36f, "blue", "SITE OFFICE", .24f, Color.White, false );
 	Put( "signageassemblypoint02", V( x0 + 3.2f, y0 - .03f, F + 1.6f ), -90, group, 1, null, false );
 	// Parking and gas store
-	Put( "vista_pickup", V( 1057.8f, -299.2f, Ground( 1057.8f, -299.2f ) ), 86, group, 1, null, false ); Barriers( V( 1043.4f, -293.4f, 0 ), V( 1056, -292.8f, 0 ), true );
+	Put( "vista_pickup", V( 1057.8f, -299.2f, Ground( 1057.8f, -299.2f ) - .039f ), 86, group, 1, null, false ); Barriers( V( 1043.4f, -293.4f, 0 ), V( 1056, -292.8f, 0 ), true );
 } );
 
 // ================= Services =================
 Group( "Fuel point", () =>
 {
-	const float x0 = 912, x1 = 921, y0 = -371, y1 = -365.5f, F = 22.5f; var X = V( 1, 0, 0 );
+	const float x0 = 912, x1 = 921, y0 = -371, y1 = -365.5f, F = 22.68f; var X = V( 1, 0, 0 );
 	To( "conc", () => { Box( SL, V( x0, y0, F - 1 ), V( x1, y1, F ) ); foreach ( var (a, b) in new[] { (V( x0, y0, F ), V( x1, y0 + .2f, F + .85f )), (V( x0, y1 - .2f, F ), V( x1, y1, F + .85f )), (V( x0, y0 + .2f, F ), V( x0 + .2f, y1 - .2f, F + .85f )), (V( x1 - .2f, y0 + .2f, F ), V( x1, y1 - .2f, F + .85f )) } ) Box( CO, a, b );
-		foreach ( float x in new[] { 914.6f, 918.4f } ) { Prism( CO, Enumerable.Range( 0, 9 ).Select( i => { float t = MathF.PI + .45f + i * (MathF.PI - .9f) / 8; return new Vector2( MathF.Cos( t ) * 1.16f, MathF.Sin( t ) * 1.16f + 1.65f ); } ).Append( new Vector2( .95f, 0 ) ).Prepend( new Vector2( -.95f, 0 ) ).Reverse().ToArray(), V( x - .18f, -368.25f, F ), V( x + .18f, -368.25f, F ), Vector3.Up ); }
 		Box( SL, V( 921, -370.5f, F - .8f ), V( 923.8f, -366, G + .08f ) ); } );
-	To( "tank", () => { var c = V( 916.5f, -368.25f, F + 1.65f ); Cyl( ST, c - X * 3, c + X * 3, 1.15f, 28, false ); foreach ( int s in new[] { -1, 1 } ) { float[] rr = { 1.15f, 1.05f, .78f, .42f, 0 }; float[] dd = { 0, .14f, .28f, .36f, .39f }; for ( int k = 0; k < 4; k++ ) Cone( ST, c + X * (s * (3 + dd[k])), c + X * (s * (3 + dd[k + 1])), rr[k], rr[k + 1], 28 ); } Cyl( ST, c + V( -.8f, 0, 1.1f ), c + V( -.8f, 0, 1.4f ), .3f, 16 ); } );
-	To( "steelR", () => { foreach ( float x in new[] { 914.6f, 918.4f, 916.5f } ) { for ( int i = 0; i < 28; i++ ) { float a = i * MathF.Tau / 28, b = a + MathF.Tau / 28; Beam( ST, V( x, -368.25f + MathF.Cos( a ) * 1.165f, F + 1.65f + MathF.Sin( a ) * 1.165f ), V( x, -368.25f + MathF.Cos( b ) * 1.165f, F + 1.65f + MathF.Sin( b ) * 1.165f ), .08f, .015f ); } } Cyl( ST, V( 917.6f, -368.25f, F + 2.75f ), V( 917.6f, -368.25f, F + 3.9f ), .04f, 8 ); Cyl( ST, V( 919.2f, -368.25f, F + .7f ), V( 919.2f, -368.25f, F + .25f ), .05f, 8 ); Cyl( ST, V( 919.2f, -368.25f, F + .28f ), V( 920.4f, -368.25f, F + .28f ), .05f, 8 ); Cyl( ST, V( 920.4f, -368.25f, F + .28f ), V( 920.4f, -368.25f, F + 1.05f ), .05f, 8 ); Cyl( ST, V( 920.4f, -368.25f, F + 1f ), V( 922, -368.25f, F + 1f ), .05f, 8 ); } );
+	KitPut( "tank_fuel_bunded", V( 916.5f, -368.25f, F ), 0, group );
 	Put( SLAD, V( 915.7f, -366.98f, F + 1.62f ), 90, group );
-	To( "red", () => { Box( ST, V( 921.7f, -368.6f, G + .08f ), V( 922.2f, -367.9f, G + 1.65f ) ); } ); To( "white", () => Box( ST, V( 922.19f, -368.5f, G + 1.05f ), V( 922.22f, -368f, G + 1.5f ) ) ); To( "dark", () => { Box( ST, V( 922.21f, -368.42f, G + 1.22f ), V( 922.23f, -368.08f, G + 1.42f ) ); } );
-	To( "darkR", () => { Vector3 H( float t ) => V( 922.26f + .12f * MathF.Sin( t * 3.14f ), -367.86f + t * .05f, G + 1.35f - MathF.Sin( t * 3.14f ) * 1.05f ); for ( int i = 0; i < 12; i++ ) Cyl( RB, H( i / 12f ), H( (i + 1) / 12f ), .02f, 6 ); } );
+	KitPut( "fuel_pump", V( 921.95f, -368.25f, G + .08f ), 90, group, "butter" );
 	To( "rail", () => { foreach ( var (x, y) in new[] { (923.4f, -370f), (923.4f, -366.5f) } ) Cyl( ST, V( x, y, G - .3f ), V( x, y, G + 1.1f ), .08f, 12 ); } );
 	Board( V( 921.04f, -366.6f, F + .45f ), 0, 1.5f, .5f, "white", "DIESEL", .32f, new Color( .7f, .05f, .03f ), false ); Put( "signagenosmoking01", V( 921.05f, -370.2f, F + .45f ), 0, group, 1, null, false );
 	Put( "ibc_water_tank", V( 917.2f, -363.9f, Ground( 917.2f, -363.9f ) ), 2, group ); foreach ( var (x, y) in new[] { (918.6f, -363.7f), (919.25f, -364f), (918.8f, -364.4f) } ) Put( DRUM, V( x, y, Ground( x, y ) - .01f ), Rn( 0, 300 ), group );
@@ -572,7 +559,7 @@ Group( "Water and power", () =>
 	To( "tank", () => { Cyl( ST, c.WithZ( G + .28f ), c.WithZ( G + 4.6f ), 2.3f, 32, false ); Cone( ST, c.WithZ( G + 4.6f ), c.WithZ( G + 5.15f ), 2.36f, 0, 32 ); Cyl( ST, c.WithZ( G + 5f ), c.WithZ( G + 5.35f ), .3f, 14 ); } );
 	To( "steelR", () => { foreach ( float z in new[] { .32f, 1.4f, 2.5f, 3.55f, 4.56f } ) for ( int i = 0; i < 32; i++ ) { float a = i * MathF.Tau / 32, b = a + MathF.Tau / 32; Beam( ST, c + V( MathF.Cos( a ) * 2.32f, MathF.Sin( a ) * 2.32f, G + z ), c + V( MathF.Cos( b ) * 2.32f, MathF.Sin( b ) * 2.32f, G + z ), .05f, .07f ); }
 		Cyl( ST, V( 949.6f, -289.3f, G + .5f ), V( 949.6f, -288.2f, G + .5f ), .09f, 12 ); Cyl( ST, V( 949.6f, -289.3f, G + .59f ), V( 949.6f, -289.3f, G - .3f ), .09f, 12 ); Cyl( ST, V( 946.3f, -288.95f, G - .3f ), V( 946.3f, -288.95f, G + 5.4f ), .06f, 10 ); Cyl( ST, V( 946.3f, -289.01f, G + 5.36f ), V( 946.9f, -288.1f, G + 5.0f ), .06f, 10 ); } );
-	Put( SLAD, V( 948, -289.02f, G + 1.7f ), -90, group ); Put( SLAD, V( 948, -289.02f, G + 3.55f ), -90, group ); Text( "NON-POTABLE\nWATER", V( 950.36f, -287f, G + 2.9f ), 0, .38f, new Color( .1f, .2f, .4f ) );
+	Put( SLAD, V( 948, -289.02f, G + 1.7f ), -90, group ); Put( SLAD, V( 948, -289.02f, G + 3.55f ), -90, group ); Text( "NON-POTABLE\nWATER", V( 950.36f, -287f, G + 2.9f ), 0, .25f, new Color( .1f, .2f, .4f ) );
 	// Fenced transformer
 	const float x0 = 953.3f, y0 = -290.6f; float pw = 3.2512f, z = 22.42f; To( "conc", () => Box( SL, V( x0 - .3f, y0 - .3f, G - .6f ), V( x0 + 3 * pw + .3f, y0 + 2 * pw + .3f, z ) ) );
 	for ( int i = 0; i < 3; i++ ) { if ( i != 1 ) Put( "metal_fence_panel", V( x0 + (i + .5f) * pw, y0, z ), 0, group ); Put( "metal_fence_panel", V( x0 + (i + .5f) * pw, y0 + 2 * pw, z ), 0, group ); } for ( int j = 0; j < 2; j++ ) foreach ( float x in new[] { x0, x0 + 3 * pw } ) Put( "metal_fence_panel", V( x, y0 + (j + .5f) * pw, z ), 90, group );
@@ -606,7 +593,7 @@ Group( "Weighbridge", () =>
 	To( "rail", () => { foreach ( float y in new[] { y0 + .1f, y1 - .1f } ) { Beam( ST, V( x0, y, z + .24f ), V( x1, y, z + .24f ), .1f, .16f ); for ( float x = x0 + .2f; x <= x1; x += 1.95f ) Box( ST, V( x - .05f, y - .05f, z ), V( x + .05f, y + .05f, z + .2f ) ); } } );
 	To( "steel", () => { Box( ST, V( 1051.9f, -311.7f, G - .2f ), V( 1052.1f, -311.5f, G + 1.5f ) ); Box( ST, V( 1051.75f, -311.85f, G + 1.5f ), V( 1052.25f, -311.35f, G + 2.1f ) ); } ); To( "dark", () => Box( ST, V( 1051.8f, -311.87f, G + 1.62f ), V( 1052.2f, -311.85f, G + 1.98f ) ) ); Text( "24 860 kg", V( 1052, -311.9f, G + 1.8f ), -90, .085f, new Color( 1, .25f, .1f ) );
 	Board( V( 1041.6f, -311.2f, G + 2.1f ), 0, 1.7f, .8f, "blue", "WEIGHBRIDGE\nSTOP - AWAIT TICKET", .16f, Color.White );
-	Put( S20, V( 1061.6f, -336.8f, Ground( 1061.6f, -336.8f ) - .05f ), -60, group ); Put( SSTOP, V( 1064.3f, -311.4f, Ground( 1064.3f, -311.4f ) - .05f ), 0, group );
+	Put( S20, V( 1073.1f, -340.1f, Ground( 1073.1f, -340.1f ) - .05f ), -60, group ); Put( SSTOP, V( 1064.3f, -311.4f, Ground( 1064.3f, -311.4f ) - .05f ), 0, group );
 	Board( V( 1062.5f, -321.5f, G + 1.9f ), -80, 2.6f, 1.9f, "white", "KESSLER PIT\nALL VISITORS REPORT TO OFFICE\nHARD HATS AND HI-VIS\nHAUL TRUCKS HAVE PRIORITY\nMAX 20 km/h", .135f, new Color( .08f, .1f, .12f ) );
 	foreach ( var (x, y) in new[] { (1040.4f, -316f), (1040.4f, -312.2f), (1063.7f, -316f), (1063.7f, -312.2f) } ) Put( CONE, V( x, y, Ground( x, y ) ), Rn( 0, 90 ), group );
 } );
@@ -653,9 +640,78 @@ Group( "Bench berms", () =>
 		Vector3 C( int i, float o ) { float t = i % N * MathF.Tau / N; return V( 980 + MathF.Cos( t ) * (rr[i % N] + o), -337 + MathF.Sin( t ) * (rr[i % N] + o), 0 ); }
 		bool Ok( int i ) { i = (i + N) % N; var p = C( i, 0 ); float g = Ground( p.x, p.y ); var q = C( i, 3.5f ); return rr[i] < 150 && MathF.Abs( rr[(i + 1) % N] - rr[i] ) < 2.5f && RampDist( p.x, p.y ) > 9 && MathF.Abs( g - Ground( q.x, q.y ) ) < 1.8f && g > level - .8f && g < level + 3.5f; }
 		var ok = Enumerable.Range( 0, N ).Select( Ok ).ToArray(); var h = Enumerable.Range( 0, N + 1 ).Select( i => { if ( !ok[i % N] ) return 0f; int m = 0; while ( m < 3 && ok[(i - m - 1 + N) % N] && ok[(i + m + 1) % N] ) m++; return m / 3f * (1f + .8f * Noise( i * .35f, seed )); } ).ToArray();
-		Vector3 P( int i, int k ) { float[] o = { -1.5f, -.75f, -.12f, .2f, .85f, 1.6f }; float[] z = { -.3f, .5f, 1, .98f, .45f, -.3f }; float hh = h[i % N]; var p = C( i, o[k] + .7f * Noise( i * .9f, k * 3 ) ); return p.WithZ( Ground( p.x, p.y ) + (k is 0 or 5 ? -.3f : z[k] * hh + .55f * Noise( p.x * 1.1f, p.y * 1.1f ) * hh - (hh < .02f ? .3f : 0)) ); }
+		Vector3 P( int i, int k ) { float[] o = { -1.5f, -.75f, -.12f, .2f, .85f, 1.6f }; float[] z = { -.3f, .5f, 1, .98f, .45f, -.3f }; float hh = h[i % N]; var p = C( i, o[k] + .7f * Noise( i % N * .9f, (k == 3 ? 2 : k) * 3 ) ); /* same offset for both lines of the crest, or they cross */ if ( k is 0 or 5 || hh < .02f ) { float low = 999; for ( int a = -2; a <= 2; a++ ) for ( int b = -2; b <= 2; b++ ) low = MathF.Min( low, Ground( p.x + a * .9f, p.y + b * .9f ) ); return p.WithZ( low - .4f ); } /* the foot reaches below the lowest ground near it, so it cannot hang over a bench lip */ return p.WithZ( Ground( p.x, p.y ) + (k is 0 or 5 ? -1.1f : z[k] * hh + .55f * Noise( p.x * 1.1f, p.y * 1.1f ) * hh - (hh < .02f ? .3f : 0)) ); }
 		To( "rock", () => { for ( int i = 0; i < N; i++ ) if ( h[i] > .5f && Hash( i, seed ) > .72f ) { var q = C( i, Rn( -1.2f, 1.8f ) ); float s = Rn( .25f, .7f ); Rock( RO, q.WithZ( Ground( q.x, q.y ) + s * .3f + .1f ), s, 1 ); } } ); To( "berm", () => { for ( int i = 0; i < N; i++ ) if ( h[i] > 0 || h[(i + 1) % N] > 0 ) for ( int k = 0; k < 5; k++ ) Quad( DI, P( i, k ), P( i, k + 1 ), P( i + 1, k + 1 ), P( i + 1, k ) ); } );
 		log.Add( $"berm {level}: {h.Count( v => v > 0 )} of {N}" );
 	}
 } );
-return new { faceTotal, log, seconds = clock.Elapsed.TotalSeconds };
+// ---- Settle: the last step of this script. From every sign, wall piece, ceiling lamp and standing piece it traces to the surface that carries it and sets it there,
+// 1 to 2 cm in front of a wall, tight under a ceiling, on the ground. Moves are small; what finds nothing to hold on to is listed in the result. Same block in every script of this half.
+List<string> Settle( GameObject under, bool dry = false, string leave = "" )
+{
+	var said = new List<string>(); var skipIds = leave.Split( '|', StringSplitOptions.RemoveEmptyEntries ).ToHashSet(); var lampsHere = under.GetComponentsInChildren<PointLight>( true ).ToArray(); int nText = 0, nWall = 0, nCeil = 0, nFoot = 0;
+	string At( Vector3 v ) => $"{v.x / U:0.00},{v.y / U:0.00},{v.z / U:0.00}";
+	SceneTraceResult Ray( Vector3 a, Vector3 b, GameObject self ) => scene.Trace.Ray( a, b ).IgnoreGameObjectHierarchy( self ).UseRenderMeshes( true ).Run();
+	const string wallIds = " extinguisher_wall fire_extinguisher hand_dryer consumer_unit fire_exit_light electrical_meter electrical_industrial_panel_1 electrical_industrial_panel_2 clock_01 clock_facade trap_jaw rope_hank board_tools_shadow light_wall_swan light_wall_lantern light_wall_half light_wall_globe light_wall_picture light_wall_ship lantern_box lantern_barn lantern_cylinder whiteboard_wall whiteboard_blank board_cork board_cork_wide aircon_unit_large_wall ";
+	var hungAs = new Dictionary<string, string> { ["light_tube"] = "light_tube_hung", ["light_schoolhouse"] = "light_globe", ["light_flush"] = "light_dome", ["light_flush_drum"] = "light_drum" };
+	const string footIds = " satellite_dish bollard_guard bollard_steel timber_park_bench street_bin picnic_long picnic_round shower_teak lamp_globe_twin budleja lantern large_saucepan cook_set chair_log drum_steel drum_dented pallet_stack cable_reel car_door logpile_long rake_01 cardboard_carton_01 wooden_crate_02 sheet_stack scrap_block agave crate_slat tractor_wheel ";
+	foreach ( var t in under.GetComponentsInChildren<TextRenderer>( true ).ToArray() )
+	{
+		cancellationToken.ThrowIfCancellationRequested(); var g = t.GameObject; string s = t.TextScope.Text ?? ""; if ( s.Trim().Length == 0 || skipIds.Contains( s ) ) continue; var front = g.WorldRotation.Backward; if ( MathF.Abs( front.z ) > .5f ) continue;
+		var size = t.TextScope.Measure() * t.Scale * g.WorldScale.x; if ( size.x < .1f ) { said.Add( $"no size '{s}' {At( g.WorldPosition )}" ); continue; } var side = g.WorldRotation.Left; var up = g.WorldRotation.Up; float mid = t.HorizontalAlignment == TextRenderer.HAlignment.Left ? -.5f : t.HorizontalAlignment == TextRenderer.HAlignment.Right ? .5f : 0;
+		(int hit, int cover, float top) Look( Vector3 o )
+		{
+			int hit = 0, cover = 0; float top = -99;
+			for ( int i = -3; i <= 3; i++ ) for ( int j = -1; j <= 1; j++ ) { var q = o + side * size.x * (i / 6.12f + mid) + up * size.y * .294f * j; var r = Ray( q + front * .32f * U, q - front * .32f * U, g ); if ( !r.Hit || r.StartedSolid ) continue; hit++; float d = .32f - r.Distance / U; if ( d > .001f ) cover++; top = MathF.Max( top, d ); }
+			return (hit, cover, top);
+		}
+		var p = g.WorldPosition; var a = Look( p ); if ( a.hit < 9 ) { said.Add( $"air '{s.Replace( "\n", " / " )}' {At( p )} yaw {g.WorldRotation.Yaw():0} hits {a.hit}" ); continue; }
+		if ( a.cover == 0 && a.top > -.0225f || a.cover is > 0 and < 5 ) continue; var to = p;
+		if ( a.cover is >= 5 and <= 8 ) foreach ( float k in new[] { .03f, -.03f, .06f, -.06f, .1f, -.1f, .14f, -.14f, .18f, -.18f } ) { var b = Look( p + up * k * U ); if ( b.hit > 14 && b.cover == 0 ) { to = p + up * k * U; a = b; break; } }
+		to += front * (a.top + .012f) * U; nText++; said.Add( $"text '{s.Replace( "\n", " / " )}' {At( p )} cover {a.cover} top {a.top:0.000} -> {At( to )}" ); if ( !dry ) g.WorldPosition = to;
+	}
+	foreach ( var r in under.GetComponentsInChildren<ModelRenderer>( true ).Where( q => q.Model is not null && q.GetType() == typeof( ModelRenderer ) ).OrderBy( q => q.WorldPosition.z ).ToArray() )
+	{
+		cancellationToken.ThrowIfCancellationRequested(); var g = r.GameObject; string path = r.Model.ResourcePath ?? r.Model.Name ?? ""; string id = System.IO.Path.GetFileNameWithoutExtension( path ); bool kit = path.Contains( "ironvale_kit" ); if ( skipIds.Contains( id ) ) continue; var b = r.Model.Bounds; var x = g.WorldTransform; var c = x.PointToWorld( b.Center );
+		if ( wallIds.Contains( " " + id + " " ) )
+		{
+			float hx = b.Size.x / 2, hy = b.Size.y / 2; var ways = kit ? new[] { (d: Vector3.Left, h: hy) } : hx < hy * .7f && id != "fire_extinguisher" ? new[] { (d: Vector3.Forward, h: hx), (d: Vector3.Backward, h: hx) } : hy < hx * .7f && id != "fire_extinguisher" ? new[] { (d: Vector3.Left, h: hy), (d: Vector3.Right, h: hy) } : new[] { (d: Vector3.Forward, h: hx), (d: Vector3.Backward, h: hx), (d: Vector3.Left, h: hy), (d: Vector3.Right, h: hy) };
+			float best = 99; var go = Vector3.Zero; foreach ( var (d, h) in ways ) { var w = g.WorldRotation * d; var across = Vector3.Cross( Vector3.Up, w ).Normal * MathF.Max( 0, (MathF.Abs( d.x ) > .5f ? hy : hx) - .1f * U ) * g.WorldScale.x; foreach ( var (k, s) in new[] { (-.3f, 0f), (0f, 0f), (.3f, 0f), (0f, .9f), (0f, -.9f), (0f, .5f), (0f, -.5f), (.3f, .25f), (.3f, -.25f) } ) { var o = c + g.WorldRotation.Up * b.Size.z * k * g.WorldScale.x + across * s; var q = Ray( o, o + w * (h * g.WorldScale.x + (kit ? .9f : .45f) * U), g ); if ( q.Hit && !q.StartedSolid ) { float gap = q.Distance / U - h * g.WorldScale.x / U; if ( gap < best ) { best = gap; go = w; } } } }
+			if ( best > 90 && id == "fire_exit_light" && Ray( c, c + Vector3.Up * 1.2f * U, g ) is { Hit: true, StartedSolid: false } roof ) { float gap = roof.Distance / U - b.Size.z / 2 / U; if ( gap > .02f ) { nCeil++; said.Add( $"exit sign {At( c )} to the ceiling, {gap:0.00} up" ); if ( !dry ) g.WorldPosition += Vector3.Up * (gap - .003f) * U; } }
+			else if ( best > 90 ) said.Add( $"no wall {id} {At( c )} yaw {g.WorldRotation.Yaw():0}" ); else if ( best > .02f ) { nWall++; said.Add( $"wall {id} {At( c )} gap {best:0.000}" ); if ( !dry ) g.WorldPosition += go * (best - .004f) * U; }
+		}
+		else if ( id.StartsWith( "light_" ) && !g.Name.StartsWith( "wired" ) && b.Maxs.z < 3 && b.Mins.z < -.1f && !id.Contains( "festoon" ) && !id.Contains( "wall" ) )
+		{
+			var o = g.WorldPosition; float near = 99, on = 99; foreach ( var (dx, dy) in new[] { (0f, 0f), (.05f, 0f), (-.05f, 0f), (0f, .05f), (0f, -.05f) } ) { var a = o + new Vector3( dx, dy, -.04f ) * U; var q = Ray( a, a + Vector3.Up * 14 * U, g ); if ( !q.Hit || q.StartedSolid ) continue; float gap = q.Distance / U - .04f; near = MathF.Min( near, gap ); if ( dx == 0 && dy == 0 ) on = gap; }
+			if ( near < .025f ) continue; if ( on > 4 || on > 1.5f && id is ("light_panel" or "light_louvre" or "light_downlight") ) { said.Add( $"no ceiling {id} {At( o )}{(on < 90 ? $" within 4 m ({on:0.0})" : "")}" ); continue; }
+			float drop = -b.Mins.z / U; string to = id; float low = drop; if ( on > .6f && hungAs.TryGetValue( id, out var other ) ) id = other + "_s"; int cut = id.LastIndexOf( '_' ); if ( cut > 0 && id.Substring( cut ) is "_s" or "_m" or "_l" or "_x" ) foreach ( var k in new[] { "_s", "_m", "_l", "_x" } ) { var p = $"models/ironvale_kit/{id.Substring( 0, cut )}{k}.vmdl"; if ( Editor.AssetSystem.FindByPath( p ) is null ) continue; var m = Model.Load( p ); if ( m is null || m.IsError ) continue; float d = -m.Bounds.Mins.z / U; if ( MathF.Abs( d - drop - on ) < MathF.Abs( low - drop - on ) - .01f ) { low = d; to = id.Substring( 0, cut ) + k; } }
+			float shift = on - low + drop; nCeil++; said.Add( $"ceiling {id} {At( o )} gap {on:0.00} -> {to}, body {(shift >= 0 ? "+" : "")}{shift:0.00}" ); if ( dry ) continue;
+			var bottom = o + Vector3.Up * b.Mins.z; foreach ( var l in lampsHere ) { var v = l.WorldPosition - bottom; if ( v.WithZ( 0 ).Length < .3f * U && v.z > -.7f * U && v.z < (drop + .1f) * U ) l.WorldPosition += Vector3.Up * shift * U; }
+			if ( !path.EndsWith( to + ".vmdl" ) ) { string mg = r.MaterialGroup; r.Model = Model.Load( $"models/ironvale_kit/{to}.vmdl" ); r.MaterialGroup = Enumerable.Range( 0, r.Model.MaterialGroupCount ).Any( i => r.Model.GetMaterialGroupName( i ) == mg ) ? mg : r.Model.GetMaterialGroupName( 0 ); if ( g.Components.Get<ModelCollider>() is { } mc ) mc.Model = r.Model; } g.WorldPosition = o + Vector3.Up * on * U;
+		}
+		else if ( footIds.Contains( " " + id + " " ) && g.WorldRotation.Up.z > .97f )
+		{
+			float gap = 99; foreach ( var (sx, sy) in new[] { (0f, 0f), (.35f, .35f), (-.35f, .35f), (.35f, -.35f), (-.35f, -.35f) } ) { var a = x.PointToWorld( new Vector3( b.Center.x + b.Size.x * sx, b.Center.y + b.Size.y * sy, b.Mins.z ) ) + Vector3.Up * .1f * U; var q = Ray( a, a - Vector3.Up * (id == "scrap_block" ? 2.1f : 1.1f) * U, g ); if ( q.Hit && !q.StartedSolid ) gap = MathF.Min( gap, q.Distance / U - .1f ); }
+			if ( gap > 90 ) said.Add( $"no ground {id} {At( c )}" ); else if ( gap > .012f ) { nFoot++; said.Add( $"foot {id} {At( c )} gap {gap:0.000}" ); if ( !dry ) g.WorldPosition -= Vector3.Up * gap * U; }
+		}
+	}
+	// an open door leaf that stands in a wall, a rail or furniture is turned back until it is free (hidden, sliding and cell doors stay as they are)
+	foreach ( var d in under.GetComponentsInChildren<Sandbox.Mapping.Door>( true ).ToArray() )
+	{
+		var g = d.GameObject; string n = g.Name + " " + g.Parent?.Name; if ( n.Contains( "board" ) || n.Contains( "plywood" ) || n.Contains( "Dock" ) || n.Contains( "Cell" ) || n.Contains( "hidden" ) || MathF.Abs( d.TargetAngle ) < 40 ) continue; var r = g.GetComponentsInChildren<ModelRenderer>( true ).FirstOrDefault(); if ( r?.Model is null ) continue;
+		var lb = r.Model.Bounds.Transform( g.WorldTransform.ToLocal( r.WorldTransform ) ); bool alongX = lb.Size.x > lb.Size.y; float lo = alongX ? lb.Mins.x : lb.Mins.y, hi = alongX ? lb.Maxs.x : lb.Maxs.y, free = MathF.Abs( lo ) > MathF.Abs( hi ) ? lo : hi, len = MathF.Abs( free ), off = alongX ? lb.Center.y : lb.Center.x; if ( len < 24 || len > 60 || lb.Size.z < 60 ) continue; var start = g.WorldRotation;
+		string Stuck( float turn ) { var q = start * Rotation.FromYaw( turn ); Vector3 L( float a, float z ) => g.WorldPosition + q * ((alongX ? new Vector3( a, off, z ) : new Vector3( off, a, z )) * g.WorldScale); foreach ( float z in new[] { 5f, 20, 38, 60, 76 } ) { var h = scene.Trace.Ray( L( MathF.Sign( free ) * 8, lb.Mins.z + z ), L( MathF.Sign( free ) * (len - 1f), lb.Mins.z + z ) ).IgnoreGameObjectHierarchy( g ).Run(); if ( h.Hit ) return h.GameObject?.Name ?? "?"; } return null; }
+		if ( Stuck( 0 ) is not string by ) continue; string done = "not freed"; for ( float turn = 3; turn <= 36; turn += 3 ) { float a = turn * MathF.Sign( d.TargetAngle ); if ( Stuck( a ) is not null ) continue; done = $"turned {a:0} of {d.TargetAngle:0}"; if ( !dry ) { g.WorldRotation = start * Rotation.FromYaw( a ); d.TargetAngle -= a; } break; }
+		said.Add( $"door {g.Name} {At( g.WorldPosition )} stood in {by}: {done}" );
+	}
+	// two of the same plant grown into each other: the second goes
+	var plants = new Dictionary<string, List<Vector3>>(); int twins = 0;
+	foreach ( var r in under.GetComponentsInChildren<ModelRenderer>( true ).Where( q => q.Model is not null && q.GetType() == typeof( ModelRenderer ) ).ToArray() )
+	{
+		string id = System.IO.Path.GetFileNameWithoutExtension( r.Model.ResourcePath ?? "" ); if ( !(id.StartsWith( "grass_" ) || id.StartsWith( "tall" ) || id.StartsWith( "beech_bush" ) || id.StartsWith( "budleja" ) || id.StartsWith( "summer_flowers" )) ) continue;
+		if ( !plants.TryGetValue( id, out var own ) ) plants[id] = own = new(); if ( own.Any( q => (q - r.WorldPosition).Length < .45f * U ) ) { twins++; if ( !dry ) r.GameObject.DestroyImmediate(); } else own.Add( r.WorldPosition );
+	}
+	said.Insert( 0, $"Settle: {nText} signs, {nWall} wall pieces, {nCeil} ceiling lamps, {nFoot} standing pieces, {twins} twin plants{(dry ? " would be" : "")} set; {clock.Elapsed.TotalSeconds:0.0} s" ); return said;
+}
+var settled = Settle( root, false, "" );
+return new { settled, faceTotal, log, seconds = clock.Elapsed.TotalSeconds };

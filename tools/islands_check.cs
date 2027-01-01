@@ -1,0 +1,37 @@
+// Walks the islands: python sb.py cs lib.cs islands_check.cs    A player box 32 x 32 x 72 inch with an 18 inch step goes every way there and back with the doors open, then once with the doors shut. Changes nothing.
+var root = scene.Children.First( g => g.Name == "Islands" ); var land = scene.GetAllComponents<Terrain>().First( t => t.GameObject.Name == "Ironvale Far Land" ); var res = new List<string>(); GameObject N( string n ) => root.GetAllObjects( true ).First( g => g.Name.Split( '/' ).Last() == n );
+var box = new BBox( new Vector3( -16, -16, 0 ), new Vector3( 16, 16, 72 ) ); SceneTraceResult Hull( Vector3 a, Vector3 b ) => scene.Trace.Box( box, a, b ).WithoutTags( "trigger", "water" ).Run(); string What( SceneTraceResult t ) => $"{t.GameObject?.Parent?.Name}/{t.GameObject?.Name} @ {t.HitPosition / U}";
+(string bad, float z) Walk( Vector3[] p, bool out0 = true )
+{
+	var s0 = p[0] * U; if ( out0 ) s0.z = MathF.Max( s0.z, G( p[0].x, p[0].y ) * U + 14 ); var s = Hull( s0 + Vector3.Up * 8, s0 - Vector3.Up * 90 ); if ( s.StartedSolid ) s = Hull( s0 - Vector3.Up * 6, s0 - Vector3.Up * 90 ); if ( s.StartedSolid ) return ("starts inside " + What( s ), 0); var at = s.EndPosition;
+	for ( int i = 1; i < p.Length; i++ ) for ( int guard = 0; guard < 6000; guard++ )
+	{
+		cancellationToken.ThrowIfCancellationRequested(); var to = (p[i] * U - at).WithZ( 0 ); if ( to.Length < 1.5f ) break; var step = to.Normal * MathF.Min( 3, to.Length ); var up = at + Vector3.Up * .25f; var fwd = Hull( up, up + step ); if ( fwd.Hit || fwd.StartedSolid ) { up = Hull( at + Vector3.Up * .5f, at + Vector3.Up * 18 ).EndPosition; fwd = Hull( up, up + step ); }
+		if ( fwd.StartedSolid || fwd.Hit && (fwd.EndPosition - up).Length < step.Length * .5f ) return ($"stopped before point {i} at {at / U} by {What( fwd )}", at.z / U); at = Hull( fwd.EndPosition, fwd.EndPosition - Vector3.Up * 60 ).EndPosition;
+	}
+	return (null, at.z / U);
+}
+Vector3[] In( string model, params (float x, float y)[] p ) { var g = N( model ); return p.Select( q => g.WorldPosition / U + g.WorldRotation * new Vector3( q.x, q.y, 0 ) ).ToArray(); }
+var stair = new List<(float, float)> { (0, -5.2f), (0, -2.6f), (0, -1.72f) }; for ( float a = -62; a <= 1750; a += 9 ) stair.Add( (1.68f * MathF.Cos( a * MathF.PI / 180 ), 1.68f * MathF.Sin( a * MathF.PI / 180 )) ); stair.Add( (1.6f, 0f) ); for ( float a = 0; a <= 360; a += 6 ) stair.Add( (3.17f * MathF.Cos( a * MathF.PI / 180 ), 3.17f * MathF.Sin( a * MathF.PI / 180 )) );
+var ways = new List<(string n, Vector3[] p, string[] doors)> {
+	("lighthouse up and round the gallery", In( "lighthouse_tower", stair.ToArray() ), new[] { "Lighthouse door" }), ("cottage", In( "cottage_keeper", (-1.2f, -5.0f), (-1.2f, -1.5f), (.2f, 0), (.45f, 1.4f), (1.9f, 1.35f), (2.0f, -.8f) ), new[] { "Cottage door", "Bedroom door" }),
+	("station", In( "bunker_station", (-3.05f, -5.0f), (-3.05f, -1.4f), (-1.8f, .3f), (.7f, .3f) ), new[] { "Station door" }), ("hidden room", In( "bunker_station", (-1.8f, .3f), (.7f, .3f), (.7f, -.6f), (2.5f, -.6f), (3.4f, .1f) ), new[] { "Receiver rack" }),
+	("wreck", In( "wreck_hull", (0f, -5.0f), (.0f, -.3f), (-4f, .1f), (0, 0), (1.0f, -.75f), (2.7f, -.75f) ), new string[0]), ("smugglers' rock", In( "rock_den", (.0f, -8f), (0, -4f), (0, .8f) ), new string[0]), ("shelter", In( "shelter_sail", (.5f, -3f), (.5f, -1.75f) ), new string[0]),
+	("landing stage", new Vector3[] { new( 477, -2404.5f, 8.2f ), new( 481.5f, -2411, 10 ), new( 484, -2411, 10 ), new( 484, -2380, 9.1f ), new( 487, -2378.6f, 9.1f ) }, new string[0]), ("small stage", new Vector3[] { new( -386, -2412, 9.4f ), new( -386, -2398, 9 ) }, new string[0]),
+	("water to wreck", new Vector3[] { new( 1096, -2428, 7.5f ), new( 1086, -2428, 8.5f ) }, new string[0]), ("water to rock", new Vector3[] { new( 918, -2425, 7 ), new( 944, -2424, 12 ), new( 947, -2432, 13 ), new( 960, -2432, 14 ), new( 966, -2420, 15 ) }, new string[0]), ("water to camp", new Vector3[] { new( -400, -2402, 7.4f ), new( -398, -2416, 9.5f ) }, new string[0]) };
+foreach ( var (id, n) in new[] { ("Lighthouse path", "lighthouse path"), ("Lookout path", "lookout path"), ("Station path", "station path") } ) { var pts = new List<Vector3>(); foreach ( var g in N( id ).Children.Where( g => g.Components.Get<MeshComponent>() is not null ) ) { var m = g.Components.Get<MeshComponent>(); var v = m.Mesh.FaceHandles.Select( f => m.Mesh.GetFaceVertices( f ).Select( h => m.Mesh.GetVertexPosition( h ) ).Aggregate( Vector3.Zero, ( a, b ) => a + b ) / 3 ).ToArray(); for ( int i = 0; i + 8 <= v.Length; i += 32 ) pts.Add( (g.WorldPosition + v.Skip( i ).Take( 8 ).Aggregate( Vector3.Zero, ( a, b ) => a + b ) / 8) / U ); } ways.Add( (n, pts.Take( pts.Count - 5 ).ToArray(), new string[0]) ); }
+foreach ( var (n, p, doors) in ways )
+{
+	var shut = doors.Length > 0 ? Walk( p ).bad : null; var back = new List<(GameObject g, Vector3 p, Rotation q)>(); (string bad, float z) there, home; try
+	{
+		foreach ( var l in doors ) { var g = N( l ); var d = g.Components.Get<Sandbox.Mapping.Door>(); back.Add( (g, g.WorldPosition, g.WorldRotation) ); if ( d.Mode == Sandbox.Mapping.Door.DoorMode.Sliding ) g.WorldPosition += g.WorldRotation * d.SlideOffset; else g.WorldRotation = Rotation.FromYaw( d.TargetAngle ) * g.WorldRotation; }
+		there = Walk( p ); var end = p.Reverse().ToArray(); if ( n.StartsWith( "lighthouse up" ) ) end[0].z += 18; home = Walk( end );
+	}
+	finally { foreach ( var (g, a, q) in back ) { g.WorldPosition = a; g.WorldRotation = q; } }
+	res.Add( $"{n}: there {there.bad ?? $"ok, ends at z {there.z:0.0}"} / back {home.bad ?? "ok"}{(doors.Length > 0 ? " / shut: " + (shut is null ? "NOT STOPPED" : "stopped") : "")}" );
+}
+// nothing in the air, nothing under the ground: lowest and highest point of every piece against the terrain below it
+float G( float x, float y ) { foreach ( var t in scene.Trace.Ray( new Vector3( x, y, 300 ) * U, new Vector3( x, y, -30 ) * U ).RunAll() ) if ( t.GameObject == land.GameObject ) return t.HitPosition.z / U; return -99; }
+foreach ( var r in root.GetComponentsInChildren<ModelRenderer>() ) { var b = r.Bounds; float lo = b.Mins.z / U, hi = b.Maxs.z / U, a = 99, c = -99; for ( int i = 0; i <= 2; i++ ) for ( int j = 0; j <= 2; j++ ) { float z = G( (b.Mins.x + (b.Maxs.x - b.Mins.x) * i / 2) / U, (b.Mins.y + (b.Maxs.y - b.Mins.y) * j / 2) / U ); a = MathF.Min( a, z ); c = MathF.Max( c, z ); } if ( hi < a + .03f ) res.Add( $"BURIED {r.GameObject.Name} {r.WorldPosition / U}" ); if ( lo > c + .02f && scene.Trace.Ray( b.Center.WithZ( b.Mins.z + 2 ), b.Center.WithZ( b.Mins.z - 3 ) ).IgnoreGameObject( r.GameObject ).WithoutTags( "water" ).Run() is { Hit: false } ) res.Add( $"air under {r.GameObject.Name} {r.WorldPosition / U}, {lo - c:0.00} above the ground" ); }
+int trees = 0; foreach ( var list in scene.GetSystem<Sandbox.Clutter.ClutterGridSystem>().Storage.GetAllInstances().Values ) foreach ( var q in list ) { var w = q.Position / U; if ( w.y > -2350 ) continue; trees++; if ( new Vector2( w.x - 252, w.y + 2536 ).Length < 9 || new Vector2( w.x - 645, w.y + 2650 ).Length < 34 || new Vector2( w.x - 485, w.y + 2546 ).Length < 8 || new Vector2( w.x - 276, w.y + 2550 ).Length < 7 || new Vector2( w.x - 955, w.y + 2420 ).Length < 7 ) res.Add( $"plant in the way at {w}" ); }
+return res.Append( $"trees on the islands {trees}" ).Append( $"{clock.Elapsed.TotalSeconds:0.0} s" ).ToArray();

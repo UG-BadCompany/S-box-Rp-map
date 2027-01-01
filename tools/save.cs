@@ -1,4 +1,5 @@
 // The only safe way to save: script edits do not mark the scene dirty, and save_scene then silently skips the write.
+{ var skyNow = Editor.SceneEditorSession.Active.Scene.GetAllComponents<SkyBox2D>().First(); if ( Editor.SceneEditorSession.Active.Scene.Source?.ResourcePath == "scenes/ironvale_county.scene" && skyNow.SkyMaterial?.ResourcePath != "materials/skybox/skybox_day_01.vmat" ) throw new Exception( "not saved: a night preview is running, try again in a moment" ); }
 if ( Game.IsPlaying ) return "skipped: play mode is running"; // never write the runtime copy over the map
 var ses = Editor.SceneEditorSession.Active;
 if ( ses.Scene.Source?.ResourcePath != "scenes/ironvale_county.scene" ) throw new Exception( "Open scenes/ironvale_county.scene first" );

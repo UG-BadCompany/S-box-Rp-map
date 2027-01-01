@@ -1,0 +1,5 @@
+// Evening in the editor without play mode, for pictures: .build/mud_night.txt "on x y z" sets half past ten there, "off" puts daylight back. Used by mud_night.py, which always switches it off again.
+var sc = Editor.SceneEditorSession.Active.Scene; using var scope = sc.Push(); var F = System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic; var w = System.IO.File.ReadAllText( System.IO.Path.Combine( Project.Current.RootDirectory.FullName, "../.build/mud_night.txt" ) ).Trim().Split( ' ' );
+var day = sc.GetAllObjects( true ).SelectMany( g => g.Components.GetAll( FindMode.EverythingInSelf ) ).First( q => q.GetType().Name == "IronvaleDayNight" ); float V( int i ) => float.Parse( w[i], System.Globalization.CultureInfo.InvariantCulture ) * 39.37f;
+if ( w[0] == "on" ) day.GetType().GetMethod( "Preview", F ).Invoke( day, new object[] { 22.5f, new Vector3( V( 1 ), V( 2 ), V( 3 ) ) } ); else day.GetType().GetMethod( "Restore", F ).Invoke( day, null );
+return new { state = w[0], sun = $"{sc.GetAllComponents<DirectionalLight>().First().LightColor}" };

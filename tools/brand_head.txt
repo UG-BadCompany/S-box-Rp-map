@@ -1,0 +1,25 @@
+﻿// Aether Networks around the map. Root "Aether". Run: python sb.py cs lib.cs brand.cs   Models: kit_brand.py. What it is and how to change the logo: docs/BRAND.md
+// Every place is one line below. "out" is the direction the sign looks to, in degrees (0 east, 90 north). Heights are measured with traces, so a rebuilt area only needs this script again.
+var only = System.IO.Path.Combine( Project.Current.RootDirectory.FullName, "../.build/brand_only.txt" ); var pick = System.IO.File.Exists( only ) ? System.IO.File.ReadAllText( only ).Split( ' ', StringSplitOptions.RemoveEmptyEntries ) : Array.Empty<string>();   // names to build alone, for a look
+var root = Root( "Aether" ); var skipped = new List<string>(); int signs = 0, lamps = 0; Vector3 V3( float x, float y, float z ) => new( x, y, z );
+GameObject Group( string n ) { var g = new GameObject( true, n ); g.Parent = root; g.Tags.Add( "world" ); return g; }
+var firstLook = new Dictionary<string, string> { ["billboard_"] = "grey", ["board_"] = "dark", ["sign_welcome_stone"] = "sand", ["sign_welcome_timber"] = "dark", ["sign_welcome_steel"] = "ember", ["poster_shelter_wide"] = "ember", ["poster_shelter"] = "dark", ["banner_lamp"] = "dark", ["poster_notice"] = "light_worn", ["poster_column"] = "green", ["panel_container"] = "dark_worn", ["plate_plinth"] = "sand", ["plate_wall"] = "bronze" };   // the first version of a model has no name in the engine
+GameObject Kp( string id, Vector3 at, float yaw, GameObject parent, string look ) => KitPut( id, at, yaw, parent, look is null || firstLook.FirstOrDefault( q => id.StartsWith( q.Key ) ).Value == look ? null : look );
+bool Want( string n ) => pick.Length == 0 || pick.Contains( n );
+Vector3 At( Vector3 foot, float yaw, float x, float y, float z ) => foot + Rotation.FromYaw( yaw ) * new Vector3( x, y, z );
+float Floor( float x, float y, float from ) { var r = scene.Trace.Ray( V3( x, y, from ) * U, V3( x, y, from - 14 ) * U ).IgnoreGameObjectHierarchy( root ).Run(); return r.Hit ? r.EndPosition.z / U : float.NaN; }
+SceneTraceResult Probe( Vector3 a, Vector3 b ) => scene.Trace.Ray( a * U, b * U ).IgnoreGameObjectHierarchy( root ).Run();
+
+// ---------------------------------------------------------------- billboards: carrier with a board. The foot stands on the lowest ground under it; footings and posts reach further down
+var gBoards = Group( "Billboards" );
+var carriers = new Dictionary<string, (float half, float y, float z)> { ["billboard_twin"] = (3.4f, -.20f, 6.0f), ["billboard_twin_lit"] = (3.4f, -.20f, 6.0f), ["billboard_mono"] = (0, -.55f, 7.2f), ["billboard_mono_lit"] = (0, -.55f, 7.2f), ["billboard_timber"] = (2.5f, -.10f, 3.3f), ["billboard_steel"] = (1.9f, -.20f, 4.3f), ["billboard_roof"] = (4.0f, -.20f, 2.7f) };
+void Billboard( string name, float x, float y, float outYaw, string carrier, string look, string board, string design, float from = 0, int lit = 0 )
+{
+	if ( !Want( name ) ) return; var (half, by, bz) = carriers[carrier]; float yaw = outYaw + 90, z = 1e9f; bool roof = carrier == "billboard_roof";
+	foreach ( float u in half > 0 ? new[] { -half, half } : new[] { 0f } ) { var p = At( V3( x, y, 0 ), yaw, u, .15f, 0 ); float g = roof ? Floor( p.x, p.y, from ) : Ground( p.x, p.y ); if ( float.IsNaN( g ) ) { skipped.Add( name + ": no ground" ); return; } z = MathF.Min( z, g ); }
+	var foot = V3( x, y, z ); Kp( carrier, foot, yaw, gBoards, look ); Kp( board, At( foot, yaw, 0, by, bz ), yaw, gBoards, design ); signs++;
+	for ( int i = 0; i < lit; i++ ) { var l = Lamp( At( foot, yaw, lit == 1 ? 0 : (i - (lit - 1) / 2f) * 5.6f, carrier.Contains( "mono" ) ? -3.4f : roof ? -1.9f : -3.0f, bz - 1.6f ), 7.5f, new Color( 1f, .90f, .78f ) * 1.5f, gBoards ); l.GameObject.Name = "Billboard Lamp"; lamps++; }
+}
+//LIST
+return new { signs, lamps, skipped, objects = scene.GetAllObjects( true ).Count( g => g.Root == root ), seconds = clock.Elapsed.TotalSeconds };
+

@@ -1,0 +1,20 @@
+"""Pictures of the open scene from a temporary camera with a chosen far limit and hour, one at a time: python edge_look.py name=x,y,z/pitch,yaw[/zfar units[/hour[/r,g,b of the haze, only with an hour]]] ...   metres -> docs/shots/<name>.png
+z may be gN = N metres over the ground. With an hour the day script and the skybox script are run once by hand (they do not run in the editor) and the map is put back; the skybox keeps that light and the glow of its sea: run edge_reload.cs, then edge_glow.cs with the day colour of edge_sea.py in .build/edge_glow.txt."""
+import sys, time
+from sb import ROOT, call
+from living_preview import pace, BACK_DAY, HEAD
+B = ROOT / ".build"; U = 39.37008
+DAY = '''var dt = TypeLibrary.GetType( "IronvaleDayNight" ).TargetType; var dn = sc.GetAllObjects( true ).SelectMany( g => g.Components.GetAll( FindMode.EverythingInSelf ) ).First( q => q.GetType() == dt ); dt.GetMethod( "Preview" ).Invoke( dn, new object[] { HOUR, go.WorldPosition } );
+var st = TypeLibrary.GetType( "IronvaleSkyState" ).TargetType; var now = st.GetField( "Now" ).GetValue( null ); st.GetMethod( "Tell" ).Invoke( now, new object[] { sc.GetAllComponents<DirectionalLight>().First(), sc.GetAllComponents<SkyBox2D>().First(), sc.GetAllComponents<GradientFog>().First() } ); Follow();'''
+VEIL = '''var vt = TypeLibrary.GetType( "IronvaleSeaVeil" )?.TargetType; var veil = vt is null ? null : sc.Children.Where( g => g.Name == "Sea Veil" ).SelectMany( g => g.Components.GetAll( FindMode.EverythingInSelf ) ).FirstOrDefault( q => q.GetType() == vt ); if ( veil is not null ) vt.GetMethod( "Follow" ).Invoke( veil, new object[] { go.WorldPosition, FAR } );'''
+SKY = '''void Follow() { var b = sc.GetAllObjects( false ).SelectMany( g => g.Components.GetAll<Skybox3D>( FindMode.EverythingInSelf ) ).First(); var inner = (Scene)typeof( Skybox3D ).GetField( "skyboxScene", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic ).GetValue( b ); using var p = inner.Push(); foreach ( var k in inner.GetAllObjects( true ).SelectMany( g => g.Components.GetAll( FindMode.EverythingInSelf ) ).Where( k => k.GetType().Name == "IronvaleSky" ) ) k.GetType().GetMethod( "OnUpdate", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic ).Invoke( k, null ); }
+'''
+if __name__ == "__main__":
+    for a in sys.argv[1:]:
+        n, r = a.split("="); q = r.split("/"); x, y, z = q[0].split(","); p, w = q[1].split(","); far = q[2] if len(q) > 2 else "120000"; hour = q[3] if len(q) > 3 else None; haze = q[4] if len(q) > 4 else None
+        at = f"var at = new Vector3( {float(x) * U:.0f}, {float(y) * U:.0f}, 0 ); " + (f"at.z = sc.Trace.Ray( at.WithZ( 40000 ), at.WithZ( -4000 ) ).Run().EndPosition.z + {float(z[1:]) * U:.0f};" if z[0] == "g" else f"at.z = {float(z) * U:.0f};")
+        f = B / "_edge_look.cs"; f.write_text(HEAD + SKY + f'''{at} var go = new GameObject( true, "Edge Look" ); go.Flags |= GameObjectFlags.NotSaved; try {{ var c = go.Components.Create<CameraComponent>(); c.IsMainCamera = false; c.FieldOfView = 80; c.ZFar = {far}; go.WorldPosition = at; go.WorldRotation = Rotation.From( {p}, {w}, 0 ); {DAY.replace("HOUR", hour + "f") if hour else ""} {"sc.GetAllComponents<GradientFog>().First().Color = new Color( " + ", ".join(v + "f" for v in haze.split(",")) + ", .8f );" if haze else ""} {VEIL.replace("FAR", far + "f")} var b = new Bitmap( 1280, 640 ); for ( int i = 0; i < 4; i++ ) {{ c.RenderToBitmap( b, false ); await Task.Delay( 150 ); }} System.IO.File.WriteAllBytes( @"{ROOT}\\docs\\shots\\{n}.png", b.ToPng() ); }} finally {{ go.DestroyImmediate(); foreach ( var q in sc.Children.Where( g => g.Name == "Sea Veil" ).SelectMany( g => g.Children ) ) q.Enabled = false; }} return "{n}";''', "utf-8")
+        pace(); r = call("run_csharp", {"path": str(f)}); print(r[1][-160:], r[2][-600:])
+        if hour:
+            g = B / "_edge_back.cs"; g.write_text(HEAD + BACK_DAY, "utf-8"); r = call("run_csharp", {"path": str(g)}); print(r[1][-160:], r[2][-300:])
+        time.sleep(2)

@@ -1,0 +1,4 @@
+﻿// Compiles the models of kit_island.py that are older than their source, one by one. python sb.py cs islands_compile.cs
+var dir = System.IO.Path.Combine( Project.Current.GetAssetsPath(), "models/ironvale_kit" ); var done = new List<string>(); foreach ( var s in System.IO.Directory.GetFiles( System.IO.Path.Combine( Project.Current.RootDirectory.FullName, "../.build/kit_island" ), "*.vmdl" ) )
+{ var p = System.IO.Path.Combine( dir, System.IO.Path.GetFileName( s ) ); if ( System.IO.File.Exists( p + "_c" ) && System.IO.File.GetLastWriteTimeUtc( p + "_c" ) > System.IO.File.GetLastWriteTimeUtc( p ) ) continue; cancellationToken.ThrowIfCancellationRequested(); var a = Editor.AssetSystem.FindByPath( p ) ?? Editor.AssetSystem.RegisterFile( p ); done.Add( System.IO.Path.GetFileName( p ) + " " + a?.Compile( true ) ); await System.Threading.Tasks.Task.Delay( 300 ); }
+return done;

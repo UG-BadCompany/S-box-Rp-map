@@ -1,4 +1,4 @@
-"""Frame cost on the joined test client from fixed viewpoints: perf_views.py <client pid> [part of a view name ...]. Three samples each; prints raw numbers."""
+﻿"""Frame cost on the joined test client from fixed viewpoints: perf_views.py <client pid> [part of a view name ...]. Three samples each; prints raw numbers."""
 import json, subprocess, sys, time
 from sb import CLI, ROOT
 
@@ -7,6 +7,7 @@ VIEWS = {
     "Union Square": "-7300,-6200,1770/0,200,0", "Civic Avenue": "-13000,-14800,1770/-5,90,0", "Foundry St bank": "-13050,-6700,1770/-10,-48,0",
     "Apartments": "-16300,-12600,1770/-5,-160,0", "Tower roof": "-9900,-8200,5000/12,150,0", "City overview": "-13000,-21500,12500/42,90,0",
     "Foundry yard": "17900,-4300,1510/0,118,0", "Port approach": "6880,-33700,560/2,-95,0",
+    "Town Beach": "-1575,-38976,453/0,150,0", "Strand Street": "-6890,-34646,622/0,0,0", "Pier": "-5512,-41732,630/0,90,0", "Sable Cove": "36024,-44291,433/0,80,0",
     "Sable Heights": "39370,-33465,2739/0,180,0", "Birch Road": "-30827,17913,3020/0,180,0", "Harlan village": "0,32480,3901/0,90,0", "Blackpine forest": "-5512,-22047,3008/0,-60,0", "Lake cabins": "40787,28937,4990/0,150,0", "Foundry Works": "17323,-8583,1498/0,190,0"}
 
 

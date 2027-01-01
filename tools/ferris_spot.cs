@@ -1,0 +1,7 @@
+// An empty object "boardwalk_ride_ferris" at the place of the pier's Ferris wheel, for the user's rides add-on: origin on the deck under the hub, x axis towards the boarding stage (north, +y).
+// The wheel's own axle runs along that x axis, its gondolas turn in the plane across it. The present wheel stays. Safe to run again.   python sb.py cs ferris_spot.cs
+var ses = Editor.SceneEditorSession.Active; var s = ses.Scene; if ( s.Source?.ResourcePath != "scenes/ironvale_county.scene" || Game.IsPlaying ) throw new Exception( "open the master scene, not playing" );
+using var scope = s.Push(); var wheel = s.GetAllObjects( true ).Where( g => g.Name.EndsWith( "ferris_wheel" ) ).ToArray(); if ( wheel.Length != 1 ) throw new Exception( wheel.Length + " wheels" );
+foreach ( var g in s.Children.Where( g => g.Name == "boardwalk_ride_ferris" ).ToArray() ) g.DestroyImmediate();
+var spot = new GameObject( true, "boardwalk_ride_ferris" ); spot.WorldPosition = wheel[0].WorldPosition; spot.WorldRotation = Rotation.FromYaw( 90 ); spot.WorldScale = 1; spot.Tags.Add( "addon_place" ); spot.NetworkMode = NetworkMode.Snapshot; ses.HasUnsavedChanges = true;
+var stage = new Vector3( -164.5f, -1095.9f, 0 ) * 39.37008f; var to = (stage - spot.WorldPosition).WithZ( 0 ).Normal; return new { metres = $"{spot.WorldPosition / 39.37008f}", towardsStage = Vector3.Dot( to, spot.WorldRotation.Forward ), components = spot.Components.Count };

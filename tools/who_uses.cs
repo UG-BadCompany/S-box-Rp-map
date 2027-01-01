@@ -1,0 +1,5 @@
+// Which objects use a material? Name part in .build/who_uses.txt. Read-only. Run: python sb.py cs lib.cs who_uses.cs
+var part = System.IO.File.ReadAllText( System.IO.Path.Combine( Project.Current.RootDirectory.FullName, "../.build/who_uses.txt" ) ).Trim();
+var l = scene.GetAllComponents<ModelRenderer>().Where( r => r.Model is not null && r.Model.Materials.Any( m => (m.ResourcePath ?? "").Contains( part ) ) ).ToArray(); var mat = l.SelectMany( r => r.Model.Materials ).FirstOrDefault( m => (m.ResourcePath ?? "").Contains( part ) );
+var mesh = scene.GetAllComponents<MeshComponent>().Where( c => c.Mesh is not null && c.Mesh.FaceHandles.Any( f => (c.Mesh.GetFaceMaterial( f )?.ResourcePath ?? "").Contains( part ) ) ).Select( c => c.GameObject.Root.Name + "/" + c.GameObject.Name ).ToArray();
+return new { part, error = mat?.IsError, shader = mat?.ShaderName, models = l.GroupBy( r => r.Model.ResourcePath ).Select( g => $"{g.Count()} x {g.Key}, first {g.First().GameObject.Root.Name} {g.First().WorldPosition.x / U:0.00},{g.First().WorldPosition.y / U:0.00},{g.First().WorldPosition.z / U:0.00} yaw {g.First().WorldRotation.Yaw():0}" ).ToArray(), mesh };

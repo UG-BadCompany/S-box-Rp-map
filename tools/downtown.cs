@@ -6,12 +6,12 @@ const string BRICK_A = "wall_brick_d", BRICK_B = "wall_brick_e", BRICK_C = "wall
 	WOOD = MS + "trimsheets/wood/wood_trim_polished.vmat", BOARDS = "woodenflooringc", OLDBOARDS = "woodenflooringa", CHECK = MS + "floor/tile_b.vmat", WHITETILE = "floortilec", WALLTILE = MS + "wall/tile_a.vmat", CEIL = MS + "ceiling/ceiling_tiles_a.vmat",
 	EMIT = MS + "fx/light_100.vmat", GRAVEL = "floor_gravel_a", DIRT = "floor_dirt_a", PANEL = MS + "wall/plaster_panelled_01.vmat", CORR = "corrugated_roof_a", TACTILE = "pavement_tactile_trim_a", WOODA = "wood_a", SMOOTH = MS + "ceiling/ceiling_plaster_01.vmat";
 await Mats( BRICK_A, BRICK_B, BRICK_C, BRICK_OLD, STONE, WALK, PLAIN, METAL, PLASTER, GLASS, DARKGLASS, FROST, BITUMEN, ASPH, PAVER, CONCR, WOOD, BOARDS, OLDBOARDS, CHECK, WHITETILE, WALLTILE, CEIL, EMIT, GRAVEL, DIRT, PANEL, CORR, WOODA, SMOOTH, "roof_tile_a" );
-await Models( $@"street_lamp_short oak_tree_3 street_bin star_bin street_cabinet_medium street_cabinet_small {S}street/street_cabinets/street_cabinet_large.vmdl {S}park/timber_park_bench/timber_park_bench.vmdl
+await Models( $@"street_lamp_short models/ironvale_kit/oak_tree_street_oval.vmdl models/ironvale_kit/oak_tree_street_round.vmdl models/ironvale_kit/oak_tree_street_vase.vmdl models/ironvale_kit/oak_tree_street_slim.vmdl street_bin star_bin street_cabinet_medium street_cabinet_small {S}street/street_cabinets/street_cabinet_large.vmdl {S}park/timber_park_bench/timber_park_bench.vmdl
 {S}street/street_signs/sign_stop.vmdl {S}street/street_signs/sign_pole.vmdl metal_wheely_bin metalwheelybin02 metalwheelybin04 {S}street/wheelie_bin/wheelie_bin.vmdl {S}street/binbags/binbag_pile_a1.vmdl {S}street/binbags/binbag_pile_a2.vmdl bike_rack
 aircon {S}industrial/aircon_unit_wall/aircon_unit_large_wall.vmdl {S}industrial/aircon_unit_wall/aircon_unit_medium_wall.vmdl aircon_unit_large_64x64_a electricalmeter electricalindustrialpanel1 junction_box_a satellite_dish2 {S}street/security_light/security_light.vmdl
 {S}industrial/roof_vents/roof_vent_1.vmdl {S}industrial/roof_vents/roof_vent_2.vmdl {S}industrial/roof_vents/roof_vent_3.vmdl {S}industrial/roof_vents/roof_vent_4.vmdl {S}industrial/roof_vents/roof_vent_5.vmdl
 {S}doors/doorframes/doorframe_single.vmdl {S}doors/doorframes/doorframe_metal_single.vmdl wooden_door_01b wooden_door_01c wooden_door_01d metal_door_01a metaldoor03a metaldoor04a {S}home/door_03/door_03.vmdl {S}doors/door_metal_b/door_metal_b.vmdl
-{S}home/bentwood_chair/bentwood_chair.vmdl tablerounda coffeetablea {S}shop/cash_register/cash_register.vmdl {S}kitchen/kitchen_work_counter_04/kitchen_work_counter_04.vmdl {S}kitchen/kitchen_shelving/kitchen_shelving_01.vmdl fridge chestfreezer old_cooker microwave toaster pendant_light
+{S}home/bentwood_chair/bentwood_chair.vmdl tablerounda coffeetablea {S}shop/cash_register/cash_register.vmdl {S}kitchen/kitchen_work_counter_04/kitchen_work_counter_04.vmdl {S}kitchen/kitchen_shelving/kitchen_shelving_01.vmdl fridge chestfreezer old_cooker microwave toaster beech_shrub_wide_small summer_flowers_02
 {S}home/picture_frame_01/picture_frame_01.vmdl {S}home/picture_frame_02/picture_frame_02.vmdl {S}home/radiator/radiator.vmdl {S}home/umbrella_stand/umbrella_stand.vmdl {S}bathroom/toilet_a/toilet_a.vmdl {S}bathroom/sink/sink_01.vmdl {S}bathroom/bathroomprops/hand_dryer/hand_dryer.vmdl
 ceiling_aircon_a {S}industrial/fire_extinguisher/fire_extinguisher.vmdl consumerunit {S}home/upholstered_sofa/upholstered_sofa.vmdl {S}home/upholstered_armchair/upholstered_armchair.vmdl modern_shelving_wall_a1 {S}warehouse/cardboard_carton_01/cardboard_carton_01.vmdl {S}warehouse/cardboard_carton_02/cardboard_carton_02.vmdl
 step_ladder_02 paint_can {S}warehouse/wooden_pallet/pallet.vmdl pavement_sewer_element_a trench_cover" );
@@ -171,6 +171,51 @@ void Shop( (Vector3 o, Vector3 u, Vector3 n) f, float a0, float a1, float z0, fl
 	if ( m0 - .06f - da0 > .12f ) { Screen( f, da0, m0 - .06f, b, z0, tr, stall, 0, 1, st, stallMat, stallStyle ); Screen( f, m1 + .06f, da1, b, z0, tr, stall, 0, 1, st, stallMat, stallStyle ); } else { B( st ); OB( f, PLAIN, da0, m0 - .06f, b - .05f, b + .05f, z0, tr ); OB( f, PLAIN, m1 + .06f, da1, b - .05f, b + .05f, z0, tr ); }
 	glazedLeaves.Add( (st, At( f, m0 + .01f, b, z0 + .012f ), f.u, lw - .02f, tr - .04f - z0 - .025f, open) ); if ( leaves == 2 ) glazedLeaves.Add( (st, At( f, m1 - .01f, b, z0 + .012f ), f.u * -1, lw - .02f, tr - .04f - z0 - .025f, -open) );
 }
+// Fire escape for players 0.81 m wide: a walkway along the wall and a stair lane outside it, both 0.97 m clear or more. Every flight goes from the start end (s = 0) to the far end;
+// there you step into the walkway, go back and take the next one. The lane is open over the whole flight, so the head room is 2.1 m and more everywhere.
+// zs: levels of the platforms; ground: level of the street; dir 1: flights rise towards a1, -1 towards a0; roof: level of the roof behind a last platform on top of the roof wall (0 = none), t: thickness of that wall.
+const float ELAND = 1.1f, EMID = 1.16f, EOUT = 2.2f;
+void FireEscape( (Vector3 o, Vector3 u, Vector3 n) f, float a0, float a1, float[] zs, float ground, int dir, float roof = 0, float t = .45f )
+{
+	void OM( (Vector3 o, Vector3 u, Vector3 n) f, string m, string sides, float p0, float p1, float d0, float d1, float z0, float z1 )
+	{
+		foreach ( char c in sides ) switch ( c )
+		{
+			case 'F': FQ( f, m, V3( p0, d1, z0 ), V3( p1, d1, z0 ), V3( p1, d1, z1 ), V3( p0, d1, z1 ) ); break; case 'B': FQ( f, m, V3( p1, d0, z0 ), V3( p0, d0, z0 ), V3( p0, d0, z1 ), V3( p1, d0, z1 ) ); break;
+			case 'R': FQ( f, m, V3( p1, d1, z0 ), V3( p1, d0, z0 ), V3( p1, d0, z1 ), V3( p1, d1, z1 ) ); break; case 'L': FQ( f, m, V3( p0, d0, z0 ), V3( p0, d1, z0 ), V3( p0, d1, z1 ), V3( p0, d0, z1 ) ); break;
+			case 'T': FQ( f, m, V3( p0, d1, z1 ), V3( p1, d1, z1 ), V3( p1, d0, z1 ), V3( p0, d0, z1 ) ); break; case 'D': FQ( f, m, V3( p0, d0, z0 ), V3( p1, d0, z0 ), V3( p1, d1, z0 ), V3( p0, d1, z0 ) ); break;
+		}
+	}
+	B( "black" ); float len = a1 - a0, run = len - 2 * ELAND; float S( float s ) => dir > 0 ? a0 + s : a1 - s; Vector3 E( float s, float d, float z ) => At( f, S( s ), d, z );
+	void Box3( string sides, float s0, float s1, float d0, float d1, float z0, float z1 ) => OM( f, METAL, sides, MathF.Min( S( s0 ), S( s1 ) ), MathF.Max( S( s0 ), S( s1 ) ), d0, d1, z0, z1 );
+	void Grate( float s0, float s1, float d0, float d1, float z ) { int n = (int)MathF.Round( (d1 - d0) / .1f ); float p = (d1 - d0) / n; for ( int i = 0; i < n; i++ ) Box3( "TDFB", s0, s1, d0 + i * p + .012f, d0 + (i + 1) * p - .012f, z - .03f, z ); int c = Math.Max( 1, (int)MathF.Round( (s1 - s0) / 1.05f ) ); for ( int i = 0; i <= c; i++ ) { float s = s0 + .02f + (s1 - s0 - .04f) * i / c; Box3( "DLR", s - .02f, s + .02f, d0, d1, z - .09f, z - .03f ); } }
+	void Stair( float s0, float z0, float s1, float z1, int n )
+	{	// n risers; the last one is the platform itself
+		float g = (s1 - s0) / (n - 1), r = (z1 - z0) / n; for ( int i = 1; i < n; i++ ) Box3( "TDLR", s0 + (i - 1) * g - .015f, s0 + i * g + .015f, EMID + .025f, EOUT - .045f, z0 + i * r - .03f, z0 + i * r );
+		foreach ( float d in new[] { EMID + .018f, EOUT - .038f } )
+		{
+			var p = E( s0 - .02f, d, z0 + r * .55f ); var q = E( s1, d, z1 - r * .62f ); Bar( METAL, p, q, .014f, .2f ); var up = Vector3.Up * .95f; Bar( METAL, p + up, q + up, .035f, .035f ); Bar( METAL, p + up * .55f, q + up * .55f, .014f, .03f );
+			int posts = 5; for ( int i = 0; i <= posts; i++ ) { var c = Vector3.Lerp( p, q, i / (float)posts ); Bar( METAL, c, c + up, .025f, .025f ); }
+		}
+	}
+	var all = roof > 0 ? zs.Append( zs[^1] ).ToArray() : zs;
+	for ( int k = 0; k < zs.Length; k++ )
+	{
+		float z = zs[k]; bool last = k == zs.Length - 1, onWall = last && roof > 0;
+		Grate( 0, len, .03f, EMID, z ); Grate( 0, ELAND, EMID, EOUT - .02f, z ); Grate( len - ELAND, len, EMID, EOUT - .02f, z );
+		Box3( "FBTDLR", 0, len, EOUT - .03f, EOUT, z - .17f, z ); Box3( "FBTD", ELAND, len - ELAND, EMID - .02f, EMID, z - .17f, z ); Box3( "FBD", 0, len, .0f, .03f, z - .17f, z ); foreach ( float s in new[] { 0f, len - .03f } ) Box3( "LRTD", s, s + .03f, .03f, EOUT - .03f, z - .17f, z - .001f ); foreach ( float s in new[] { ELAND, len - ELAND - .03f } ) Box3( "LRD", s, s + .03f, EMID, EOUT - .03f, z - .17f, z - .031f );
+		foreach ( float s in new[] { .06f, len / 3, len * 2 / 3, len - .06f } ) { Bar( METAL, E( s, .02f, z - 1.15f ), E( s, s > 1 && s < len - 1 ? EMID - .03f : EOUT - .1f, z - .16f ), .05f, .05f ); Box3( "FTDLR", s - .05f, s + .05f, 0, .02f, z - 1.3f, z - 1f ); }
+		Rail( E( .02f, EOUT - .015f, z ), E( len - .02f, EOUT - .015f, z ), 1.05f, .16f, true ); foreach ( float s in new[] { .015f, len - .015f } ) Rail( E( s, .05f, z ), E( s, EOUT - .02f, z ), 1.05f, .16f, true );
+		Rail( E( ELAND + .02f, EMID - .01f, z ), E( len - ELAND, EMID - .01f, z ), 1.05f, .16f, true ); if ( last ) Rail( E( ELAND + .015f, EMID, z ), E( ELAND + .015f, EOUT - .03f, z ), 1.05f, .16f, true );
+		if ( k > 0 ) Stair( ELAND, zs[k - 1], len - ELAND, z, (int)MathF.Ceiling( (z - zs[k - 1]) / .242f ) );
+		if ( onWall )
+		{	// over the roof wall and down to the roof
+			float m = len / 2, w = .55f; foreach ( var (p, q) in new[] { (0f, m - w), (m + w, len) } ) Rail( E( p + .015f, .04f, z ), E( q - .015f, .04f, z ), 1.05f, .16f, true ); int n = (int)MathF.Ceiling( (z - roof) / .242f ); float r = (z - roof) / n, d0 = -t - .1f; Box3( "FBTDLR", m - w, m + w, d0, .03f, z - .035f, z );
+			for ( int i = 1; i < n; i++ ) Box3( "TDFB", m - w, m + w, d0 - i * .27f - .015f, d0 - (i - 1) * .27f + .015f, z - i * r - .03f, z - i * r ); foreach ( float s in new[] { m - w - .01f, m + w + .01f } ) { var p = E( s, d0, z - r * .5f ); var q = E( s, d0 - (n - 1) * .27f, roof + r * .4f ); Bar( METAL, p, q, .014f, .2f ); Bar( METAL, p + Vector3.Up * .95f, q + Vector3.Up * .95f, .035f, .035f ); foreach ( var c in new[] { p, q } ) Bar( METAL, c, c + Vector3.Up * .95f, .025f, .025f ); Rail( E( s, 0, z ), E( s, d0, z ), .98f, .2f ); }
+		}
+	}
+	int steps = (int)MathF.Ceiling( (zs[0] - ground) / .248f ); float foot = len - ELAND - (steps - 1) * .205f; Stair( foot, ground, len - ELAND, zs[0], steps ); Box3( "FTBLR", foot - .12f, foot + .2f, EMID, EOUT - .02f, ground - .1f, ground + .012f );
+}
 void Rail( Vector3 a, Vector3 b, float h = 1.05f, float gap = .13f, bool mid = false )
 {
 	Bar( METAL, a + Vector3.Up * h, b + Vector3.Up * h, .045f, .045f ); Bar( METAL, a + Vector3.Up * .1f, b + Vector3.Up * .1f, .03f, .012f ); if ( mid ) Bar( METAL, a + Vector3.Up * h * .55f, b + Vector3.Up * h * .55f, .035f, .012f );
@@ -198,7 +243,8 @@ void Holed( Action<float, float, float, float> q, float x0, float x1, float y0, 
 void Skirt( (Vector3 o, Vector3 u, Vector3 n) f, float a0, float a1, float z, string st = "white" ) { B( st ); OB( f, PLAIN, a0, a1, 0, .018f, z, z + .13f ); }
 void Troffer( float x, float y, float z, bool lamp, float radius = 6.5f, float power = 1.3f )
 {
-	B( "alu" ); var f = Fr( x, y, 0, -1 ); OB( f, PLAIN, -.62f, .62f, -.32f, .32f, z - .03f, z ); B( "emit" ); OB( f, EMIT, -.57f, .57f, -.27f, .27f, z - .034f, z - .028f ); if ( lamp ) { }
+	// ceiling lights by building: tubes in the workshop, louvres in the old offices, flush globes in the theatre, panels elsewhere
+	KitPut( bld == "W" ? "light_tube" : bld is "H" or "A" ? "light_louvre" : bld is "T" or "B" ? "light_flush" : "light_panel", V3( x, y, z ), 0, root, bld == "W" ? "grey" : null, 1, null, false );
 }
 void Downpipe( (Vector3 o, Vector3 u, Vector3 n) f, float a, float z0, float z1, string st = "pipe" )
 {
@@ -272,11 +318,11 @@ const float DH = 2.845f, HW = .711f;   // rough opening for the door kit
 	OB( Fr( -317.2f, -165.93f, -1, 0 ), PLAIN, -1.9f, 0, -.55f, 0, F, F + 1.0f );
 	B( "base" ); OB( ct, WOOD, -.04f, 6.34f, -.68f, .06f, F + 1.0f, F + 1.05f ); OB( Fr( -317.2f, -165.87f, -1, 0 ), WOOD, -1.75f, 0, -.6f, .04f, F + 1.0f, F + 1.05f );
 	B( "alu" ); foreach ( float a in new[] { 1.2f, 2.95f } ) OB( ct, METAL, a, a + .03f, -.55f, -.05f, F + 1.05f, F + 1.5f ); OB( ct, METAL, 1.2f, 2.98f, -.55f, -.05f, F + 1.05f, F + 1.075f ); OB( ct, METAL, 1.2f, 2.98f, -.55f, -.05f, F + 1.5f, F + 1.52f ); B( "glass" ); OB( ct, GLASS, 1.23f, 2.95f, -.06f, -.055f, F + 1.075f, F + 1.5f ); OB( ct, GLASS, 1.23f, 2.95f, -.5f, -.05f, F + 1.28f, F + 1.286f );
-	B( "tank" ); for ( int i = 0; i < 14; i++ ) { float a = 1.35f + (i % 7) * .23f, z = F + (i < 7 ? 1.075f : 1.288f); Lathe( WOODA, At( ct, a, -.28f, z ), 8, (.055f, 0), (.08f, .03f), (.075f, .06f), (.03f, .085f) ); }
+	foreach ( float z in new[] { 1.075f, 1.288f } ) KitPut( "pastry_tray", At( ct, 2.09f, -.29f, F + z ), 0, root, null, 1, null, false );
 	Put( S + "shop/cash_register/cash_register.vmdl", At( ct, 4.6f, -.32f, F + 1.05f ), 90, root );
 	var bar = Fr( -317.6f, ky, 0, -1 ); B( "green" ); OB( bar, PLAIN, 0, 6.6f, .025f, .5f, F, F + .88f ); B( "base" ); OB( bar, WOOD, 0, 6.6f, .025f, .54f, F + .88f, F + .93f ); for ( int i = 0; i < 2; i++ ) OB( bar, WOOD, .3f, 2.6f, .02f, .3f, F + 1.55f + i * .45f, F + 1.59f + i * .45f );
-	B( "white" ); for ( int i = 0; i < 26; i++ ) Lathe( PLAIN, At( bar, .42f + (i % 13) * .165f, .16f, F + (i < 13 ? 1.59f : 2.04f) ), 8, (.03f, 0), (.045f, .09f), (.04f, .092f) );
-	B( "alu" ); OB( bar, METAL, 3.0f, 3.95f, .06f, .48f, F + .97f, F + 1.36f ); OB( bar, METAL, 3.02f, 3.93f, .48f, .56f, F + .97f, F + 1.03f ); OB( bar, METAL, 3.05f, 3.9f, .1f, .44f, F + 1.36f, F + 1.42f ); B( "pipe" ); foreach ( float a in new[] { 3.25f, 3.7f } ) { Tube( METAL, At( bar, a, .53f, F + 1.17f ), At( bar, a, .53f, F + 1.26f ), .04f ); Tube( METAL, At( bar, a, .55f, F + 1.18f ), At( bar, a, .72f, F + 1.16f ), .012f ); }
+	foreach ( float z in new[] { 1.59f, 2.04f } ) KitPut( "cups_row", At( bar, 1.41f, .17f, F + z ), 0, root, z > 2 ? "navy" : null, 1, null, false );
+	KitPut( "machine_espresso", At( bar, 3.47f, .29f, F + .93f ), 0, root );
 	Put( "microwave", At( bar, 5.9f, .28f, F + .93f ), -90, root ); Put( "toaster", At( bar, 5.2f, .25f, F + .93f ), -90, root );
 	B( "menu" ); OB( bar, PLAIN, 2.9f, 6.5f, .02f, .06f, F + 1.75f, F + 2.95f ); B( "base" ); OB( bar, WOOD, 2.84f, 6.56f, .02f, .075f, F + 2.95f, F + 3.01f ); OB( bar, WOOD, 2.84f, 6.56f, .02f, .075f, F + 1.69f, F + 1.75f );
 	foreach ( var (s, a, z, h) in new[] { ("DRIP COFFEE  2.50     ESPRESSO  3.00", 4.7f, 2.72f, .1f), ("CAPPUCCINO  4.25     TEA  2.25", 4.7f, 2.48f, .1f), ("EGG & CHEESE ROLL  5.75", 4.7f, 2.24f, .1f), ("PIE OF THE DAY  4.50", 4.7f, 2.0f, .1f) } ) Text( s, At( bar, a, .068f, F + z ), bar.n, h, new Color( .93f, .9f, .82f ), "Georgia", 500 );
@@ -285,12 +331,12 @@ const float DH = 2.845f, HW = .711f;   // rough opening for the door kit
 		Put( "tablerounda", V3( x, y, F ), 0, root ); float t0 = 20 + 37 * tb++; int n = tb % 2 == 0 ? 3 : 2; for ( int i = 0; i < n; i++ ) { float t = t0 + 360f / n * i; var q = Rotation.FromYaw( t ).Forward; Put( S + "home/bentwood_chair/bentwood_chair.vmdl", V3( x, y, F ) + q * .68f, t + 180 + (i * 17 % 25) - 10, root ); }
 		B( "white" ); Lathe( PLAIN, V3( x + .12f, y - .1f, F + .787f ), 10, (.07f, 0), (.075f, .012f) ); Lathe( PLAIN, V3( x + .12f, y - .1f, F + .799f ), 10, (.025f, 0), (.04f, .07f) );
 	}
-	Put( S + "home/upholstered_sofa/upholstered_sofa.vmdl", V3( -309.15f, -170.3f, F ), 180, root ); Put( "coffeetablea", V3( -310.4f, -170.3f, F ), 0, root ); Put( S + "home/upholstered_armchair/upholstered_armchair.vmdl", V3( -311.6f, -169.6f, F ), -20, root );
+	Put( S + "home/upholstered_sofa/upholstered_sofa.vmdl", V3( -309.15f, -170.3f, F ), 180, root ); Put( "coffeetablea", V3( -310.4f, -170.3f, F ), 0, root ); Put( S + "home/upholstered_armchair/upholstered_armchair.vmdl", V3( -311.6f, -169.6f, F - .039f ), -20, root );
 	Put( S + "home/picture_frame_01/picture_frame_01.vmdl", V3( px - .1f, -171.2f, F + 1.9f ), 180, root ); Put( S + "home/picture_frame_02/picture_frame_02.vmdl", V3( px - .1f, -169.9f, F + 1.8f ), 180, root ); Put( S + "home/picture_frame_01/picture_frame_01.vmdl", V3( px - .1f, -174.1f, F + 1.9f ), 180, root );
 	Put( S + "home/umbrella_stand/umbrella_stand.vmdl", V3( -316.4f, -175.6f, F ), 0, root ); Put( S + "home/radiator/radiator.vmdl", V3( px - .13f, -172.7f, F ), 180, root );
 	foreach ( var (x, y, l) in new[] { (-316f, -166.9f, true), (-314.1f, -166.9f, false), (-312.2f, -166.9f, true), (-317.4f, -170.6f, true), (-314.2f, -172.6f, false), (-311.2f, -172.6f, true), (-315.4f, -174.6f, true) } )
 	{
-		float zp = F + 2.55f; Put( "pendant_light", V3( x, y, zp ), 0, root, 1.25f, null, false ); B( "cord" ); Tube( METAL, V3( x, y, zp ), V3( x, y, C ), .006f, -1, 6, false ); Lathe( METAL, V3( x, y, C - .03f ), 10, (.05f, 0), (.06f, .03f) ); B( "emit" ); Lathe( EMIT, V3( x, y, zp - .33f ), 8, (.02f, 0), (.05f, .04f), (.03f, .09f) ); if ( l ) { }
+		HangAny( "light_globe light_globe:black", V3( x, y, C ), 1.6f, root );
 	}
 	// kitchen and washroom
 	Put( S + "kitchen/kitchen_work_counter_04/kitchen_work_counter_04.vmdl", V3( -314.2f, -160.6f, F + .02f ), 0, root, .8f ); Put( S + "kitchen/kitchen_shelving/kitchen_shelving_01.vmdl", V3( -319.2f, -161.6f, F ), 0, root ); Put( "fridge", V3( -309.05f, -160.4f, F ), 180, root ); Put( "chestfreezer", V3( -309.1f, -158.4f, F ), 180, root ); Put( "old_cooker", V3( -314.4f, ky + .62f, F ), 90, root ); Put( "old_cooker", V3( -313.6f, ky + .62f, F ), 90, root );
@@ -302,20 +348,7 @@ const float DH = 2.845f, HW = .711f;   // rough opening for the door kit
 	Skirt( Fr( px, sy, 0, -1 ), 0, 3.85f, F ); Skirt( Fr( xi1, yi0, -1, 0 ), sy - yi1, 0, F ); Skirt( Fr( px + .1f, yi0, 1, 0 ), 0, sy - yi0, F ); Troffer( -305.4f, -171.5f, C, true ); Troffer( -305.4f, -166f, C, true ); Troffer( -305.4f, -159f, C, true, 5, 1 );
 	Put( "step_ladder_02", V3( -307.4f, -162.6f, F ), 60, root ); Put( "paint_can", V3( -306.7f, -161.7f, F ), 10, root ); Put( "consumerunit", V3( px + .1f, -158.4f, F + 1.8f ), 0, root );
 	// rear: fire escape, pipes, plant
-	B( "black" ); float fx0 = 5.3f, fx1 = 9.7f;
-	for ( int k = 0; k < 3; k++ )
-	{
-		float z = L2 + k * H + .55f; OB( north, METAL, fx0, fx1, .02f, .08f, z - .16f, z ); OB( north, METAL, fx0, fx1, 1.19f, 1.25f, z - .16f, z );
-		bool hole = k > 0; for ( float d = .1f; d < 1.18f; d += .055f ) OB( north, METAL, hole && d > .5f ? fx0 + 3.1f : fx0, fx1, d, d + .008f, z - .035f, z ); for ( float a = fx0; a < fx1 + .01f; a += 1.1f ) { OB( north, METAL, a - .025f, a + .025f, .02f, 1.25f, z - .1f, z - .04f ); Bar( METAL, At( north, a, .02f, z - .95f ), At( north, a, 1.2f, z - .1f ), .035f, .035f ); }
-		Rail( At( north, fx0, 1.22f, z ), At( north, fx1, 1.22f, z ), 1.05f, .14f, true ); Rail( At( north, fx0, .05f, z ), At( north, fx0, 1.22f, z ), 1.05f, .14f, true ); Rail( At( north, fx1, .05f, z ), At( north, fx1, 1.22f, z ), 1.05f, .14f, true );
-		if ( k < 2 )
-		{	// open-tread stair up to the next platform
-			var a = At( north, fx1 - 1.1f, .85f, z ); var b = At( north, fx0 + .2f, .85f, z + H ); a = At( north, fx0 + .15f, .85f, z ); b = At( north, fx0 + 3.05f, .85f, z + H ); foreach ( float d in new[] { -.3f, .3f } ) { Bar( METAL, a + north.n * d, b + north.n * d, .012f, .17f ); Bar( METAL, a + north.n * d + Vector3.Up * .9f, b + north.n * d + Vector3.Up * .9f, .03f, .03f ); for ( int i = 0; i <= 4; i++ ) { var p = Vector3.Lerp( a, b, i / 4f ) + north.n * d; Bar( METAL, p, p + Vector3.Up * .9f, .02f, .02f ); } }
-			for ( int i = 1; i < 16; i++ ) { var p = Vector3.Lerp( a, b, i / 16f ); var q = (V3( p.x, p.y, 0 ), north.u, north.n); OB( q, METAL, -.1f, .1f, -.29f, .29f, p.z - .02f, p.z ); }
-		}
-	}
-	foreach ( float s in new[] { -.21f, .21f } ) { Bar( METAL, At( north, fx1 - .55f + s, 1.3f, 45.65f ), At( north, fx1 - .55f + s, 1.3f, L2 + 1.6f ), .035f, .012f ); Bar( METAL, At( north, fx1 - .55f + s, .1f, L2 + 2 * H + .55f ), At( north, fx1 - .55f + s, .1f, P + .9f ), .035f, .012f ); }
-	for ( float z = 45.75f; z < L2 + 1.5f; z += .3f ) OB( north, METAL, fx1 - .76f, fx1 - .34f, 1.29f, 1.31f, z, z + .02f ); for ( float z = L2 + 2 * H + .85f; z < P + .8f; z += .3f ) OB( north, METAL, fx1 - .76f, fx1 - .34f, .09f, .11f, z, z + .02f );
+	FireEscape( north, 4.25f, 10.15f, new[] { L2 + .55f, L2 + H + .55f, L2 + 2 * H + .55f, P + .17f }, 43.035f, 1, R, T );   // between the two back doors, up to the roof
 	Downpipe( north, .7f, 43.1f, 57.1f ); Downpipe( north, 17.4f, 43.1f, 57.1f ); Downpipe( west, .35f, 43.1f, 56.4f, "darkpipe" );
 	for ( int i = 0; i < 4; i++ ) { Put( "electricalmeter", At( north, 5.0f + i * .32f, .02f, 44.75f ), 90, root, 1.15f ); B( "pipe" ); Tube( METAL, At( north, 5.0f + i * .32f, .05f, 44.9f ), At( north, 5.0f + i * .32f, .05f, 45.4f ), .016f, -1, 6 ); }
 	OB( north, METAL, 4.85f, 6.2f, 0, .1f, 45.4f, 45.52f ); Tube( METAL, At( north, 6.05f, .05f, 45.52f ), At( north, 6.05f, .05f, 47.6f ), .028f, -1, 8 ); Tube( METAL, At( north, 6.05f, .05f, 43.05f ), At( north, 6.05f, .05f, 45.4f ), .028f, -1, 8 ); Put( "junction_box_a", At( north, 8.2f, 0, 45.2f ), 0, root, 1, Rotation.LookAt( Vector3.Up, north.n ) );
@@ -325,7 +358,7 @@ const float DH = 2.845f, HW = .711f;   // rough opening for the door kit
 	var bh = new[] { (Fr( -309f, -164.6f, 0, -1 ), 3.4f), (Fr( -305.6f, -164.6f, 1, 0 ), 3.6f), (Fr( -305.6f, -161f, 0, 1 ), 3.4f), (Fr( -309f, -161f, -1, 0 ), 3.6f) }; int bi = 0;
 	foreach ( var (f, l) in bh ) Wall( f, l, R, R + 2.95f, .2f, BRICK_OLD, null, "soot", "soot", bi++ == 0 ? new[] { (1.7f - HW, 1.7f + HW, R + .02f, R + .02f + DH) } : Array.Empty<(float, float, float, float)>() ); DoorAt( -307.3f, -164.45f, R + .02f, 90, S + "doors/door_metal_b/door_metal_b.vmdl", S + "doors/doorframes/doorframe_metal_single.vmdl", 0 );
 	B( "base" ); Top( BITUMEN, -309.1f, -305.5f, -164.7f, -160.9f, R + 2.98f ); Coping( new Vector2[] { new( -309f, -164.6f ), new( -305.6f, -164.6f ), new( -305.6f, -161f ), new( -309f, -161f ) }, R + 2.9f, "pipe", METAL, .2f, .08f, true );
-	Put( "aircon_unit_large_64x64_a", V3( -314.5f, -162.5f, R ), 0, root ); Put( "aircon", V3( -311.4f, -160.2f, R + .2f ), 180, root ); foreach ( var (id, x, y) in new[] { (1, -316.8f, -167.5f), (2, -310.6f, -170f), (4, -305f, -170.5f), (5, -317.6f, -159f), (3, -312.8f, -172.5f) } ) Put( S + $"industrial/roof_vents/roof_vent_{id}.vmdl", V3( x, y, R ), 0, root ); Put( "satellite_dish2", V3( -303.2f, -162f, R + 1 ), 200, root );
+	Put( "aircon_unit_large_64x64_a", V3( -314.5f, -162.5f, R ), 0, root ); Put( "aircon", V3( -311.4f, -160.2f, R + .2f ), 180, root ); foreach ( var (id, x, y) in new[] { (1, -316.8f, -167.5f), (2, -310.6f, -170f), (4, -305f, -170.5f), (5, -317.6f, -159f), (3, -312.8f, -172.5f) } ) Put( S + $"industrial/roof_vents/roof_vent_{id}.vmdl", V3( x, y, R ), 0, root ); KitPut( "satellite_dish", V3( -303.2f, -162f, R ), 200, root );
 	B( "conc" ); foreach ( var y in new[] { -160.35f, -160.05f } ) OB( Fr( -311.8f, y, 0, -1 ), TRIM, 0, .8f, -.05f, .05f, R, R + .2f );
 }
 cancellationToken.ThrowIfCancellationRequested();
@@ -363,11 +396,11 @@ cancellationToken.ThrowIfCancellationRequested();
 	Text( "MERIDIAN TRUST", At( south, 5, .235f, 46.93f ), south.n, .15f, new Color( .16f, .13f, .1f ), "Georgia" ); Text( "1924", At( south, 5, .115f, P + .1f ), south.n, .32f, new Color( .3f, .26f, .2f ), "Georgia" );
 	foreach ( var (a0, a1) in new[] { (.95f, 3.35f), (6.65f, 9.05f) } ) { Win( south, a0, a1, F + .7f, 46.55f, "bronze", GLASS, 2, false, .22f ); B( "lime" ); OB( south, PLASTER, a0 - .08f, a1 + .08f, -.22f, .1f, F + .58f, F + .7f ); B( "bronze" ); OB( south, PLAIN, a0, a1, -.32f, -.2f, F + 2.45f, F + 2.52f ); }
 	B( "bronze" ); OB( south, PLAIN, 4.22f, 5.78f, -.32f, -.2f, F + 2.76f, F + 2.86f ); B( "glass" ); OB( south, GLASS, 4.22f, 5.78f, -.27f, -.264f, F + 2.86f, 46.55f );
-	foreach ( int s in new[] { -1, 1 } ) { var g = Put( S + "home/door_03/door_03.vmdl", At( south, 5 + s * .765f, -.26f, F + .01f ), 0, doors, 1, Rotation.FromYaw( s > 0 ? -90 : 90 ) ); B( "darkpipe" ); Lathe( METAL, At( south, 5 + s * 1.03f, .36f, 45.6f ), 10, (.02f, 0), (.09f, .06f), (.11f, .42f), (.13f, .45f), (.03f, .58f) ); OB( south, METAL, 5 + s * 1.03f - .03f, 5 + s * 1.03f + .03f, .2f, .3f, 45.75f, 45.85f ); }
+	foreach ( int s in new[] { -1, 1 } ) { var g = Put( S + "home/door_03/door_03.vmdl", At( south, 5 + s * .765f, -.26f, F + .01f ), 0, doors, 1, Rotation.FromYaw( s > 0 ? -90 : 90 ) ); KitPut( "light_wall_lantern", At( south, 5 + s * 1.03f, .2f, 46.05f ), 0, root, "bronze", 1.25f, null, false ); }
 	// lobby behind the glass, so no window looks into a void
 	const float yb = y0 + 3.4f; B( "base" ); Top( WHITETILE, x0 + .1f, x1 - .1f, y0 + .02f, yb, F ); B( "white" ); Under( PLASTER, x0 + .1f, x1 - .1f, y0 + .1f, yb, 46.9f ); B( "wall" ); FQ( Fr( x0, yb, 0, -1 ), PANEL, V3( .1f, 0, F ), V3( 9.9f, 0, F ), V3( 9.9f, 0, F + 3.75f ), V3( .1f, 0, F + 3.75f ) );
 	FQ( Fr( x0 + T, y0, 1, 0 ), PLASTER, V3( 0, 0, F ), V3( 3.4f, 0, F ), V3( 3.4f, 0, 46.9f ), V3( 0, 0, 46.9f ) ); FQ( Fr( x1 - T, yb, -1, 0 ), PLASTER, V3( 0, 0, F ), V3( 3.4f, 0, F ), V3( 3.4f, 0, 46.9f ), V3( 0, 0, 46.9f ) );
-	Put( S + "home/upholstered_armchair/upholstered_armchair.vmdl", V3( -300.4f, -173.2f, F ), -60, root ); Put( S + "home/upholstered_armchair/upholstered_armchair.vmdl", V3( -293.6f, -173.2f, F ), -120, root ); Troffer( -299.6f, -173.8f, 46.9f, false ); Troffer( -294.4f, -173.8f, 46.9f, false ); { }
+	Put( S + "home/upholstered_armchair/upholstered_armchair.vmdl", V3( -300.4f, -173.2f, F - .039f ), -60, root ); Put( S + "home/upholstered_armchair/upholstered_armchair.vmdl", V3( -293.6f, -173.2f, F - .039f ), -120, root ); Troffer( -299.6f, -173.8f, 46.9f, false ); Troffer( -294.4f, -173.8f, 46.9f, false ); { }
 	// party wall sign, rear and roof
 	Text( "IRONVALE DRY GOODS", At( east, 9.4f, .02f, 59.8f ), east.n, .95f, new Color( .88f, .84f, .74f, .62f ), "Georgia" ); Text( "HARDWARE  ·  LINENS  ·  BOOTS", At( east, 9.4f, .02f, 58.3f ), east.n, .45f, new Color( .88f, .84f, .74f, .5f ), "Georgia" );
 	foreach ( var (a0, a1, z, zt) in nops ) { Win( north, a0, a1, z, zt, "bronze", DARKGLASS ); SillLintel( north, a0, a1, z, zt, "greystone", TRIM, .2f ); }
@@ -409,7 +442,7 @@ cancellationToken.ThrowIfCancellationRequested();
 	// shopfront, canopy
 	B( "conc" ); OB( south, TRIM, 3.9f, 11.8f, 0, .06f, F - .4f, F + .1f ); OB( south, TRIM, 14.4f, 22f, 0, .06f, F - .4f, F + .1f ); Shop( south, 4.6f, 21.4f, F, 46.2f, 11.8f, 14.4f, 1.3f, .35f, "alu", STONE, "greystone", 46.75f, 100 ); Shop( south, .85f, 3.05f, F, 46.2f, .85f, 3.05f, 0, 0, "alu", STONE, "greystone", 46.75f, 100 );
 	B( "conc" ); OB( south, TRIM, 4.3f, 21.9f, 0, 1.55f, 46.5f, 46.66f ); B( "alu" ); OB( south, METAL, 4.28f, 21.92f, 1.55f, 1.6f, 46.44f, 46.72f ); OB( south, METAL, 4.26f, 4.3f, 0, 1.6f, 46.44f, 46.72f ); OB( south, METAL, 21.9f, 21.94f, 0, 1.6f, 46.44f, 46.72f );
-	OB( south, PLASTER, 4.6f, 21.4f, -.3f, 0, 46.2f, 46.21f ); B( "darkpipe" ); foreach ( float a in new[] { 5.2f, 10.6f, 15.6f, 21f } ) { Tube( METAL, At( south, a, 0, 47.75f ), At( south, a, 1.35f, 46.68f ), .014f, -1, 6 ); Lathe( METAL, At( south, a, 1.35f, 46.66f ), 8, (.04f, 0), (.03f, .05f) ); } B( "emit" ); for ( float a = 6; a < 21; a += 2.35f ) OB( south, EMIT, a - .09f, a + .09f, .7f, .88f, 46.492f, 46.499f );
+	OB( south, PLASTER, 4.6f, 21.4f, -.3f, 0, 46.2f, 46.21f ); B( "darkpipe" ); foreach ( float a in new[] { 5.2f, 10.6f, 15.6f, 21f } ) { Tube( METAL, At( south, a, 0, 47.75f ), At( south, a, 1.35f, 46.68f ), .014f, -1, 6 ); Lathe( METAL, At( south, a, 1.35f, 46.66f ), 8, (.04f, 0), (.03f, .05f) ); } for ( float a = 6; a < 21; a += 2.35f ) KitPut( "light_downlight", At( south, a, .79f, 46.5f ), 0, root, null, 1.4f, null, false );
 	{ } { }
 	Board( south, 7.3f, -.11f, F + 1.7f, 1.5f, 1.0f, "white", new Color( .62f, .05f, .03f ), ("FOR LEASE", .24f, .17f), ("UNIT 1 - RETAIL OR SHOP", -.05f, .07f), ("340 SQ M  REAR LOADING", -.25f, .07f) ); Text( "214 FOUNDRY", At( south, 1.95f, .13f, 46.75f ), south.n, .19f, new Color( .12f, .12f, .12f ), "Poppins" );
 	// floors with the stair well left open
@@ -433,7 +466,7 @@ cancellationToken.ThrowIfCancellationRequested();
 		{ } Troffer( -290, -171.2f, z == F ? L2 - .48f : z + 2.82f, false );
 	}
 	{ } { }
-	Put( S + "industrial/fire_extinguisher/fire_extinguisher.vmdl", V3( cx - .22f, -170.2f, F + .8f ), 180, root ); Text( "2", V3( cx - .115f, -170.6f, L2 + 1.9f ), new Vector3( -1, 0, 0 ), .45f, new Color( .15f, .2f, .18f ) ); Text( "3", V3( cx - .115f, -170.6f, L3 + 1.9f ), new Vector3( -1, 0, 0 ), .45f, new Color( .15f, .2f, .18f ) );
+	Put( S + "industrial/fire_extinguisher/fire_extinguisher.vmdl", V3( cx - .22f, -170.2f, F + .8f ), 0, root ); Text( "2", V3( cx - .115f, -170.6f, L2 + 1.9f ), new Vector3( -1, 0, 0 ), .45f, new Color( .15f, .2f, .18f ) ); Text( "3", V3( cx - .115f, -170.6f, L3 + 1.9f ), new Vector3( -1, 0, 0 ), .45f, new Color( .15f, .2f, .18f ) );
 	// ground floor unit: sales floor, back room with washroom, loading door
 	var bk = Fr( cx + .1f, -162.5f, 0, -1 ); Wall( bk, xi1 - cx - .05f, F - .05f, L2 - .02f, .2f, SMOOTH, SMOOTH, "cwall", "cwall", (9.2f - HW, 9.2f + HW, F, F + DH) ); DoorAt( cx + .1f + 9.2f, -162.4f, F, 90, "wooden_door_01d", S + "doors/doorframes/doorframe_single.vmdl", 95 );
 	Skirt( bk, 0, 8.45f, F, "black" ); Skirt( bk, 9.95f, xi1 - cx - .1f, F, "black" ); Skirt( Fr( xi1, yi0, -1, 0 ), -11.2f, 0, F, "black" ); Skirt( Fr( cx + .1f, yi0, 1, 0 ), 0, 11.2f, F, "black" );
@@ -453,8 +486,8 @@ cancellationToken.ThrowIfCancellationRequested();
 	// rear: loading door, meters, plant
 	B( "alu" ); foreach ( float a in new[] { 2.88f, 6f } ) OB( north, METAL, a, a + .12f, -.02f, .06f, F - .1f, F + 3.1f ); OB( north, METAL, 2.88f, 6.12f, -.02f, .06f, F + 3f, F + 3.12f ); OB( north, METAL, 2.85f, 6.15f, -.75f, -.3f, F + 3f, F + 3.5f );
 	for ( float z = F + 2.8f; z < F + 2.99f; z += .1f ) { FQ( north, METAL, V3( 3, -.16f, z ), V3( 6, -.16f, z ), V3( 6, -.12f, z + .05f ), V3( 3, -.12f, z + .05f ) ); FQ( north, METAL, V3( 3, -.12f, z + .05f ), V3( 6, -.12f, z + .05f ), V3( 6, -.16f, z + .1f ), V3( 3, -.16f, z + .1f ) ); FQ( north, METAL, V3( 6, -.17f, z ), V3( 3, -.17f, z ), V3( 3, -.17f, z + .1f ), V3( 6, -.17f, z + .1f ) ); } OB( north, METAL, 3, 6, -.19f, -.11f, F + 2.72f, F + 2.8f );
-	B( "yellow" ); foreach ( float a in new[] { 2.5f, 6.5f } ) Tube( METAL, At( north, a, .45f, F - .1f ), At( north, a, .45f, F + 1.05f ), .08f, -1, 14 ); B( "conc" ); OB( north, CONCR, 2.4f, 6.6f, 0, 1f, F - .4f, F - .001f );
-	DoorAt( x1 - 12.6f, y1 - T / 2, F, 90, "metaldoor04a", S + "doors/doorframes/doorframe_metal_single.vmdl", 0, new Color( .4f, .42f, .45f ) ); Text( "UNIT 1  DELIVERIES", At( north, 4.5f, .07f, F + 3.3f ), north.n, .13f, new Color( .12f, .12f, .12f ), "Poppins" );
+	foreach ( float a in new[] { 2.5f, 6.5f } ) KitPut( "bollard_steel", At( north, a, .45f, F ), 0, root, "butter" ); B( "conc" ); OB( north, CONCR, 2.4f, 6.6f, 0, 1f, F - .4f, F - .001f );
+	DoorAt( x1 - 12.6f, y1 - T / 2, F, 90, "metaldoor04a", S + "doors/doorframes/doorframe_metal_single.vmdl", 0, new Color( .4f, .42f, .45f ) ); Text( "UNIT 1  DELIVERIES", At( north, 4.5f, .012f, F + 3.3f ), north.n, .13f, new Color( .12f, .12f, .12f ), "Poppins" );
 	Put( S + "industrial/aircon_unit_wall/aircon_unit_large_wall.vmdl", At( north, 9.2f, -.02f, F + 1.2f ), 0, root ); Put( S + "street/security_light/security_light.vmdl", At( north, 7.4f, 0, 46.7f ), 0, root ); { } Downpipe( north, .35f, 43.05f, 53.3f ); Downpipe( north, 16.4f, 43.05f, 53.3f ); Downpipe( east, 19.6f, 43.05f, 53.3f );
 	for ( int i = 0; i < 3; i++ ) { Put( "electricalmeter", At( north, 17.6f + i * .32f, .02f, 44.7f ), 90, root, 1.15f ); B( "pipe" ); Tube( METAL, At( north, 17.6f + i * .32f, .05f, 44.85f ), At( north, 17.6f + i * .32f, .05f, 47f ), .016f, -1, 6 ); } Put( "electricalindustrialpanel1", At( north, 18.9f, 0, 44.6f ), 90, root ); B( "pipe" ); Tube( METAL, At( north, 19f, .06f, 44.95f ), At( north, 19f, .06f, 49.9f ), .03f, -1, 8 ); Tube( METAL, At( north, 19f, .06f, 47f ), At( north, 14f, .06f, 47f ), .02f, -1, 8 );
 	// roof: stair penthouse and plant
@@ -528,7 +561,7 @@ void Poster( (Vector3 o, Vector3 u, Vector3 n) f, float a, float z, string st, C
 	Shop( east, 6.6f, 16.6f, F, 46.6f, 10.25f, 12.95f, 1.5f, .5f, "bronze", STONE, "greystone", 47.1f, 100 );
 	// marquee with letterboards, neon lines and a lamp-studded soffit
 	B( "cream" ); OB( east, PLASTER, 5.2f, 18f, 0, 3.3f, 47.2f, 48.2f ); B( "bronze" ); OB( east, METAL, 5.12f, 18.08f, 0, 3.38f, 47.1f, 47.22f ); OB( east, METAL, 5.12f, 18.08f, 0, 3.38f, 48.18f, 48.3f ); B( "white" ); OB( east, PLAIN, 5.7f, 17.5f, 3.3f, 3.33f, 47.32f, 48.08f ); B( "red" ); OB( east, EMIT, 5.1f, 18.1f, 3.38f, 3.41f, 48.21f, 48.27f ); OB( east, EMIT, 5.1f, 18.1f, 3.38f, 3.41f, 47.13f, 47.19f );
-	B( "emit" ); for ( int i = 0; i < 11; i++ ) for ( int j = 0; j < 3; j++ ) OB( east, EMIT, 5.9f + i * 1.13f, 6.02f + i * 1.13f, .5f + j * 1.15f, .62f + j * 1.15f, 47.06f, 47.1f );
+	for ( int i = 0; i < 11; i++ ) for ( int j = 0; j < 3; j++ ) KitPut( "light_downlight", At( east, 5.96f + i * 1.13f, .56f + j * 1.15f, 47.1f ), 0, root, "brass", 1.2f, null, false );
 	Text( "HALL AND STAGE FOR RENT", At( east, 11.6f, 3.342f, 47.87f ), east.n, .24f, new Color( .08f, .07f, .06f ), "Poppins" ); Text( "ENQUIRE WITHIN - ALL TRADES WELCOME", At( east, 11.6f, 3.342f, 47.5f ), east.n, .17f, new Color( .55f, .06f, .04f ), "Poppins" );
 	foreach ( int s in new[] { -1, 1 } ) { float a = s < 0 ? 5.2f : 18f; B( "white" ); OB( east, PLAIN, MathF.Min( a, a + s * .03f ), MathF.Max( a, a + s * .03f ), .5f, 2.9f, 47.32f, 48.08f ); Text( "DELMAR", At( east, a + s * .042f, 1.7f, 47.7f ), east.u * s, .36f, new Color( .55f, .06f, .04f ), "Georgia" ); }
 	// vertical blade sign
@@ -538,7 +571,7 @@ void Poster( (Vector3 o, Vector3 u, Vector3 n) f, float a, float z, string st, C
 	// Foundry Street flank: pilasters, blind panels, painted sign, stage door
 	B( "base" ); foreach ( float a in new[] { .35f, 5.1f, 9.9f, 16.2f, 20.8f, 25.45f } ) OB( south, BRICK_B, a - .35f, a + .35f, 0, .16f, F - .5f, R - .5f ); B( "greystone" ); OB( south, TRIM, 0, LS, 0, .22f, R - .5f, R - .3f ); OB( south, TRIM, 0, LS, 0, .3f, R - .3f, R - .18f ); foreach ( var (a0, a1) in new[] { (0f, 12.5f), (14.1f, LS) } ) OB( south, STONE, a0, a1, 0, .2f, F - .5f, F + .55f );
 	foreach ( var (a0, a1) in new[] { (.95f, 4.5f), (5.7f, 9.3f), (16.8f, 20.2f), (21.4f, 24.9f) } ) { SillLintel( south, a0 + .4f, a1 - .4f, 44.4f, 47.4f, "greystone", TRIM, .3f, .12f, true ); B( "soot" ); OB( south, BRICK_OLD, a0 + .4f, a1 - .4f, 0, .015f, 44.4f, 47.4f ); }
-	Poster( south, 18.5f, 45.7f, "oxide", new Color( .95f, .88f, .7f ), ("DELMAR", .5f, .16f), ("STAGE", .1f, .2f), ("PICTURES", -.25f, .13f), ("SINCE 1931", -.6f, .07f) ); Poster( south, 23.15f, 45.7f, "cream", new Color( .1f, .16f, .2f ), ("TOWN", .45f, .2f), ("MEETING", .1f, .15f), ("ALL WELCOME", -.4f, .08f) ); Text( "DELMAR", At( south, 13.05f, .03f, 50.9f ), south.n, .92f, new Color( .92f, .88f, .76f, .8f ), "Georgia" ); Text( "PICTURES  ·  STAGE  ·  DANCE", At( south, 13.05f, .03f, 49.7f ), south.n, .22f, new Color( .92f, .88f, .76f, .7f ), "Georgia" );
+	Poster( south, 18.5f, 45.7f, "oxide", new Color( .95f, .88f, .7f ), ("DELMAR", .5f, .16f), ("STAGE", .1f, .2f), ("PICTURES", -.25f, .13f), ("SINCE 1931", -.6f, .07f) ); Poster( south, 23.15f, 45.7f, "cream", new Color( .1f, .16f, .2f ), ("TOWN", .45f, .2f), ("MEETING", .1f, .15f), ("ALL WELCOME", -.4f, .08f) ); Text( "DELMAR", At( south, 13.05f, .03f, 50.9f ), south.n, .73f, new Color( .92f, .88f, .76f, .8f ), "Georgia" ); Text( "PICTURES  ·  STAGE  ·  DANCE", At( south, 13.05f, .03f, 49.7f ), south.n, .22f, new Color( .92f, .88f, .76f, .7f ), "Georgia" );
 	DoorAt( x0 + 13.3f, y0 + T / 2, F, 90, METALDOOR, MFRAME, 0, new Color( .4f, .12f, .1f ) ); DoorAt( x0 + T / 2, y1 - 8f, F, 0, METALDOOR, MFRAME, 0, new Color( .35f, .36f, .36f ) ); Roller( west, 16.5f, 20.5f, F, 3.8f, .5f ); Ramp( west, 16.4f, 20.6f, 43.02f, F, 1.1f ); Text( "STAGE LOADING", At( west, 18.5f, .02f, F + 4.3f ), west.n, .22f, new Color( .85f, .82f, .74f ) ); Put( S + "street/security_light/security_light.vmdl", At( west, 14.8f, 0, 47.2f ), 90, root ); Downpipe( west, 1f, 43.1f, 53 ); Downpipe( west, 22.4f, 43.1f, 53 ); Downpipe( north, 24.9f, 43.1f, 53 );
 	// a pad between the curved pavement and the straight wall
 	B( "walk" ); Top( WALK, x0 - .1f, x1, y0 - 1.75f, y0 + .02f, 43.143f );
@@ -567,8 +600,8 @@ cancellationToken.ThrowIfCancellationRequested();
 {
 	bld = "W"; const float x0 = -259.9f, x1 = -237.5f, y0 = -147.5f, y1 = -126f, F = 43.18f, C = 48.6f, R = 49.1f, P = 50f, T = .3f; var east = Fr( x1, y0, 1, 0 ); var west = Fr( x0, y1, -1, 0 ); var south = Fr( x0, y0, 0, -1 ); var north = Fr( x1, y1, 0, 1 ); float L = y1 - y0, LX = x1 - x0; var bays = new[] { 5.9f, 11.2f, 16.5f };
 	Wall( east, L, 42.4f, P, T, WALLTILE, SMOOTH, "white", "cwall", bays.Select( a => (a, a + 4.2f, F, F + 4) ).Append( (.7f, 4.7f, F, F + 3f) ).ToArray() ); Wall( west, L, 42.4f, P, T, BRICK_OLD, SMOOTH, "soot", "cwall", (19.7f - HW, 19.7f + HW, F, F + DH) ); Wall( south, LX, 42.4f, P, T, BRICK_OLD, SMOOTH, "soot", "cwall" ); Wall( north, LX, 42.4f, P, T, BRICK_OLD, SMOOTH, "soot", "cwall" );
-	Coping( new Vector2[] { new( x0, y0 ), new( x1, y0 ), new( x1, y1 ), new( x0, y1 ) }, P, "alu", METAL, T, .06f, true ); foreach ( float a in bays ) { Roller( east, a, a + 4.2f, F, 4, .55f, "green" ); B( "yellow" ); }
-	foreach ( float a in new[] { 5.45f, 10.65f, 15.95f, 21.15f } ) Tube( METAL, At( east, a, .32f, F - .1f ), At( east, a, .32f, F + .95f ), .08f, -1, 12 ); for ( int i = 0; i < 3; i++ ) Text( (i + 1).ToString(), At( east, bays[i] + 2.1f, .02f, 47.62f ), east.n, .3f, new Color( .06f, .13f, .1f ) );
+	Coping( new Vector2[] { new( x0, y0 ), new( x1, y0 ), new( x1, y1 ), new( x0, y1 ) }, P, "alu", METAL, T, .06f, true ); foreach ( float a in bays ) { Roller( east, a, a + 4.2f, F, 4, .55f, "green" ); }
+	foreach ( float a in new[] { 5.45f, 10.65f, 15.95f, 21.15f } ) KitPut( "bollard_steel", At( east, a, .32f, F - .03f ), 0, root, "butter" ); for ( int i = 0; i < 3; i++ ) Text( (i + 1).ToString(), At( east, bays[i] + 2.1f, .02f, 47.62f ), east.n, .3f, new Color( .06f, .13f, .1f ) );
 	Shop( east, .7f, 4.7f, F, F + 3, 3.3f, 4.62f, 0, .7f, "green", WALLTILE, "white", 46.3f, 100 );
 	B( "green" ); OB( east, PLAIN, 0, L, 0, .05f, 47.95f, 48.12f ); OB( east, PLAIN, 0, L, 0, .05f, 48.2f, 48.26f ); OB( east, PLAIN, 0, L, 0, .05f, 49.55f, 49.72f ); B( "white" ); OB( east, PLASTER, .3f, 5.1f, 0, 1.3f, 46.35f, 46.5f ); B( "green" ); OB( east, PLAIN, .28f, 5.12f, 1.3f, 1.34f, 46.32f, 46.53f );
 	Text( "UNION MOTOR WORKS", At( east, 13.2f, .02f, 48.9f ), east.n, .55f, new Color( .5f, .06f, .04f ), "Poppins", 800 ); Text( "OFFICE", At( east, 2.7f, 1.352f, 46.425f ), east.n, .1f, new Color( .95f, .9f, .8f ) );
@@ -578,9 +611,9 @@ cancellationToken.ThrowIfCancellationRequested();
 	B( "conc" ); Top( CONCR, x0 + .02f, x1 - .02f, y0 + .02f, y1 - .02f, F ); B( "cwall" ); Under( SMOOTH, x0 + .1f, x1 - .1f, y0 + .1f, y1 - .1f, C ); B( "base" ); Top( BITUMEN, x0 + .1f, x1 - .1f, y0 + .1f, y1 - .1f, R );
 	B( "greystone" ); foreach ( float y in new[] { -142.2f, -136.85f, -131.5f } ) { IBeam( METAL, V3( x0 + T, y, C - .28f ), V3( x1 - T, y, C - .28f ), Vector3.Up, .5f, .24f ); foreach ( float x in new[] { x0 + T + .15f, x1 - T - .15f } ) if ( x < -240 || y > -142 ) IBeam( METAL, V3( x, y, F ), V3( x, y, C - .5f ), Vector3.Right, .26f, .24f ); }
 	Wall( Fr( -242.2f, -142.6f, -1, 0 ), 4.65f, F - .05f, C, .2f, SMOOTH, SMOOTH, "cwall", "cwall", (3.4f - HW, 3.4f + HW, F, F + DH), (.4f, 2.3f, F + 1, F + 2.4f) ); Wall( Fr( x1 - T + .05f, -142.6f, 0, 1 ), 4.4f, F - .05f, C, .2f, SMOOTH, SMOOTH, "cwall", "cwall", (.8f, 3.5f, F + 1, F + 2.4f) ); Grid( Fr( -242.2f, -142.6f, -1, 0 ), .4f, 2.3f, F + 1, F + 2.4f, "green", 2, 1, .08f ); Grid( Fr( x1 - T + .05f, -142.6f, 0, 1 ), .8f, 3.5f, F + 1, F + 2.4f, "green", 3, 1, .08f );
-	DoorAt( -242.1f, -146f, F, 0, "wooden_door_01d", WFRAME, -95 ); B( "base" ); Under( CEIL, -242.1f, x1 - .1f, y0 + .1f, -142.7f, F + 3.25f ); Put( "modern_shelving_wall_a1", V3( -241.95f, -143.5f, F ), 0, root );
+	DoorAt( -242.1f, -146f, F, 0, "wooden_door_01d", WFRAME, -95 ); B( "base" ); Under( CEIL, -242.1f, x1 - .1f, y0 + .1f, -142.7f, F + 3.25f ); Put( "modern_shelving_wall_a1", V3( -241.95f, -144.67f, F ), 0, root );
 	B( "paint" ); foreach ( float a in bays ) foreach ( float e in new[] { -.25f, 4.4f } ) Top( PLAIN, x1 - 9f, x1 - 1.2f, y0 + a + e, y0 + a + e + .1f, F + .004f ); foreach ( float x in new[] { -254.8f, -247.5f } ) foreach ( float y in new[] { -145f, -139.5f, -134.2f, -128.7f } ) Troffer( x, y, C, false ); foreach ( float y in new[] { -139.5f, -134.2f, -128.7f } ) Troffer( -240.6f, y, C, false ); Troffer( -239.9f, -145, F + 3.25f, false );
-	Skirt( Fr( x0 + T, y0 + T, 1, 0 ), 2.6f, L - .6f, F, "green" ); DoorAt( x0 + T / 2, y1 - 19.7f, F, 0, METALDOOR, MFRAME, 0, new Color( .35f, .42f, .4f ) ); Put( S + "industrial/fire_extinguisher/fire_extinguisher.vmdl", V3( x0 + T + .1f, -142.9f, F + .8f ), 0, root ); Put( "consumerunit", V3( x0 + T, -141.2f, F + 1.7f ), 0, root );
+	Skirt( Fr( x0 + T, y0 + T, 1, 0 ), 2.6f, L - .6f, F, "green" ); DoorAt( x0 + T / 2, y1 - 19.7f, F, 0, METALDOOR, MFRAME, 0, new Color( .35f, .42f, .4f ) ); Put( S + "industrial/fire_extinguisher/fire_extinguisher.vmdl", V3( x0 + T + .1f, -142.9f, F + .8f ), 180, root ); Put( "consumerunit", V3( x0 + T, -141.2f, F + 1.7f ), 0, root );
 	foreach ( float x in new[] { -254.5f, -248.7f, -242.9f } ) Skylight( x, -134f, R ); Put( "aircon", V3( -256f, -142f, R ), 0, root ); Vents( R, (1, -250f, -143f), (3, -245f, -128.5f) ); Downpipe( Fr( x0, y1, -1, 0 ), 21.1f, 43.1f, 49 );
 }
 cancellationToken.ThrowIfCancellationRequested();
@@ -604,7 +637,7 @@ cancellationToken.ThrowIfCancellationRequested();
 		}
 		B( "conc" ); for ( int i = 0; i <= n; i++ ) { float a = .8f + i * w; OB( f, PLASTER, a - .09f, a + .09f, -.18f, .42f, 47.35f, P - .2f ); }
 	}
-	B( "conc" ); OB( east, PLASTER, 0, LE, 0, 1.3f, 47.05f, 47.35f ); OB( north, PLASTER, -1.3f, LN, 0, 1.3f, 47.05f, 47.35f ); B( "emit" ); for ( float a = 1.6f; a < LE; a += 2.4f ) OB( east, EMIT, a - .09f, a + .09f, .6f, .78f, 47.04f, 47.052f ); for ( float a = 1.4f; a < LN; a += 2.4f ) OB( north, EMIT, a - .09f, a + .09f, .6f, .78f, 47.04f, 47.052f );
+	B( "conc" ); OB( east, PLASTER, 0, LE, 0, 1.3f, 47.05f, 47.35f ); OB( north, PLASTER, -1.3f, LN, 0, 1.3f, 47.05f, 47.35f ); foreach ( var (f, l, a0) in new[] { (east, LE, 1.6f), (north, LN, 1.4f) } ) for ( float a = a0; a < l; a += 2.4f ) KitPut( "light_downlight", At( f, a, .69f, 47.05f ), 0, root, "black", 1.4f, null, false );
 	Shop( east, 1.2f, LE - 1.2f, F, 46.9f, 11.9f, 14.6f, 1.4f, 0, "alu", STONE, "greystone", 47.2f, 100 ); Shop( north, 1.2f, LN - 1.2f, F, 46.9f, 9.8f, 12.5f, 1.2f, 0, "alu", STONE, "greystone", 47.2f, 100 );
 	Text( "CANAL HOUSE", At( east, 13.25f, 1.32f, 47.2f ), east.n, .17f, new Color( .1f, .1f, .1f ) ); Text( "CANAL HOUSE", At( north, 11.15f, 1.32f, 47.2f ), north.n, .17f, new Color( .1f, .1f, .1f ) ); foreach ( int i in Enumerable.Range( 0, 11 ) ) if ( i != 5 ) Text( "CANAL HOUSE"[i].ToString(), At( north, 6.2f + i * 1.05f, -.6f, P + 1.35f ), north.n, .95f, new Color( .86f, .2f, .1f ) );
 	B( "black" ); foreach ( float z in new[] { P + .55f, P + 2.1f } ) Bar( METAL, At( north, 5.5f, -.72f, z ), At( north, 17.4f, -.72f, z ), .06f, .06f ); for ( float a = 5.6f; a < 17.5f; a += 2.35f ) { Bar( METAL, At( north, a, -.72f, R ), At( north, a, -.72f, P + 2.15f ), .06f, .06f ); Bar( METAL, At( north, a, -2.2f, R ), At( north, a, -.75f, P + 1.9f ), .05f, .05f ); }
@@ -612,10 +645,9 @@ cancellationToken.ThrowIfCancellationRequested();
 	const float xi0 = x0 + T, cx = xi0 + 3.5f, ys = -122f, yn = -117.35f, rise = 4.5f / 26, tr = .28f, run = 12 * tr, zl = F + 13 * rise;
 	B( "lime" ); Top( CONCR, x0 + .02f, x1 - .02f, y0 + .02f, y1 - .02f, F ); B( "conc" ); Holed( ( a, b, c, d ) => Top( CONCR, a, b, c, d, L2 ), x0 + .1f, x1 - .1f, y0 + .1f, y1 - .1f, x0 + .1f, cx + .1f, ys, yn + .1f ); B( "base" ); Holed( ( a, b, c, d ) => Under( CEIL, a, b, c, d, 47.25f ), x0 + .1f, x1 - .1f, y0 + .1f, y1 - .1f, x0 + .1f, cx + .1f, ys, yn + .1f ); Under( CEIL, x0 + .1f, x1 - .1f, y0 + .1f, y1 - .1f, L2 + 3.05f ); Top( BITUMEN, x0 + .1f, x1 - .1f, y0 + .1f, y1 - .1f, R );
 	B( "conc" ); FQ( Fr( cx, ys, 0, 1 ), TRIM, V3( -.1f, 0, 47.25f ), V3( 3.7f, 0, 47.25f ), V3( 3.7f, 0, L2 ), V3( -.1f, 0, L2 ) );
-	foreach ( var (z, zt) in new[] { (F, L2 - .02f), (L2, L2 + 3.05f) } ) { Wall( Fr( cx + .1f, y0 + T - .05f, 1, 0 ), yn - y0 - T + .25f, z - .02f, zt, .2f, SMOOTH, SMOOTH, "teal2", "cwall", (1.9f - HW, 1.9f + HW, z, z + DH) ); DoorAt( cx, y0 + T - .05f + 1.9f, z, 0, "metaldoor03a", MFRAME, 95 ); Wall( Fr( cx + .1f, yn + .2f, 0, 1 ), cx - xi0 + .15f, z - .02f, zt, .2f, SMOOTH, SMOOTH, "teal2", "cwall" ); }
+	foreach ( var (z, zt) in new[] { (F, L2 - .02f), (L2, L2 + 3.05f) } ) { Wall( Fr( cx + .1f, y0 + T - .05f, 1, 0 ), yn - y0 - T + .25f, z - .02f, zt, .2f, SMOOTH, SMOOTH, "teal2", "cwall", (1.9f - HW, 1.9f + HW, z, z + DH) ); DoorAt( cx, y0 + T - .05f + 1.9f, z, 0, "metaldoor03a", MFRAME, 95 ); Wall( Fr( cx + .1f, yn + .2f, 0, 1 ), cx - xi0 + .15f, z - .02f, zt, .13f, SMOOTH, null, "teal2", "cwall", (1.25f, 2.45f, z, z + 2.2f) ); /* niche for the closed lift of lifts.cs */ Wall( Fr( cx + .1f, yn + .2f, 0, 1 ), cx - xi0 + .15f, z - .02f, zt, .2f, null, SMOOTH, "teal2", "cwall" ); }
 	Flight( Fr( xi0, ys, 0, -1 ), 0, 1.65f, F, 13, rise, tr, CONCR, "conc" ); Flight( Fr( cx - .1f, ys + run, 0, 1 ), 0, 1.65f, zl, 13, rise, tr, CONCR, "conc" ); B( "conc" ); OB( Fr( xi0, yn, 0, -1 ), CONCR, 0, cx - .1f - xi0, 0, yn - ys - run, zl - .2f, zl - .001f );
 	B( "black" ); Rail( V3( xi0 + 1.69f, ys, F + rise * .5f ), V3( xi0 + 1.69f, ys + run, zl - rise * .5f ), 1f, .28f ); Rail( V3( cx - 1.79f, ys + run, zl + rise * .5f ), V3( cx - 1.79f, ys, L2 - rise * .5f ), 1f, .28f ); Rail( V3( xi0, ys - .04f, L2 ), V3( xi0 + 1.7f, ys - .04f, L2 ) );
-	var lift = Fr( cx, yn + .2f, 0, 1 ); B( "alu" ); foreach ( var (z, h) in new[] { (F, 2.2f), (L2, 2.2f) } ) { OB( lift, METAL, .75f, .87f, 0, .05f, z, z + h + .12f ); OB( lift, METAL, 2.63f, 2.75f, 0, .05f, z, z + h + .12f ); OB( lift, METAL, .87f, 2.63f, 0, .05f, z + h, z + h + .12f ); OB( lift, METAL, .87f, 1.745f, 0, .02f, z, z + h ); OB( lift, METAL, 1.755f, 2.63f, 0, .02f, z, z + h ); } Text( "LIFT OUT OF SERVICE", At( lift, 1.75f, .03f, F + 1.55f ), lift.n, .05f, new Color( .5f, .05f, .04f ) );
 	foreach ( var (z, zt) in new[] { (F, 47.25f), (L2, L2 + 3.05f) } ) foreach ( float x in new[] { -251.5f, -244f } ) foreach ( float y in new[] { -118.2f, -108.2f } ) { B( "conc" ); Tube( SMOOTH, V3( x, y, z ), V3( x, y, zt ), .27f, -1, 18, false ); B( "black" ); Tube( PLAIN, V3( x, y, z ), V3( x, y, z + .12f ), .285f, -1, 18 ); }
 	foreach ( float z in new[] { 47.25f, L2 + 3.05f } ) foreach ( float x in new[] { -253.6f, -247.7f, -241f } ) foreach ( float y in new[] { -122.8f, -113.2f, -103.6f } ) Troffer( x, y, z, false ); Troffer( -257.8f, -124f, 47.25f, false ); Troffer( -257.8f, -124f, L2 + 3.05f, false ); Board( Fr( cx + .1f, y0 + T, 1, 0 ), 6f, .1f, F + 2f, 1.5f, .9f, "menu", new Color( .92f, .92f, .88f ), ("CANAL HOUSE", .26f, .11f), ("1  OPEN PLAN SUITE", 0, .07f), ("2  OPEN PLAN SUITE", -.18f, .07f) );
 	// roof plant room
@@ -658,8 +690,8 @@ cancellationToken.ThrowIfCancellationRequested();
 	foreach ( int s in new[] { -1, 1 } ) foreach ( float t in new[] { .12f, .27f, .41f, .75f, .88f } ) Bar( METAL, RP( s, t, by0, -.22f ), RP( s, t, y1 - T, -.22f ), .08f, .16f );
 	B( "cwall" ); for ( int i = 1; i < nb; i++ ) { float y = by0 + i * bw; OB( Fr( x0 + T, y, 1, 0 ), BRICK_C, -.4f, .4f, 0, .35f, F, E - .42f ); OB( Fr( x1 - T, y, -1, 0 ), BRICK_C, -.4f, .4f, 0, .35f, F, E - .42f ); }
 	B( "conc" ); Top( CONCR, x0 + .02f, x1 - .02f, y0 + .02f, y1 - .02f, F ); B( "green" ); foreach ( var f in new[] { Fr( x0 + T, y0 + T, 1, 0 ), Fr( x1 - T, y1 - T, -1, 0 ) } ) OB( f, PLAIN, 0, LY - 2 * T, 0, .012f, F, F + 1.3f );
-	for ( int i = 0; i < 4; i++ ) foreach ( float x in new[] { -284f, -268f } ) { float y = by0 + bw * (1 + i * 4f / 3), zp = 49.4f; y = by0 + bw * (i + 1) + (i > 1 ? bw : 0); Put( "pendant_light", V3( x, y, zp ), 0, root, 2.2f, null, false ); B( "cord" ); Tube( METAL, V3( x, y, zp ), V3( x, y, E - .4f ), .012f, -1, 6, false ); B( "emit" ); Lathe( EMIT, V3( x, y, zp - .56f ), 8, (.03f, 0), (.09f, .06f), (.05f, .14f) ); }
-	Put( "electricalindustrialpanel1", V3( x1 - T, -141.5f, F + 1.4f ), 180, root ); Put( S + "industrial/fire_extinguisher/fire_extinguisher.vmdl", V3( x1 - T - .1f, -140.6f, F + .8f ), 180, root ); Put( S + "industrial/fire_extinguisher/fire_extinguisher.vmdl", V3( x1 - T - .1f, -101.5f, F + .8f ), 180, root );
+	for ( int i = 0; i < 4; i++ ) foreach ( float x in new[] { -284f, -268f } ) { float y = by0 + bw * (1 + i * 4f / 3), zp = 49.4f; y = by0 + bw * (i + 1) + (i > 1 ? bw : 0); HangAny( "light_deep light_deep:grey", V3( x, y, E - .4f ), E - .4f - zp + .7f, root ); }
+	Put( "electricalindustrialpanel1", V3( x1 - T, -141.5f, F + 1.4f ), 180, root ); Put( S + "industrial/fire_extinguisher/fire_extinguisher.vmdl", V3( x1 - T - .1f, -140.6f, F + .8f ), 0, root ); Put( S + "industrial/fire_extinguisher/fire_extinguisher.vmdl", V3( x1 - T - .1f, -101.5f, F + .8f ), 0, root );
 }
 cancellationToken.ThrowIfCancellationRequested();
 
@@ -696,7 +728,7 @@ cancellationToken.ThrowIfCancellationRequested();
 	}
 	foreach ( float a in new[] { 5.2f, 12.25f, 19.3f } ) Dormer( west, a ); foreach ( float a in new[] { 6f, 13.95f, 21.9f } ) Dormer( north, a );
 	foreach ( var (x, y) in new[] { (-316f, -121.6f), (-303f, -121.6f), (-295f, -103.5f) } ) { var f = Fr( x, y, 0, -1 ); B( "soot" ); OB( f, BRICK_OLD, -.9f, .9f, -.35f, .35f, M - 1.5f, M + 2.1f ); B( "greystone" ); OB( f, TRIM, -1f, 1f, -.45f, .45f, M + 2.1f, M + 2.25f ); B( "tank" ); foreach ( float a in new[] { -.55f, 0, .55f } ) Lathe( PLAIN, V3( x + a, y, M + 2.25f ), 10, (.16f, 0), (.12f, .5f), (.15f, .54f), (.15f, .62f) ); }
-	Vents( M + .06f, (2, -308f, -110f), (1, -300f, -113f) ); Put( "satellite_dish2", V3( -317f, -118f, M + .06f ), 200, root );
+	Vents( M + .06f, (2, -308f, -110f), (1, -300f, -113f) ); KitPut( "satellite_dish", V3( -317f, -118f, M + .06f ), 200, root );
 	// shopfronts and residents' entrance
 	Shop( west, .9f, 10.9f, F, SZ, 5.0f, 6.8f, 1.1f, .5f, "navy", PLAIN, "navy", C, 100 ); Screen( west, 13.6f, 23.6f, -.18f, F, SZ, .5f, F + 2.5f, 6, "navy", PLAIN, "navy" ); Screen( north, 16.4f, 27f, -.18f, F, SZ, .5f, F + 2.5f, 6, "navy", PLAIN, "navy" ); Shop( north, .9f, 9.1f, F, SZ, 4.1f, 5.9f, 1.1f, .5f, "mustard", PLAIN, "mustard", C, 100 ); Shop( north, 11.3f, 13.5f, F, SZ, 11.3f, 13.5f, 0, 0, "bronze", PLAIN, "bronze", C, 100 );
 	Fascia( west, .55f, 11.25f, F, SZ, "navy" ); Fascia( west, 13.25f, 23.95f, F, SZ, "navy" ); Fascia( north, 16.05f, 27.35f, F, SZ, "navy" ); Fascia( north, .55f, 9.45f, F, SZ, "mustard" ); B( "lime" ); foreach ( float a in new[] { 10.75f, 13.55f } ) OB( north, PLASTER, a, a + .5f, 0, .22f, F - .1f, 46.6f ); OB( north, PLASTER, 10.6f, 14.2f, 0, .34f, 46.6f, 47.15f );
@@ -704,10 +736,10 @@ cancellationToken.ThrowIfCancellationRequested();
 	Roller( south, 5, 8.4f, F, 3.2f, .4f ); Ramp( south, 4.9f, 8.5f, 43.03f, F, 1.2f ); Text( "UNIT 3  REAR", At( south, 6.7f, .02f, F + 3.6f ), south.n, .16f, new Color( .85f, .82f, .74f ) ); DoorAt( x0 + 18.4f, y0 + T / 2, F, 90, METALDOOR, MFRAME, 0, new Color( .3f, .22f, .2f ) ); foreach ( float a in new[] { .4f, 15.9f, 27.3f } ) Downpipe( south, a, 43.1f, 56.3f ); Downpipe( west, 12.25f, 43.1f, 56.2f, "darkpipe" );
 	for ( int i = 0; i < 6; i++ ) Put( "electricalmeter", At( south, 20.2f + i * .32f, .02f, 44.75f ), 90, root, 1.15f ); B( "pipe" ); OB( south, METAL, 20f, 22f, 0, .1f, 45.3f, 45.42f ); Tube( METAL, At( south, 21, .05f, 45.4f ), At( south, 21, .05f, 50.4f ), .03f, -1, 8 ); Put( S + "industrial/aircon_unit_wall/aircon_unit_medium_wall.vmdl", At( south, 11.2f, -.02f, 46.4f ), 180, root ); Put( S + "street/security_light/security_light.vmdl", At( south, 9.5f, 0, 47f ), 180, root );
 	// interiors
-	const float pa = -306.2f, pb = -303f, yb = -112f; B( "base" ); Top( OLDBOARDS, x0 + .02f, pa, y0 + .02f, y1 - .02f, F ); Top( CHECK, pa, pb, yb, y1 - .02f, F ); Top( WHITETILE, pb, x1 - .02f, yb, y1 - .02f, F ); B( "cwall" ); Under( SMOOTH, x0 + .1f, x1 - .1f, y0 + .1f, y1 - .1f, C );
-	Wall( Fr( pa, y1 - T + .05f, -1, 0 ), LW - 2 * T + .1f, F - .05f, C, .2f, SMOOTH, PLASTER, "cwall", "sage" ); Wall( Fr( pb, y1 - T + .05f, -1, 0 ), y1 - T - yb + .1f, F - .05f, C, .2f, PLASTER, SMOOTH, "sage", "cwall" ); Wall( Fr( x1 - T + .05f, yb, 0, 1 ), x1 - T - pa, F - .05f, C, .2f, SMOOTH, null, "cwall", "cwall", (12f - HW, 12f + HW, F, F + DH) ); DoorAt( x1 - T + .05f - 12f, yb - .1f, F, 90, "wooden_door_01b", WFRAME, 0 );
-	Skirt( Fr( pa, y1 - T, -1, 0 ), 0, LW - 2 * T, F ); Skirt( Fr( x1 - T, y1 - T, -1, 0 ), 0, 11.9f, F ); Skirt( Fr( pb + .2f, yb, 1, 0 ), 0, 11.9f, F ); B( "bronze" ); var post = Fr( pa + .2f, -106.5f, 1, 0 ); OB( post, METAL, 0, 1.6f, 0, .14f, F + .9f, F + 1.7f ); B( "black" ); for ( int i = 1; i < 5; i++ ) OB( post, PLAIN, i * .32f - .005f, i * .32f + .005f, .14f, .142f, F + .92f, F + 1.68f ); for ( int j = 1; j < 4; j++ ) OB( post, PLAIN, .02f, 1.58f, .14f, .142f, F + .9f + j * .2f, F + .91f + j * .2f );
-	foreach ( float y in new[] { -107.8f, -116f } ) { var f = Fr( -313f, y, 0, -1 ); B( "cream" ); Tube( METAL, V3( -313, y, F ), V3( -313, y, C ), .1f, -1, 14, false ); OB( f, METAL, -.2f, .2f, -.2f, .2f, F, F + .06f ); OB( f, METAL, -.2f, .2f, -.2f, .2f, C - .1f, C ); } foreach ( float x in new[] { -316.5f, -309.6f } ) foreach ( float y in new[] { -103.5f, -111.8f, -120f } ) Troffer( x, y, C, false ); foreach ( float x in new[] { -299.5f, -295.2f } ) Troffer( x, -106f, C, false ); Troffer( -304.6f, -105, C, false ); Put( "consumerunit", V3( pa - .2f, -121.5f, F + 1.7f ), 180, root );
+	const float pa = -306.2f, pb = -303f, yb = -112f; B( "base" ); Top( OLDBOARDS, x0 + .02f, pa, y0 + .02f, y1 - .02f, F ); Top( CHECK, pa, pb, yb, y1 - .02f, F ); Top( WHITETILE, pb, x1 - .02f, yb, y1 - .02f, F ); Top( CONCR, pa, x1 - .02f, y0 + .02f, yb, F ); B( "cwall" ); Under( SMOOTH, x0 + .1f, x1 - .1f, y0 + .1f, y1 - .1f, C );
+	Wall( Fr( pa, y1 - T + .05f, -1, 0 ), LW - 2 * T + .1f, F - .05f, C, .2f, SMOOTH, PLASTER, "cwall", "sage" ); Wall( Fr( pb, y1 - T + .05f, -1, 0 ), y1 - T - yb + .1f, F - .05f, C, .2f, PLASTER, SMOOTH, "sage", "cwall" ); Wall( Fr( x1 - T + .05f, yb, 0, 1 ), x1 - T - pa, F - .05f, C, .2f, SMOOTH, SMOOTH, "cwall", "cwall", (12f - HW, 12f + HW, F, F + DH) ); DoorAt( x1 - T + .05f - 12f, yb - .1f, F, 90, "wooden_door_01b", WFRAME, 0 );
+	Skirt( Fr( pa, y1 - T, -1, 0 ), 0, LW - 2 * T, F ); Skirt( Fr( x1 - T, y1 - T, -1, 0 ), 0, 11.9f, F ); Skirt( Fr( pb + .2f, yb, 1, 0 ), 0, 11.9f, F ); KitPut( "mailbox_bank", V3( pa + .42f, -105.7f, F ), 90, root, "sand" );
+	foreach ( float y in new[] { -107.8f, -116f } ) { var f = Fr( -313f, y, 0, -1 ); B( "cream" ); Tube( METAL, V3( -313, y, F ), V3( -313, y, C ), .1f, -1, 14, false ); OB( f, METAL, -.2f, .2f, -.2f, .2f, F, F + .06f ); OB( f, METAL, -.2f, .2f, -.2f, .2f, C - .1f, C ); } foreach ( float x in new[] { -316.5f, -309.6f } ) foreach ( float y in new[] { -103.5f, -111.8f, -120f } ) Troffer( x, y, C, false ); foreach ( float x in new[] { -299.5f, -295.2f } ) Troffer( x, -106f, C, false ); Troffer( -304.6f, -105, C, false ); Troffer( -299.5f, -118f, C, false ); /* store behind the hall and unit 4 */ Put( "consumerunit", V3( pa - .2f, -121.5f, F + 1.7f ), 180, root );
 }
 cancellationToken.ThrowIfCancellationRequested();
 
@@ -774,38 +806,36 @@ foreach ( var e in doc.RootElement.EnumerateArray() )
 	}
 	Text( "CAR PARK", V3( -303.6f, -148.42f, 44.4f ), new Vector3( 0, -1, 0 ), .26f, new Color( .9f, .87f, .78f ), "Poppins" );
 	// alley contents
-	Put( "metalwheelybin02", V3( -304.2f, -155.4f, 43.035f ), 90, root ); Put( "metalwheelybin04", V3( -314.6f, -155.2f, 43.035f ), 86, root ); Put( "metal_wheely_bin", V3( -283.1f - 5, -152.9f, 43.035f ), 92, root ); foreach ( var (x, y, w) in new[] { (-316.4f, -155.6f, 100f), (-317.2f, -155.7f, 80f), (-296f, -156.7f, 95f) } ) Put( S + "street/wheelie_bin/wheelie_bin.vmdl", V3( x, y, 43.035f ), w, root );
+	Put( "metalwheelybin02", V3( -304.2f, -155.4f, 43.035f ), 0, root ); Put( "metalwheelybin04", V3( -314.6f, -155.2f, 43.035f ), -4, root ); Put( "metal_wheely_bin", V3( -283.1f - 5, -152.9f, 43.035f ), 2, root ); foreach ( var (x, y, w) in new[] { (-316.4f, -155.6f, 10f), (-317.2f, -155.7f, -10f), (-296f, -156.7f, 5f) } ) Put( S + "street/wheelie_bin/wheelie_bin.vmdl", V3( x, y, 43.035f ), w, root );
 	Put( S + "street/binbags/binbag_pile_a1.vmdl", V3( -302.6f, -155.2f, 43.035f ), 30, root ); Put( S + "street/binbags/binbag_pile_a2.vmdl", V3( -312.9f, -155.3f, 43.035f ), 100, root ); Put( S + "warehouse/wooden_pallet/pallet.vmdl", V3( -278.4f, -152.6f, 43.035f ), 4, root ); Put( S + "warehouse/wooden_pallet/pallet.vmdl", V3( -278.45f, -152.62f, 43.245f ), 9, root ); Put( S + "warehouse/cardboard_carton_01/cardboard_carton_01.vmdl", V3( -300f, -156.8f, 43.4f ), 70, root ); Put( "trench_cover", V3( -308f, -150.6f, 43.037f ), 0, root );
 	// lamps, trees, benches, bins, cabinets
 	Vector3 Pave( float x, float s ) { int i = Enumerable.Range( 0, N.Count - 1 ).First( q => N[q].k.y < -174 && N[q].k.x <= x && N[q + 1].k.x > x ); return Vector3.Lerp( K( i, s ), K( i + 1, s ), (x - N[i].k.x) / (N[i + 1].k.x - N[i].k.x) ); }
 	Vector3 PaveC( float y, float s ) { int i = Enumerable.Range( 0, N.Count - 1 ).First( q => N[q].k.y >= y && N[q + 1].k.y < y ); return Vector3.Lerp( K( i, s ), K( i + 1, s ), (N[i].k.y - y) / (N[i].k.y - N[i + 1].k.y) ); }
-	foreach ( float x in new[] { -305f, -285.5f, -258f, -240f } ) Put( "street_lamp_short", Pave( x, .65f ), -90, root ); foreach ( float y in new[] { -164f, -142f, -118f } ) Put( "street_lamp_short", PaveC( y, .65f ), 180, root );
+	foreach ( float x in new[] { -305f, -285.5f, -258f, -240f } ) KitPut( "lamp_street_arm", Pave( x, .65f ), 0, root, "green" ); foreach ( float y in new[] { -164f, -142f, -118f } ) KitPut( "lamp_street_arm", PaveC( y, .65f ), 270, root );
 	foreach ( var p in new[] { Pave( -294.4f, 1.05f ), Pave( -283.4f, 1.05f ), PaveC( -159.6f, 1.05f ), PaveC( -134f, 1.05f ), PaveC( -110f, 1.05f ) } )
 	{
-		var f = Fr( p.x, p.y, 0, -1 ); B( "base" ); Top( DIRT, p.x - .55f, p.x + .55f, p.y - .55f, p.y + .55f, p.z + .015f ); B( "darkpipe" ); foreach ( var (a0, a1, d0, d1) in new[] { (-.6f, .6f, .53f, .6f), (-.6f, .6f, -.6f, -.53f), (-.6f, -.53f, -.53f, .53f), (.53f, .6f, -.53f, .53f) } ) OB( f, METAL, a0, a1, d0, d1, p.z - .1f, p.z + .05f );
-		Put( "oak_tree_3", p - Vector3.Up * .04f, MathF.Abs( p.x * 37 + p.y * 53 ) % 360, root, (5.6f + MathF.Abs( p.x + p.y ) % 1f) / (modelCache["oak_tree_3"].Bounds.Size.z / U), null, false );
-		var trunk = new GameObject( true, "Trunk" ); trunk.Parent = root; trunk.WorldPosition = p * U; trunk.Tags.Add( "world" ); var cap = trunk.Components.Create<CapsuleCollider>(); cap.Start = Vector3.Zero; cap.End = Vector3.Up * 70; cap.Radius = 6; cap.Static = true;
-	}
-	var bench = S + "park/timber_park_bench/timber_park_bench.vmdl"; Put( bench, Pave( -300.6f, .95f ), 90, root ); Put( bench, Pave( -276f, .95f ), 90, root ); Put( bench, PaveC( -162f, .95f ), 0, root ); Put( "street_bin", Pave( -302.2f, .75f ), -90, root ); Put( "street_bin", Pave( -274.4f, .75f ), -90, root ); Put( "star_bin", PaveC( -166f, .7f ), 180, root );
-	Put( "street_cabinet_medium", PaveC( -157.4f, 3.95f ), 180, root ); Put( S + "street/street_cabinets/street_cabinet_large.vmdl", V3( -260f, -171.15f, 43.14f ), -90, root ); Put( "street_cabinet_small", V3( -261.8f, -171.15f, 43.14f ), -90, root ); Put( "bike_rack", Pave( -288.6f, .8f ), 90, root ); foreach ( float x in new[] { -308f, -283f, -256f } ) Put( "pavement_sewer_element_a", Pave( x, -.02f ).WithZ( Foundry( x, half ).z + .004f ), -90, root );
+		KitPut( "tree_grate_round", p + Vector3.Up * .012f, 0, root );
+		KitPut( new[] { "oak_tree_street_oval", "oak_tree_street_round", "oak_tree_street_slim", "oak_tree_street_vase" }[(int)MathF.Abs( p.x * .37f + p.y * .53f ) % 4], p - Vector3.Up * .04f, MathF.Abs( p.x * 37 + p.y * 53 ) % 360, root, null, .94f + MathF.Abs( p.x + p.y ) % 1f * .1f );
+		}
+	KitPut( "bench_park_cast", Pave( -300.6f, .95f ), 180, root ); KitPut( "bench_curved", Pave( -276f, .95f ), 180, root, "dark" ); KitPut( "bench_timber_block", PaveC( -162f, .95f ), 90, root, "dark" ); KitPut( "bin_hooded", Pave( -302.2f, .75f ), 180, root, "black" ); KitPut( "bin_slatted", Pave( -274.4f, .75f ), 0, root ); KitPut( "bin_square", PaveC( -166f, .7f ), 90, root );
+	KitPut( "cabinet_transformer", PaveC( -157.4f, 3.95f ), 270, root ); KitPut( "cabinet_utility_double", V3( -260f, -171.2f, 43.14f ), 0, root ); KitPut( "cabinet_utility_slim", V3( -261.8f, -171.2f, 43.14f ), 0, root, "green" ); KitPut( "rack_hoops", Pave( -288.6f, 1.15f ), 0, root, "black" ); KitPut( "bicycle_road", Pave( -289.13f, 1.12f ), 3, root ); KitPut( "bicycle_cruiser", Pave( -287.7f, 1.2f ), 178, root, "red" ); foreach ( float x in new[] { -308f, -283f, -256f } ) Put( "pavement_sewer_element_a", Pave( x, -.02f ).WithZ( Foundry( x, half ).z + .004f ), -90, root );
+	// pavement tables of Corner Grounds, against its south window
+	foreach ( var (x, v) in new[] { (-315.7f, "dark"), (-312.7f, "teak") } ) { float yt = -178.05f; var at = V3( x, yt, Pave( x, yt - Foundry( x, half ).y ).z ); KitPut( "table_cafe_round", at, 20, root, v ); KitPut( "chair_bistro", at + V3( -.62f, .10f, 0 ), 78, root, "green" ); KitPut( "chair_bistro", at + V3( .60f, -.14f, 0 ), 262, root, "green" ); }
+	foreach ( var (x, yt, v) in new[] { (-310.75f, -176.75f, "dark"), (-305.6f, -176.35f, "rust") } ) { var at = V3( x, yt, Pave( x, yt - Foundry( x, half ).y ).z ); KitPut( "planter_trough", at, 2, root, v ); for ( int i = -1; i < 2; i++ ) Put( i == 0 ? "beech_shrub_wide_small" : "summer_flowers_02", at + V3( i * .38f, 0, .36f ), i * 70 + x * 40, root, i == 0 ? .42f : .5f, null, false ); }
 	// parking meters, hydrant
-	foreach ( float x in new[] { -311f, -303.6f, -298.6f, -287.2f, -272.6f } ) { var p = Pave( x, .45f ); B( "darkpipe" ); Lathe( METAL, p, 10, (.07f, 0), (.07f, .03f), (.03f, .04f), (.03f, 1.05f), (.05f, 1.06f), (.085f, 1.16f), (.09f, 1.3f), (.075f, 1.42f), (.02f, 1.48f) ); B( "alu" ); OB( Fr( p.x, p.y, 0, 1 ), METAL, -.045f, .045f, .075f, .092f, p.z + 1.27f, p.z + 1.36f ); }
-	var hy = Pave( -308.6f, .75f ); B( "redpipe" ); Lathe( METAL, hy, 14, (.15f, 0), (.15f, .05f), (.105f, .06f), (.105f, .5f), (.135f, .51f), (.135f, .56f), (.12f, .57f), (.105f, .66f), (.05f, .72f), (.03f, .73f), (.03f, .78f) ); foreach ( var d in new[] { V3( 1, 0, 0 ), V3( -1, 0, 0 ), V3( 0, -1, 0 ) } ) { var o = hy + Vector3.Up * .4f; Tube( METAL, o + d * .08f, o + d * .16f, .055f, -1, 12 ); Tube( METAL, o + d * .16f, o + d * .19f, .065f, -1, 12 ); Tube( METAL, o + d * .19f, o + d * .215f, .02f, -1, 6 ); }
+	foreach ( float x in new[] { -311f, -303.6f, -298.6f, -287.2f, -272.6f } ) { KitPut( "parking_meter_twin", Pave( x, .45f ), 180, root ); }
+	KitPut( "hydrant_classic", Pave( -308.6f, .75f ), 0, root );
 	// signal pole with two mast arms, street names, pedestrian heads
-	var am = arc[arc.Count / 2]; var sp = V3( am.x, am.y, 0 ) + (V3( cen.x, cen.y, 0 ) - V3( am.x, am.y, 0 )).Normal * 1.1f; sp.z = 43.13f; B( "pipe" ); Lathe( METAL, sp, 14, (.2f, 0), (.2f, .06f), (.13f, .08f), (.1f, 6.4f), (.03f, 6.5f) );
+	var am = arc[arc.Count / 2]; var sp = V3( am.x, am.y, 0 ) + (V3( cen.x, cen.y, 0 ) - V3( am.x, am.y, 0 )).Normal * 1.1f; sp.z = 43.13f; KitPut( "signal_pole", sp, 45, root, "black" );
 	foreach ( var (dir, len, face) in new[] { (V3( -1, 0, 0 ), 6.6f, V3( 0, -1, 0 )), (V3( 0, -1, 0 ), 8.2f, V3( -1, 0, 0 )) } )
 	{
-		B( "pipe" ); var o = sp + Vector3.Up * 5.75f; Tube( METAL, o, o + dir * len + Vector3.Up * .35f, .075f, .04f, 12 ); foreach ( float t in new[] { len - .35f, len - 3.3f } ) Head( o + dir * t + Vector3.Up * (.35f * t / len - .15f), face );
-		var sg = o + dir * 2.2f + Vector3.Up * .12f; var f = (V3( sg.x, sg.y, 0 ) + face * .09f, V3( -face.y, face.x, 0 ), face); B( "signgreen" ); OB( f, PLAIN, -.85f, .85f, -.01f, .01f, sg.z - .55f, sg.z - .16f ); B( "pipe" ); foreach ( float a in new[] { -.6f, .6f } ) OB( f, METAL, a - .02f, a + .02f, -.03f, 0, sg.z - .5f, sg.z + .05f ); Text( face.y < 0 ? "Foundry St" : "Civic Ave", V3( sg.x, sg.y, sg.z - .355f ) + face * .115f, face, .17f, Color.White, "Poppins", 600 ); Text( face.y < 0 ? "Foundry St" : "Civic Ave", V3( sg.x, sg.y, sg.z - .355f ) + face * .065f, face * -1, .17f, Color.White, "Poppins", 600 );
+		var o = sp + Vector3.Up * 5.75f; KitPut( "signal_arm", o, MathF.Atan2( dir.y, dir.x ) * 57.29578f, root, "black" ).WorldScale = new Vector3( len / 6f, 1, 1 ); foreach ( float t in new[] { len - .35f, len - 3.3f } ) Head( o + dir * t + Vector3.Up * (.35f * t / len - .15f), face );
+		var sg = o + dir * 2.2f + Vector3.Up * (.35f * 2.2f / len); KitPut( "sign_mast_blade", sg, MathF.Atan2( face.y, face.x ) * 57.29578f + 90, root ); Text( face.y < 0 ? "Foundry St" : "Civic Ave", V3( sg.x, sg.y, sg.z - .355f ) + face * .026f, face, .17f, Color.White, "Poppins", 600 ); Text( face.y < 0 ? "Foundry St" : "Civic Ave", V3( sg.x, sg.y, sg.z - .355f ) - face * .026f, face * -1, .17f, Color.White, "Poppins", 600 );
 	}
-	void Head( Vector3 top, Vector3 face )
-	{
-		var f = (V3( top.x, top.y, 0 ) + face * .1f, V3( -face.y, face.x, 0 ), face); B( "black" ); OB( f, METAL, -.17f, .17f, -.1f, .1f, top.z - 1.08f, top.z ); OB( f, METAL, -.28f, .28f, -.115f, -.1f, top.z - 1.2f, top.z + .12f );
-		for ( int i = 0; i < 3; i++ ) { var c = V3( top.x, top.y, top.z - .19f - i * .35f ) + face * .2f; B( i == 0 ? "red" : "darkpipe" ); Tube( i == 0 ? EMIT : METAL, c, c + face * .02f, .125f, -1, 14 ); B( "darkpipe" ); var r = V3( -face.y, face.x, 0 ); for ( int j = 0; j < 8; j++ ) { float t0 = MathF.PI * (-.1f + 1.2f * j / 8), t1 = MathF.PI * (-.1f + 1.2f * (j + 1) / 8); Vector3 Q( float t, float d ) => c + (r * MathF.Cos( t ) + Vector3.Up * MathF.Sin( t )) * .15f + face * d; Face( METAL, new[] { Q( t0, 0 ), Q( t1, 0 ), Q( t1, .22f ), Q( t0, .22f ) } ); Face( METAL, new[] { Q( t0, .22f ), Q( t1, .22f ), Q( t1, 0 ), Q( t0, 0 ) } ); } }
-	}
-	foreach ( var face in new[] { V3( -1, 0, 0 ), V3( 0, -1, 0 ) } ) { var f = (V3( sp.x, sp.y, 0 ) + face * .2f, V3( -face.y, face.x, 0 ), face); B( "black" ); OB( f, METAL, -.22f, .22f, -.1f, .1f, 45.7f, 46.14f ); OB( f, METAL, -.07f, .07f, -.1f, .03f, 44.1f, 44.32f ); B( "red" ); OB( f, EMIT, -.05f, .05f, .1f, .105f, 45.82f, 46.04f ); foreach ( float a in new[] { -.11f, .09f } ) OB( f, EMIT, a, a + .025f, .1f, .105f, 45.86f, 46.06f ); }
+	void Head( Vector3 top, Vector3 face ) => KitPut( "signal_head", top, MathF.Atan2( face.y, face.x ) * 57.29578f + 90, root );
+	foreach ( var face in new[] { V3( -1, 0, 0 ), V3( 0, -1, 0 ) } ) KitPut( "signal_walk", sp.WithZ( 45.93f ) + face * .115f, MathF.Atan2( face.y, face.x ) * 57.29578f + 90, root );
 	// regulatory signs
-	void Plate( Vector3 p, Vector3 face, float w, float h, float z, (string s, float dz, float cap, Color c)[] lines, string st = "white" ) { B( "pipe" ); Tube( METAL, p, p + Vector3.Up * (z + h / 2 + .05f), .03f, -1, 8 ); var f = (V3( p.x, p.y, 0 ) + face * .035f, V3( -face.y, face.x, 0 ), face); B( st ); OB( f, PLAIN, -w / 2, w / 2, 0, .006f, p.z + z - h / 2, p.z + z + h / 2 ); foreach ( var (s, dz, cap, c) in lines ) Text( s, p + face * .046f + Vector3.Up * (z + dz), face, cap, c, "Poppins", 700 ); }
+	void Plate( Vector3 p, Vector3 face, float w, float h, float z, (string s, float dz, float cap, Color c)[] lines, string st = "white" ) { KitPut( w > .5f ? "sign_plate_large" : "sign_plate_small", p, MathF.Atan2( face.y, face.x ) * 57.29578f + 90, root ); foreach ( var (s, dz, cap, c) in lines ) Text( s, p + face * .046f + Vector3.Up * (z + dz), face, cap, c, "Poppins", 700 ); }
 	var ink = new Color( .05f, .05f, .05f ); var red2 = new Color( .7f, .05f, .04f ); Plate( Pave( -254f, .6f ), V3( 1, 0, 0 ), .6f, .75f, 2.35f, new[] { ("SPEED", .26f, .08f, ink), ("LIMIT", .13f, .08f, ink), ("25", -.12f, .24f, ink) } ); Plate( Pave( -270.6f, .5f ), V3( 0, -1, 0 ), .32f, .45f, 2.2f, new[] { ("NO", .13f, .07f, red2), ("PARKING", .02f, .04f, red2), ("ALLEY", -.1f, .045f, red2) } ); Plate( PaveC( -148.6f, .5f ), V3( -1, 0, 0 ), .32f, .45f, 2.2f, new[] { ("NO", .13f, .07f, red2), ("PARKING", .02f, .04f, red2), ("ALLEY", -.1f, .045f, red2) } );
 	Put( S + "street/street_signs/sign_stop.vmdl", V3( -269.2f, -174.9f, 43.0f ), 90, root );
 }
@@ -825,4 +855,50 @@ foreach ( var (key, list) in buckets )
 	cancellationToken.ThrowIfCancellationRequested(); var part = key.Split( '|' ); var s = styles[part[1]]; counts[part[0]] = counts.GetValueOrDefault( part[0] ) + list.Count;
 	for ( int i = 0; i < list.Count; i += 4000 ) { faces = list.Skip( i ).Take( 4000 ).ToList(); Flush( part[1], parents[part[0]], s.solid, s.smooth, s.c, part[1] is not ("glass" or "emit" or "joint" or "paint" or "red") ); }
 }
-return new { faceTotal, counts, meshes = buckets.Count, texts, doorCount, lamps = root.Components.GetAll<PointLight>( FindMode.EverythingInSelfAndDescendants ).Count(), seconds = clock.Elapsed.TotalSeconds };
+// ---- FitAll (the same text in every area script): sets hanging lights on the ceiling above them, wall pieces on the wall behind them, and turns open door leaves clear of
+// what they stand in. It measures with rays, so it works for every place in the script. Lamps (the light itself) stay where they are. Returns what it did.
+string FitAll( string faRoot )
+{
+	int faLights = 0, faWall = 0, faDoors = 0; var faTop = scene.Children.FirstOrDefault( g => g.Name == faRoot ); if ( faTop is null ) return "no root " + faRoot;
+	SceneTraceResult FaRay( Vector3 a, Vector3 b, GameObject not ) => scene.Trace.Ray( a, b ).IgnoreGameObjectHierarchy( not ).UseRenderMeshes( true ).Run();
+	Model FaKit( string id ) { var path = $"models/ironvale_kit/{id}.vmdl"; if ( Editor.AssetSystem.FindByPath( path ) is null ) return null; var m = Model.Load( path ); return m is null || m.IsError ? null : m; }
+	var faHung = new Dictionary<string, string> { ["light_tube"] = "light_tube_hung", ["light_schoolhouse"] = "light_globe", ["light_flush"] = "light_dome", ["light_flush_drum"] = "light_drum" };
+	string[] faNot = { "light_wall", "light_post", "light_table", "light_floor", "light_pier", "light_path", "light_festoon", "light_downlight" }, faOnWall = { "light_wall", "lantern_box", "lantern_barn", "lantern_cylinder", "extinguisher_wall", "mailbox_wall", "hose_reel", "clock_facade" }, faBackX = { "hand_dryer", "consumer_unit", "electrical_meter", "electrical_industrial_panel" };
+	foreach ( var r in faTop.Components.GetAll<ModelRenderer>( FindMode.EnabledInSelfAndDescendants ).ToArray() )
+	{
+		var g = r.GameObject; if ( r.Model is null || g.WorldRotation.Up.z < .995f ) continue; var path = r.Model.ResourcePath ?? ""; var id = System.IO.Path.GetFileNameWithoutExtension( path ); bool kit = path.Contains( "ironvale_kit" ); var p = g.WorldPosition;
+		if ( kit && id.StartsWith( "light_" ) && !faNot.Any( id.StartsWith ) )
+		{
+			var h = FaRay( p - Vector3.Up * 2, p + Vector3.Up * 240, g ); if ( !h.Hit ) foreach ( var (a, b) in new[] { (40, 0), (-40, 0), (0, 40), (0, -40), (70, 70), (-70, -70) } ) { h = FaRay( p + new Vector3( a, b, -2 ), p + new Vector3( a, b, 240 ), g ); if ( h.Hit ) break; }
+			if ( !h.Hit || (h.GameObject?.Name ?? "").StartsWith( "light_" ) ) continue; float gap = h.Distance - 2; if ( gap < .6f || gap > 170 ) continue;
+			float want = -r.Model.Bounds.Mins.z * g.WorldScale.z + gap; var stem = id.Length > 2 && id[^2] == '_' && "smlx".Contains( id[^1] ) ? id[..^2] : gap > 16 && faHung.TryGetValue( id, out var other ) ? other : null;
+			if ( stem is not null && gap > 4 )
+			{	// the family has several lengths: take the one that ends nearest to where the light hangs now
+				var best = new[] { "_s", "_m", "_l", "_x" }.Select( q => FaKit( stem + q ) ).Where( m => m is not null ).OrderBy( m => MathF.Abs( -m.Bounds.Mins.z * g.WorldScale.z - want ) ).FirstOrDefault();
+				if ( best is not null && best != r.Model ) { var skin = r.MaterialGroup; r.Model = best; r.MaterialGroup = skin is not null && Enumerable.Range( 0, best.MaterialGroupCount ).Any( i => best.GetMaterialGroupName( i ) == skin ) ? skin : best.GetMaterialGroupName( 0 ); }
+			}
+			g.WorldPosition = p.WithZ( p.z + gap - .15f ); faLights++; continue;
+		}
+		bool onWall = kit && faOnWall.Any( id.StartsWith ), backX = !kit && faBackX.Any( id.StartsWith ), bottle = !kit && id == "fire_extinguisher"; if ( !onWall && !backX && !bottle ) continue;
+		var back = onWall ? g.WorldRotation.Left : bottle ? g.WorldRotation.Forward : g.WorldRotation.Backward; var mid = p + Vector3.Up * r.Model.Bounds.Center.z * g.WorldScale.z - back * 1.5f; var w = FaRay( mid, mid + back * 16, g ); if ( !w.Hit || MathF.Abs( w.Normal.z ) > .5f ) continue; float off = w.Distance - 1.5f - (bottle ? r.Model.Bounds.Maxs.x * g.WorldScale.x : 0); if ( off < .8f ) continue;
+		g.WorldPosition = p + back * (off - .4f); faWall++;
+	}
+	foreach ( var d in faTop.Components.GetAll<Sandbox.Mapping.Door>( FindMode.EnabledInSelfAndDescendants ).ToArray() )
+	{
+		var g = d.GameObject; if ( g.Name.Contains( "plywood" ) || g.Name.Contains( "board" ) || g.Name.Contains( "Dock" ) || g.Name.Contains( "ell " ) || MathF.Abs( d.TargetAngle ) < 40 ) continue; var r = g.Components.GetAll<ModelRenderer>( FindMode.EnabledInSelfAndDescendants ).FirstOrDefault(); if ( r?.Model is null ) continue;
+		var lb = r.Model.Bounds.Transform( g.WorldTransform.ToLocal( r.WorldTransform ) ); bool alongX = lb.Size.x > lb.Size.y; float lo = alongX ? lb.Mins.x : lb.Mins.y, hi = alongX ? lb.Maxs.x : lb.Maxs.y, free = MathF.Abs( lo ) > MathF.Abs( hi ) ? lo : hi, len = MathF.Abs( free ), side = alongX ? lb.Center.y : lb.Center.x; if ( len < 24 || len > 60 || lb.Size.z < 60 ) continue; var start = g.WorldRotation;
+		bool Blocked( float turn ) { var q = start * Rotation.FromYaw( turn ); Vector3 L( float t, float z ) => g.WorldPosition + q * ((alongX ? new Vector3( t, side, z ) : new Vector3( side, t, z )) * g.WorldScale); foreach ( float z in new[] { 5f, 20, 38, 60, 76 } ) if ( scene.Trace.Ray( L( MathF.Sign( free ) * 14, lb.Mins.z + z ), L( MathF.Sign( free ) * (len - 1f), lb.Mins.z + z ) ).IgnoreGameObjectHierarchy( g ).Run().Hit ) return true; return false; }
+		if ( !Blocked( 0 ) ) continue; for ( float turn = 3; turn <= 36; turn += 3 ) { float t = turn * MathF.Sign( d.TargetAngle ); if ( Blocked( t ) ) continue; g.WorldRotation = start * Rotation.FromYaw( t ); d.TargetAngle -= t; faDoors++; break; }
+	}
+	// two of the same plant grown into each other: the second one goes
+	var faPlants = new Dictionary<(string, int, int), List<Vector3>>(); int faTwins = 0;
+	foreach ( var r in faTop.Components.GetAll<ModelRenderer>( FindMode.EnabledInSelfAndDescendants ).ToArray() )
+	{
+		var id = System.IO.Path.GetFileNameWithoutExtension( r.Model?.ResourcePath ?? "" ); if ( !(id.StartsWith( "grass_" ) || id.StartsWith( "tall" ) || id.StartsWith( "beech_bush" ) || id.StartsWith( "summer_flowers" ) || id.StartsWith( "dock_weed" )) ) continue; var p = r.WorldPosition; int x = (int)MathF.Floor( p.x / 24 ), y = (int)MathF.Floor( p.y / 24 ); bool twin = false;
+		for ( int a = -1; a < 2; a++ ) for ( int b = -1; b < 2; b++ ) if ( faPlants.TryGetValue( (id, x + a, y + b), out var l ) && l.Any( q => (q - p).Length < 20 ) ) twin = true;
+		if ( twin ) { r.GameObject.DestroyImmediate(); faTwins++; continue; } if ( !faPlants.TryGetValue( (id, x, y), out var own ) ) faPlants[(id, x, y)] = own = new(); own.Add( p );
+	}
+	return $"{faLights} lights to the ceiling, {faWall} pieces to the wall, {faDoors} door leaves turned, {faTwins} twin plants removed";
+}
+string fitted = FitAll( "Downtown District" );
+return new { fitted, faceTotal, counts, meshes = buckets.Count, texts, doorCount, lamps = root.Components.GetAll<PointLight>( FindMode.EverythingInSelfAndDescendants ).Count(), seconds = clock.Elapsed.TotalSeconds };

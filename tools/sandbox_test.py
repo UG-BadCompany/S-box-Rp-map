@@ -1,0 +1,40 @@
+"""Tests in the RUNNING Sandbox (sandbox_start.py start): python sandbox_test.py state | theater | lift | range | clock | doors | look name=x,y,z/pitch,yaw@hour ...
+Everything goes the player's way: the player stands there, looks, and the engine's own use action is pressed (Input.SetAction( "use" )), as the key E does; weapons fire through the damage call of a real hit (trace + DamageInfo)."""
+import subprocess, sys, time
+from sb import ROOT
+from perf_views_lib import run
+B = ROOT / ".build"; PID = (sys.argv[-1][4:] if sys.argv[-1].startswith("pid=") else (B / "client.pid").read_text().strip())
+HEAD = '''var s = Game.ActiveScene; using var scope = s.Push(); const float U = 39.37008f; var me = s.GetAllComponents<PlayerController>().First( p => !p.IsProxy ); var F = System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic;
+Component Our( string n ) => s.GetAllObjects( true ).SelectMany( g => g.Components.GetAll( FindMode.EverythingInSelf ) ).First( q => q.GetType().Name == n ); string Say( Component c ) => (string)c.GetType().GetMethod( "Report", F ).Invoke( c, null );
+void Stand( Vector3 at, Vector3 look ) { me.WorldPosition = at; if ( me.Body.IsValid() ) me.Body.Velocity = 0; me.EyeAngles = Rotation.LookAt( look - (at + Vector3.Up * 64) ).Angles(); }
+async Task Use( int ms = 120 ) { Input.SetAction( "use", true ); await Task.Delay( ms ); Input.SetAction( "use", false ); await Task.Delay( 60 ); }
+string Hov() => me.Hovered.IsValid() ? me.Hovered.GameObject.Name : "nothing"; '''
+
+
+def cs(text, name="st"):
+    p = B / f"_{name}.cs"; p.write_text(HEAD + text, "utf-8"); return run(PID, "run_csharp", {"path": str(p)})
+
+
+w = sys.argv[1]
+if w == "state":
+    print(cs('''var bad = s.GetAllComponents<ModelRenderer>().Count( r => r.Model is null || r.Model.IsError ); return new { s.Name, host = Networking.IsHost, objects = s.GetAllObjects( false ).Count(), badModels = bad, players = s.GetAllComponents<PlayerController>().Count(), scripts = s.GetAllObjects( true ).SelectMany( g => g.Components.GetAll( FindMode.EverythingInSelf ) ).Select( c => c.GetType().Name ).Where( n => n.StartsWith( "Ironvale" ) ).GroupBy( n => n ).Select( g => $"{g.Key} x{g.Count()}" ).ToArray(), clones = s.Children.Where( g => g.NetworkMode == NetworkMode.Object ).GroupBy( g => g.Name.Split( " (" )[0] ).Select( g => $"{g.Key} x{g.Count()}" ).Take( 60 ).ToArray() };'''))
+elif w == "theater":
+    base = '''var c = Our( "IronvaleTheater" ); var keys = (List<GameObject>)c.GetType().GetProperty( "PostButtons" ).GetValue( c ); GameObject Key( string n ) => keys.First( k => k.Name == "Cinema key " + n ); void Go( string n ) { var k = Key( n ); var mid = k.Components.Get<ModelRenderer>().Bounds.Center; var p = Key( "play" ).WorldPosition + Key( "play" ).WorldRotation * new Vector3( 0, -1, 0 ) * 35; Stand( p.WithZ( 44.2f * U + 1 ), mid ); } '''
+    for key in ("screen", "lights", "play", "stop", "louder"):
+        cs(base + f'Go( "{key}" ); return 1;'); time.sleep(1.2)
+        print(key, cs(base + f'Go( "{key}" ); await Task.Delay( 250 ); var h = Hov(); var before = Say( c ); await Use(); await Task.Delay( 700 ); return $"looks at {{h}} | before: {{before}} | after: {{Say( c )}}";')); time.sleep(12 if key == "screen" else 1)
+    print("film", cs(base + 'c.GetType().GetMethod( "Ask" ).Invoke( c, new object[] { 10, "g4mHPeMGTJM" } ); await Task.Delay( 9000 ); return Say( c );'))
+    for key in ("pause", "play", "stop"):
+        cs(base + f'Go( "{key}" ); return 1;'); time.sleep(1); print(key, cs(base + f'Go( "{key}" ); await Task.Delay( 250 ); var h = Hov(); await Use(); await Task.Delay( 1500 ); return $"looks at {{h}} | {{Say( c )}}";')); time.sleep(1)
+elif w == "lift":
+    FIND = '''var calls = s.GetAllComponents<Sandbox.Mapping.Button>().Where( b => b.GameObject.Root.Name == "Elevators" ).ToArray(); var call = calls.OrderBy( b => (b.WorldPosition / U - new Vector3( -298.2f, -265, 44.4f )).Length ).First(); var mid = call.Components.Get<ModelRenderer>( FindMode.EverythingInSelfAndDescendants )?.Bounds.Center ?? call.WorldPosition; var leaves = s.GetAllObjects( true ).Where( g => g.Name.ToLower().Contains( "leaf" ) && g.Root.Name == "Elevators" && (g.WorldPosition - mid).Length < 170 ).ToArray(); string Leaves() => string.Join( " ", leaves.Select( g => $"{g.WorldPosition.x:0},{g.WorldPosition.y:0},{g.WorldPosition.z:0}" ) ); '''
+    print(cs(FIND + '''string h = "nothing"; foreach ( var d in new[] { Vector3.Forward, Vector3.Backward, Vector3.Left, Vector3.Right } ) { var p = mid + d * 36; var up = s.Trace.Ray( mid + d * 4, p ).Run(); if ( up.Hit ) continue; var fl = s.Trace.Ray( p, p - Vector3.Up * 90 ).Run(); if ( !fl.Hit ) continue; Stand( fl.EndPosition + Vector3.Up, mid ); await Task.Delay( 500 ); Stand( fl.EndPosition + Vector3.Up, mid ); await Task.Delay( 200 ); h = Hov(); if ( h != "nothing" ) break; } return $"button {call.GameObject.Name} at {mid / U}, looks at {h}, leaves {Leaves()}";'''))
+    print(subprocess.run(["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "press_key.ps1", "-key", "E", "-processId", PID], capture_output=True, text=True).stdout.strip())
+    for k in range(4): time.sleep(2.5); print(cs(FIND + 'return Leaves();'))
+elif w == "range":
+    print(cs('''var c = Our( "IronvaleRange" ); var targets = (List<GameObject>)c.GetType().GetProperty( "Targets" ).GetValue( c ); var kinds = (List<int>)c.GetType().GetProperty( "Kinds" ).GetValue( c ); var o = new List<string>(); o.Add( Say( c ) );
+foreach ( int k in new[] { 0, 1, 2 } ) { int i = kinds.IndexOf( k ); var t = targets[i]; var turn = t.WorldRotation; var mid = t.WorldTransform.PointToWorld( t.Components.Get<Prop>().Model.PhysicsBounds.Center ); var line = (Vector3)c.GetType().GetProperty( "Line" ).GetValue( c ); var from = mid + (line - mid).WithZ( 0 ).Normal * 300 + Vector3.Up * 20; var tr = s.Trace.Ray( from, mid + (mid - from).Normal * 20 ).WithCollisionRules( "bullet" ).IgnoreGameObjectHierarchy( me.GameObject ).Run();
+foreach ( var d in tr.GameObject?.Components.GetAll<Component.IDamageable>().ToArray() ?? Array.Empty<Component.IDamageable>() ) d.OnDamage( new DamageInfo { Damage = 30, Attacker = me.GameObject, Weapon = me.GameObject, Position = tr.HitPosition } ); await Task.Delay( 900 ); o.Add( $"kind {k}: shot hits {tr.GameObject?.Name}, turned {Rotation.Difference( turn, t.WorldRotation ).Angle():0} degrees" ); }
+o.Add( Say( c ) ); var keys = (List<GameObject>)c.GetType().GetProperty( "Keys" ).GetValue( c ); var b = keys[0]; var m = b.Components.Get<ModelRenderer>( FindMode.EverythingInSelfAndDescendants )?.Bounds.Center ?? b.WorldPosition; foreach ( var d in new[] { Vector3.Forward, Vector3.Backward, Vector3.Left, Vector3.Right, (Vector3.Forward + Vector3.Left).Normal, (Vector3.Backward + Vector3.Right).Normal, (Vector3.Forward + Vector3.Right).Normal, (Vector3.Backward + Vector3.Left).Normal } ) { var p = m + d * 36; var fl = s.Trace.Ray( p, p - Vector3.Up * 90 ).Run(); if ( !fl.Hit ) continue; Stand( fl.EndPosition + Vector3.Up, m ); await Task.Delay( 350 ); if ( Hov() == "nothing" ) continue; o.Add( "button: looks at " + Hov() ); await Use(); await Task.Delay( 1500 ); o.Add( Say( c ) ); break; } return string.Join( "\\n", o );'''))
+elif w == "clock":
+    print(cs('''var d = Our( "IronvaleDayNight" ); var o = new List<string> { Say( d ) }; var t = d.GetType().Assembly.GetTypes().First( q => q.Name == "IronvaleTime" ); foreach ( var n in new[] { "Night", "Day" } ) { t.GetMethod( n, System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.Public ).Invoke( null, null ); await Task.Delay( 2500 ); o.Add( n + ": " + Say( d ) ); } var pack = AppDomain.CurrentDomain.GetAssemblies().SelectMany( a => { try { return a.GetTypes(); } catch { return Type.EmptyTypes; } } ).Where( q => q.Name is "IronvalePack" or "SgPack" or "SgWords" ).Select( q => q.Name ).Distinct().ToArray(); o.Add( "menu types: " + string.Join( ", ", pack ) ); return string.Join( "\\n", o );'''))

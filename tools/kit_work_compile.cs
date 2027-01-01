@@ -1,0 +1,8 @@
+// Registers and compiles only the models of kit_work.py (and materials that changed), in runs of at most 25 s. Run again while "left" is above 0.
+var assets = Project.Current.GetAssetsPath(); var src = System.IO.File.ReadAllText( System.IO.Path.Combine( Project.Current.RootDirectory.FullName, "../tools/kit_work.py" ) ); var clock = System.Diagnostics.Stopwatch.StartNew();
+bool Old( string p ) => !System.IO.File.Exists( p + "_c" ) || System.IO.File.GetLastWriteTimeUtc( p + "_c" ) < System.IO.File.GetLastWriteTimeUtc( p );
+var files = System.IO.Directory.GetFiles( System.IO.Path.Combine( assets, "materials", "ironvale_kit" ), "*.vmat" ).Concat( System.IO.Directory.GetFiles( System.IO.Path.Combine( assets, "models", "ironvale_kit" ), "*.vmdl" ).Where( p => src.Contains( "\"" + System.IO.Path.GetFileNameWithoutExtension( p ) + "\"" ) ) ).ToArray();
+foreach ( var p in files ) if ( Editor.AssetSystem.FindByPath( p ) is null ) Editor.AssetSystem.RegisterFile( p );
+int done = 0; var bad = new List<string>(); foreach ( var p in files.Where( Old ).ToArray() ) { if ( clock.Elapsed.TotalSeconds > 25 ) break; cancellationToken.ThrowIfCancellationRequested(); if ( Editor.AssetSystem.FindByPath( p )?.Compile( true ) ?? false ) done++; else { bad.Add( System.IO.Path.GetFileName( p ) ); await System.Threading.Tasks.Task.Delay( 400 ); } }
+var err = files.Where( p => p.EndsWith( ".vmdl" ) && !Old( p ) ).Select( p => "models/ironvale_kit/" + System.IO.Path.GetFileName( p ) ).Where( p => Model.Load( p ) is not { IsError: false } ).ToArray();
+return new { done, left = files.Count( Old ), files = files.Length, bad = bad.Take( 12 ).ToArray(), err, seconds = clock.Elapsed.TotalSeconds };

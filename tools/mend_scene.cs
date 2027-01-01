@@ -4,7 +4,7 @@ int fixedFaces = 0, dropped = 0, added = 0, parts = 0; var byRoot = new SortedDi
 foreach ( var c in scene.GetAllComponents<MeshComponent>().ToArray() )
 {
 	cancellationToken.ThrowIfCancellationRequested(); if ( c.Mesh is null || c.GameObject.Root.Name == "Block" ) continue; var mesh = c.Mesh; var drawn = new HashSet<string>();
-	int tris = c.Model is null ? 0 : c.Model.GetIndices().Length / 3; if ( tris == 0 ) continue;
+	int tris = c.Model is null ? 0 : (c.Model.GetIndices()?.Length ?? 0) / 3; if ( tris == 0 ) continue;
 	for ( int t = 0; t < tris; t++ ) { var f = mesh.TriangleToFace( t ); if ( f.IsValid ) drawn.Add( f.ToString() ); }
 	var broken = mesh.FaceHandles.Where( f => !drawn.Contains( f.ToString() ) ).ToArray(); if ( broken.Length == 0 ) continue;
 	var jobs = broken.Select( f => (m: mesh.GetFaceMaterial( f ), p: mesh.GetFaceVertexPositions( f, Transform.Zero ).ToArray(), uv: mesh.GetFaceTextureCoords( f ).ToArray()) ).ToArray();

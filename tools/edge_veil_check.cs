@@ -1,0 +1,1 @@
+var s = Editor.SceneEditorSession.Active.Scene; var v = s.Children.Where( g => g.Name == "Sea Veil" ).ToArray(); return new { roots = v.Length, ring = v[0].Children.Select( g => $"{g.Name} on {g.Enabled}, net {g.NetworkMode}, child {string.Join( ",", g.Children.Select( q => q.Name ) )}" ), script = string.Join( ",", v[0].Components.GetAll().Select( c => c.GetType().Name ) ) };

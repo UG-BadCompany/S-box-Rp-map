@@ -1,0 +1,4 @@
+﻿// Saves the open PLAY scene (after water_play.cs or the far shells), then run compile_play.cs. Never for the master: that is save.cs.
+if ( Game.IsPlaying ) throw new Exception( "stop play mode first" ); var ses = Editor.SceneEditorSession.Active; if ( ses.Scene.Source?.ResourcePath != "scenes/ironvale_play.scene" ) throw new Exception( "open scenes/ironvale_play.scene" );
+var file = Editor.AssetSystem.FindByPath( "scenes/ironvale_play.scene" ).AbsolutePath; var before = System.IO.File.GetLastWriteTimeUtc( file ); ses.HasUnsavedChanges = true; ses.Save( false ); var info = new System.IO.FileInfo( file );
+if ( info.LastWriteTimeUtc <= before ) throw new Exception( "not written" ); return new { megabytes = info.Length / 1048576f, objects = ses.Scene.GetAllObjects( false ).Count(), water = string.Join( ", ", ses.Scene.GetAllComponents<WaterBody>().Select( w => w.GameObject.Name ) ) };

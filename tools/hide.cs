@@ -1,5 +1,5 @@
 // Experiment on the test client only. .build/hide.txt: "none", "root:<name>" or "indoor" (props with a roof close above them).
-var s = Game.ActiveScene; var mode = System.IO.File.ReadAllText( @"C:\Users\thoma\Desktop\buildrp map\.build\hide.txt" ).Trim(); int hidden = 0;
+var s = Game.ActiveScene; var mode = System.IO.File.ReadAllText( @"C:\Users\USER\Desktop\buildrp map\.build\hide.txt" ).Trim(); int hidden = 0;
 foreach ( var r in s.GetAllObjects( true ).SelectMany( g => g.Components.GetAll<ModelRenderer>( FindMode.EverythingInSelf ) ).ToArray() )
 {
 	bool hide = false; if ( r.Model is null ) continue;

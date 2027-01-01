@@ -1,0 +1,7 @@
+// Counts the hung signs and what they cost; reads only. In the master or, after a bake, in the play scene.
+var s = Editor.SceneEditorSession.Active.Scene; var root = s.Children.FirstOrDefault( g => g.Name == "Signs" ); if ( root is null ) return "no root Signs";
+var r = root.GetAllObjects( true ).Select( g => g.Components.Get<ModelRenderer>() ).Where( q => q is not null ).ToArray(); var any = System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic;
+var sw = typeof( Model ).GetMethod( "GetLodSwitchDistances", any ); long near = 0; var levels = new Dictionary<int, int>(); int error = 0, mats = 0;
+foreach ( var q in r ) { if ( q.Model is null || q.Model.IsError ) { error++; continue; } near += (q.Model.GetIndices()?.Length ?? 0) / 3; mats = Math.Max( mats, q.Model.Materials.Length ); int n = ((float[])sw.Invoke( q.Model, null )).Length; levels[n] = levels.GetValueOrDefault( n ) + 1; }
+var texts = s.GetAllObjects( false ).SelectMany( g => g.Components.GetAll<TextRenderer>( FindMode.EverythingInSelf ) ).ToArray();
+return new { scene = s.Source?.ResourcePath, objects = r.Length, error, mostMaterials = mats, trianglesNear = near, levels = string.Join( ", ", levels.Select( q => $"{q.Value} with {q.Key} levels" ) ), shadows = r.Count( q => q.RenderType != ModelRenderer.ShadowRenderType.Off ), liveTexts = texts.Count( t => t.Enabled ), switchedOff = texts.Count( t => !t.Enabled ) };

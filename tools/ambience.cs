@@ -48,7 +48,7 @@ foreach ( var (x, y) in new[] { (-850f, 455f), (-850f, 560f), (-850f, 655f) } ) 
 Ball( "suburb", 940, -840, 110 );
 foreach ( var (x, y, r) in new[] { (392f, -44f, 110f), (345f, -235f, 100f), (515f, -255f, 80f), (985f, -345f, 150f), (960f, -165f, 80f) } ) Ball( "industry", x, y, r );
 for ( float x = -1000; x <= 1100; x += 150 ) { float y = -700; while ( y > -1230 && Ground( x, y ) > 9.5f ) y -= 5; Ball( "coast", x, y, 125 ); }
-Ball( "coast", 210, -915, 150 ); Ball( "coast", -70, -905, 100 );
+Ball( "coast", 210, -915, 150 ); Ball( "coast", 445, -915, 130 ); Ball( "coast", -70, -905, 100 );
 foreach ( var (x, y) in new[] { (900f, 745f), (790f, 745f), (1000f, 745f), (900f, 850f), (900f, 640f) } ) Ball( "lake", x, y, 125 );
 foreach ( var (x, y, r) in new[] { (1045f, 380f, 130f), (650f, 300f, 180f), (620f, 650f, 170f), (0f, 300f, 200f), (650f, -500f, 200f) } ) Ball( "mountain", x, y, r );
 foreach ( var (x, y, r) in new[] { (-900f, -770f, 170f), (-866f, -600f, 170f), (-1080f, -800f, 180f), (-800f, -930f, 110f), (-640f, -700f, 170f) } ) Ball( "desert", x, y, r );

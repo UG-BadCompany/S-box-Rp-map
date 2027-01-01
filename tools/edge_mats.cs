@@ -1,0 +1,1 @@
+var t = ResourceLibrary.Get<TerrainStorage>( "terrain/ironvale.terrain" ); return t.Materials.Select( ( m, i ) => i + " " + m.ResourcePath + " " + string.Join( " ", m.GetType().GetProperties().Where( p => p.PropertyType == typeof( float ) || p.PropertyType == typeof( bool ) ).Select( p => p.Name + "=" + p.GetValue( m ) ) ) );

@@ -1,13 +1,13 @@
 {
   "Maps": {
-    "$blob": "88a0f237-b5f7-8b83-bd97-70b332c8e2d7"
+    "$blob": "cff6fe8e-437e-8eba-af41-07b91f54319f"
   },
   "Resolution": 2048,
   "TerrainSize": 100787.41,
   "TerrainHeight": 13385.827,
   "Materials": [
     {
-      "Id": "f6615cad-e5d2-4930-b95d-201c8d92e88d",
+      "Id": "219f9727-0fe1-4b4c-8372-4d46cb7c0841",
       "Path": "materials/terrain/terrain_grass_a.tmat"
     },
     {
@@ -15,8 +15,8 @@
       "Path": "materials/terrain/terrain_grass_b.tmat"
     },
     {
-      "Id": "e5b56dab-f2c4-43dd-8fd9-bc8c3630b6a0",
-      "Path": "materials/terrain/terrain_cliff_a.tmat"
+      "Id": "39640a33-d232-40ad-807b-804eb03eb617",
+      "Path": "materials/ironvale_terrain/ironvale_rock.tmat"
     },
     {
       "Id": "9d52016a-744d-45a8-b9d8-248188769b8c",
@@ -45,6 +45,18 @@
     {
       "Id": "51c041ff-92b3-44a1-a2a2-22f4deeaab7f",
       "Path": "materials/ironvale_terrain/ironvale_sand.tmat"
+    },
+    {
+      "Id": "ec098f9e-e870-4745-a772-cbfcb584ea5e",
+      "Path": "materials/ironvale_terrain/ironvale_scree.tmat"
+    },
+    {
+      "Id": "c3dd2001-2e1f-4330-b9f3-b785bc4076af",
+      "Path": "materials/ironvale_terrain/ironvale_mud_wide.tmat"
+    },
+    {
+      "Id": "3f77f9c6-40a8-4cc7-ba1d-9c5a9e467320",
+      "Path": "materials/ironvale_terrain/ironvale_snow_wide.tmat"
     }
   ],
   "MaterialSettings": {
@@ -63,7 +75,6 @@
   },
   "ResourceVersion": 3,
   "__references": [
-    "facepunch.terrain_cliff_a#441293",
     "facepunch.terrain_dirt_a_rocky#441295",
     "facepunch.terrain_dirt_b#441296",
     "facepunch.terrain_grass_a#441298",

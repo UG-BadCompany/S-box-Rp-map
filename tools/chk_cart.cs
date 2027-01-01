@@ -1,0 +1,12 @@
+// Read-only: would a mine cart fit along the whole track? A box of the cart's own size on every sleeper.
+var scene = Editor.SceneEditorSession.Active.Scene; const float U = 39.37008f; var o = new List<string>(); var mine = scene.Children.First( g => g.Name == "Copperhead Mine" ); string S( Vector3 v ) => $"{v.x / U:0.0},{v.y / U:0.0},{v.z / U:0.0}";
+var cart = mine.GetAllObjects( true ).Select( g => g.Components.Get<ModelRenderer>() ).First( m => m?.Model?.Name.Contains( "minecart_full" ) ?? false ); var mb = cart.Model.Bounds; float wide = MathF.Min( mb.Size.x, mb.Size.y ) / 2, tall = mb.Size.z; o.Add( $"cart {mb.Size / U}" );
+var carts = mine.GetAllObjects( true ).Where( g => g.Components.Get<ModelRenderer>()?.Model?.Name is string n && (n.Contains( "minecart" ) || n.Contains( "buffer" )) ).ToHashSet(); int all = 0; var bad = new Dictionary<string, (int n, float least, Vector3 at)>();
+foreach ( var g in mine.GetAllObjects( true ).Where( g => g.Name == "track" ) ) { var mc = g.Components.Get<MeshComponent>(); foreach ( var f in mc.Mesh.FaceHandles )
+{
+	var v = mc.Mesh.GetFaceVertexPositions( f, mc.WorldTransform ).ToArray(); if ( v.Length != 4 ) continue; float a = (v[1] - v[0]).Length / U, b = (v[2] - v[1]).Length / U; var n = Vector3.Cross( v[1] - v[0], v[2] - v[0] ).Normal; if ( n.z < .8f || MathF.Max( a, b ) < .8f || MathF.Max( a, b ) > 1.6f || MathF.Min( a, b ) > .35f ) continue; all++;
+	var c = (v[0] + v[1] + v[2] + v[3]) / 4; var across = (a > b ? v[1] - v[0] : v[2] - v[1]).Normal; float least = 99; string who = "";
+	foreach ( var s in new[] { 1f, -1f } ) foreach ( var z in new[] { 14f, 24f, 36f } ) foreach ( var t in scene.Trace.Ray( c + Vector3.Up * z, c + Vector3.Up * z + across * s * 60 ).RunAll() ) { if ( t.GameObject is null || t.GameObject == g || carts.Contains( t.GameObject ) || t.GameObject.Name == "track" ) continue; if ( t.Distance < least ) { least = t.Distance; who = t.GameObject.Name.StartsWith( "Rock" ) ? "rock" : t.GameObject.Name; } break; }
+	if ( least < wide ) { var k = $"{g.Parent.Name}: {who} around {MathF.Round( c.x / U / 12 ) * 12:0},{MathF.Round( c.y / U / 12 ) * 12:0}"; var q = bad.GetValueOrDefault( k, (0, 99, default) ); bad[k] = (q.n + 1, MathF.Min( q.least, least / U ), least / U < q.least ? c : q.at); }
+} }
+o.Add( $"{all} sleepers, half a cart is {wide / U:0.00} m wide" ); foreach ( var q in bad.OrderBy( q => q.Value.least ) ) o.Add( $"{q.Value.n} sleepers, {q.Key}: only {q.Value.least:0.00} m from the middle of the track at {S( q.Value.at )}" ); return string.Join( "\n", o );

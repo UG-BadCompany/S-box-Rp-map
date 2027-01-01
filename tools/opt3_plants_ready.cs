@@ -1,0 +1,4 @@
+// Read only: are the light plants compiled? And were the old painted ones solid (collision per copy)? python sb.py cs opt3_plants_ready.cs
+var o = new List<string>(); foreach ( var n in new[] { "oak_forest_a", "oak_forest_b", "oak_forest_scrub", "oak_forest_bush" } ) { var a = Editor.AssetSystem.FindByPath( $"models/ironvale_kit/{n}.vmdl" ); if ( a is null ) { o.Add( n + ": the editor does not know it yet" ); continue; } var m = Model.Load( $"models/ironvale_kit/{n}.vmdl" ); o.Add( $"{n}: compiled {a.IsCompiled}, error {m?.IsError}, {(m?.Bounds.Size ?? default) / 39.37f} m, solid parts {m?.Physics?.Parts.Count}" ); }
+var st = Editor.SceneEditorSession.Active.Scene.GetSystem<Sandbox.Clutter.ClutterGridSystem>().Storage; foreach ( var n in new[] { "oak_tree_3", "weed_tree_large" } ) { var l = st.GetInstances( $"models/props/nature/weeds/{n}.vmdl" ); o.Add( $"{n}: {l.Count} painted, solid {l.Count( q => q.EnablePhysics )}" ); }
+return o;

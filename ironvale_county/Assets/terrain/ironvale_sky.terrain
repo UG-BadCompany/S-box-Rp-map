@@ -1,0 +1,88 @@
+{
+  "Maps": {
+    "$blob": "abfedcab-7ef0-8944-8285-d4b6f39aaeea"
+  },
+  "Resolution": 2048,
+  "TerrainSize": 50393.703,
+  "TerrainHeight": 3690.9448,
+  "Materials": [
+    {
+      "Id": "219f9727-0fe1-4b4c-8372-4d46cb7c0841",
+      "Path": "materials/terrain/terrain_grass_a.tmat"
+    },
+    {
+      "Id": "831cf94c-7c47-41fb-8db4-52d7440df858",
+      "Path": "materials/terrain/terrain_grass_b.tmat"
+    },
+    {
+      "Id": "39640a33-d232-40ad-807b-804eb03eb617",
+      "Path": "materials/ironvale_terrain/ironvale_rock.tmat"
+    },
+    {
+      "Id": "9d52016a-744d-45a8-b9d8-248188769b8c",
+      "Path": "materials/terrain/terrain_dirt_a_rocky.tmat"
+    },
+    {
+      "Id": "e06940de-738a-47f6-b1ab-6727d820b355",
+      "Path": "materials/terrain/terrain_gravel_a.tmat"
+    },
+    {
+      "Id": "00000000-0000-0000-0200-0000fc000000",
+      "Path": "materials/terrain/terrain_leaves.tmat"
+    },
+    {
+      "Id": "dcc7751f-60e1-4bb5-9dad-e389f7f9ec2a",
+      "Path": "materials/terrain/terrain_riverbed.tmat"
+    },
+    {
+      "Id": "b12e569e-3003-41cb-8364-90b53a0b2040",
+      "Path": "materials/terrain/terrain_dirt_b.tmat"
+    },
+    {
+      "Id": "dd3a34cb-0172-4de8-bb20-38f48f721d17",
+      "Path": "materials/terrain/terrain_soil.tmat"
+    },
+    {
+      "Id": "51c041ff-92b3-44a1-a2a2-22f4deeaab7f",
+      "Path": "materials/ironvale_terrain/ironvale_sand.tmat"
+    },
+    {
+      "Id": "ec098f9e-e870-4745-a772-cbfcb584ea5e",
+      "Path": "materials/ironvale_terrain/ironvale_scree.tmat"
+    },
+    {
+      "Id": "d34c356c-8095-4283-b398-af76d92ffbad",
+      "Path": "materials/ironvale_terrain/ironvale_mud.tmat"
+    },
+    {
+      "Id": "c99d9fe4-37b8-4e52-85ce-5acb6d5946bb",
+      "Path": "materials/ironvale_terrain/ironvale_snow.tmat"
+    }
+  ],
+  "MaterialSettings": {
+    "HeightBlendEnabled": true,
+    "HeightBlendSharpness": 0.25,
+    "Sampler": {
+      "Filter": "Anisotropic",
+      "AddressModeU": "Wrap",
+      "AddressModeV": "Wrap",
+      "AddressModeW": "Wrap",
+      "MipLodBias": 0,
+      "MaxAnisotropy": 8,
+      "BorderColor": "0,0,0,0",
+      "Index": 2
+    }
+  },
+  "ResourceVersion": 3,
+  "__references": [
+    "facepunch.terrain_dirt_a_rocky#441295",
+    "facepunch.terrain_dirt_b#441296",
+    "facepunch.terrain_grass_a#441298",
+    "facepunch.terrain_grass_b#441299",
+    "facepunch.terrain_gravel_a#441301",
+    "facepunch.terrain_leaves#441303",
+    "facepunch.terrain_riverbed#441302",
+    "facepunch.terrain_soil#441308"
+  ],
+  "__version": 3
+}

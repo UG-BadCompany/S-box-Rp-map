@@ -1,0 +1,5 @@
+// Read only: writes every model of the four area roots with its place to .build/sec_snap_<n>.txt (n from .build/sec_snap.txt), to see what a re-run of the area scripts changes.
+var dir = System.IO.Path.Combine( Project.Current.RootDirectory.FullName, "../.build/" ); var n = System.IO.File.ReadAllText( dir + "sec_snap.txt" ).Trim(); var o = new List<string>();
+foreach ( var r in scene.GetAllComponents<ModelRenderer>() ) { var root = r.GameObject.Root.Name; if ( root is not ("Sable Heights" or "Harlan Village" or "Harlan Flats" or "Birch Road") ) continue; var p = r.WorldPosition / U; o.Add( $"{root}|{System.IO.Path.GetFileNameWithoutExtension( r.Model?.ResourcePath )}:{r.MaterialGroup}|{p.x:0.00},{p.y:0.00},{p.z:0.00}|{r.WorldRotation.Yaw():0}" ); }
+foreach ( var m in scene.GetAllComponents<MeshComponent>() ) { var root = m.GameObject.Root.Name; if ( root is "Sable Heights" or "Harlan Village" or "Harlan Flats" or "Birch Road" && m.Mesh is not null ) o.Add( $"{root}|mesh {m.GameObject.Name}|{m.Mesh?.FaceHandles.Count()}" ); }
+o.Sort(); System.IO.File.WriteAllLines( dir + $"sec_snap_{n}.txt", o ); return o.Count;
