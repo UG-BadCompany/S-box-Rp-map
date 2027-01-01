@@ -1,0 +1,31 @@
+{
+  "guid": "bd6ff939-a72e-4b61-8790-f497050ca3e6",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Well Covered",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "well_covered",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.cliff_rock_b#440778",
+        "facepunch.cliff_rock_a#440776"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

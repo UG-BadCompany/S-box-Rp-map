@@ -1,0 +1,30 @@
+{
+  "guid": "2958dc86-270b-4161-84b2-6598f68ac0d0",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Wagon Hopper",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "wagon_hopper",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.cliff_rock_a#440776"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}
