@@ -1,3 +1,30 @@
 {
-  "guid": "12e38dbc-12f5-4162-92ad-316effd7cc27"
+  "guid": "12e38dbc-12f5-4162-92ad-316effd7cc27",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "4080Fee 3B 7Fb 95F 4",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "4080fee3b7fb95f4",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_painted_asphalt#440973"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

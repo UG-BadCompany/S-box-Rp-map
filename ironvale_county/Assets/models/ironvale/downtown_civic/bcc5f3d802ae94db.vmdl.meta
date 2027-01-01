@@ -1,3 +1,30 @@
 {
-  "guid": "0d339309-fa45-41cb-8bd1-82d9a264bd2d"
+  "guid": "0d339309-fa45-41cb-8bd1-82d9a264bd2d",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Bcc 5F 3D 802Ae 94Db",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "bcc5f3d802ae94db",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.woodenflooringc#441439"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

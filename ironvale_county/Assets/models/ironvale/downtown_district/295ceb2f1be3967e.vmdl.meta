@@ -1,0 +1,33 @@
+{
+  "guid": "cd30f81f-6d93-4249-82f4-fc758e0c2527",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "295Ceb 2F 1Be 3967E",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "295ceb2f1be3967e",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.roof_bitumen_panels#441265",
+        "facepunch.woodenflooringa#441433",
+        "facepunch.floortilec#440991",
+        "facepunch.concrete_pol_01#440788"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

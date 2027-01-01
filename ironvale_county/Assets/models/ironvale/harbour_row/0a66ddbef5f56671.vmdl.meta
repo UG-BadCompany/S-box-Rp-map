@@ -1,0 +1,31 @@
+{
+  "guid": "7730b768-e984-4fb3-975e-bf69ea4f27d5",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "0A 66Ddbef 5F 56671",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "0a66ddbef5f56671",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.roof_tile_a#441012",
+        "facepunch.wood_trim_painted#441400"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

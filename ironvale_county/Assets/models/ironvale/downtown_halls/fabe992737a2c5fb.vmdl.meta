@@ -1,0 +1,30 @@
+{
+  "guid": "f8a1e58b-de3e-4068-8b38-207d4e8a94fc",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Fabe 992737A 2C 5Fb",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "fabe992737a2c5fb",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.woodenflooringc#441439"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

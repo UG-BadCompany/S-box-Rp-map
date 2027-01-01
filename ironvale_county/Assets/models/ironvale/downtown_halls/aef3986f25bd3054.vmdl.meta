@@ -1,0 +1,30 @@
+{
+  "guid": "2df3bfca-0063-4df1-8649-e58bd8082446",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Aef 3986F 25Bd 3054",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "aef3986f25bd3054",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.concrete_pol_01#440788"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

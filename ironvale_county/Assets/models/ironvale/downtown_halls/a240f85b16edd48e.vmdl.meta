@@ -1,0 +1,30 @@
+{
+  "guid": "a3e0493c-7526-4190-9a86-82299fb70bb8",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "A 240F 85B 16Edd 48E",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "a240f85b16edd48e",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.glass_opaque_a#465353"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

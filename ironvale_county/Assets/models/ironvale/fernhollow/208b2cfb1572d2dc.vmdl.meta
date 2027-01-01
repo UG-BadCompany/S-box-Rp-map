@@ -1,0 +1,33 @@
+{
+  "guid": "cb0ae835-60c4-40b2-bec0-d873a95eda15",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "208B 2Cfb 1572D 2Dc",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "208b2cfb1572d2dc",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wall_brick_new#441067",
+        "facepunch.floortilec#440991",
+        "facepunch.concrete_aggregate#440786",
+        "facepunch.plasterbark#441255"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

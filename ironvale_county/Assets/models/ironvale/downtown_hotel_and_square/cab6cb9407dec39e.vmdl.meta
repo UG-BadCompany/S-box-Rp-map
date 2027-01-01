@@ -1,0 +1,30 @@
+{
+  "guid": "6562c618-84fc-4ae4-af32-926dd214c6af",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Cab 6Cb 9407Dec 39E",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "cab6cb9407dec39e",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.concrete_aggregate#440786"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

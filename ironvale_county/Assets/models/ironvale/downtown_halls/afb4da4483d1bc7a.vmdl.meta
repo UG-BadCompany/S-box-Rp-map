@@ -1,0 +1,30 @@
+{
+  "guid": "ae9e50d0-dcc2-46ab-ab0f-cf93ddc62c5c",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Afb 4Da 4483D 1Bc 7A",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "afb4da4483d1bc7a",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_a#441100"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

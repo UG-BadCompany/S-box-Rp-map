@@ -1,0 +1,47 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "PhysicsShapeList"
+				children = 
+				[
+					{
+						_class = "PhysicsMeshFromRender"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[ { _class = "RenderPrimitiveMesh" name = "gone" physics_hint = "None" mesh = {
+vertices_stream_data = { num_values = 3 streams = [ { name = "position" type = "position_3d" values = [ [ 88.4825, -318.8977, 152.9529 ], [ 88.6825, -318.8977, 152.9529 ], [ 88.5825, -318.8977, 153.1529 ] ] }, ] }
+face_vertices_stream_data = { num_values = 3 streams = [ { name = "normal" type = "normal_3d" values = [ [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ 0.0, 0.0 ], [ 1.0, 0.0 ], [ 0.5, 1.0 ] ] }, ] }
+face_groups = [ "materials/roofing/roof_bitumen_panels.vmat" ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2 ] } ] }
+}, 
+					{ _class = "RenderPrimitiveMesh"
+						name = "m0" physics_hint = "Mesh" mesh = {
+vertices_stream_data = { num_values = 8 streams = [ { name = "position" type = "position_3d" values = [ [ -15.748047, -15.748016, 8.661377 ], [ 566.928711, -15.748016, 8.661377 ], [ 566.928711, 488.188965, 8.661377 ], [ -15.748047, 488.188965, 8.661377 ], [ -389.763672, -1125.984375, 297.244385 ], [ 62.991211, -1125.984375, 297.244385 ], [ 62.991211, -968.503906, 297.244385 ], [ -389.763672, -968.503906, 297.244385 ] ] }, ] }
+face_vertices_stream_data = { num_values = 8 streams = [ { name = "normal" type = "normal_3d" values = [ [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ -77.632874, 3.813976 ], [ -73.080711, 3.813976 ], [ -73.080711, -0.123031 ], [ -77.632874, -0.123031 ], [ -80.554871, 12.487698 ], [ -77.017723, 12.487698 ], [ -77.017723, 11.257381 ], [ -80.554871, 11.257381 ] ] }, ] }
+face_groups = [ "materials/roofing/roof_bitumen_panels.vmat", "materials/dev/reflectivity_30.vmat", ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2, 3 ] }, { group_index = 0 vertices = [ 4, 5, 6, 7 ] } ] } },
+]
+			},
+		{ _class = "BodyGroupList" children = [ { _class = "BodyGroup" name = "far" children = [ { _class = "BodyGroupChoice" name = "nothing" meshes = [ ] }, { _class = "BodyGroupChoice" name = "dot" meshes = [ "gone", ] }, ] }, ] },
+{ _class = "LODGroupList" children = [ { _class = "LODGroup" switch_threshold = 0.0 meshes = [ "m0", ] }, { _class = "LODGroup" switch_threshold = 481.7 meshes = [ "gone", ] }, ] },
+]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}

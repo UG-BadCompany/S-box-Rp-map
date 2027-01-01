@@ -1,0 +1,30 @@
+{
+  "guid": "cd818afc-de42-42ad-9d64-45ee2d599efc",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Bfb 178E 04E 500D 24",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "bfb178e04e500d24",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_trim_painted#441400"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

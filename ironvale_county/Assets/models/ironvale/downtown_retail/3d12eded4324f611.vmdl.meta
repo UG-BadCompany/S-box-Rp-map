@@ -1,0 +1,31 @@
+{
+  "guid": "bbeb5b8b-d4e5-4aba-aa3b-c950c84227dd",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "3D 12Eded 4324F 611",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "3d12eded4324f611",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_painted_asphalt#440973",
+        "facepunch.metal_painted_c#441002"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

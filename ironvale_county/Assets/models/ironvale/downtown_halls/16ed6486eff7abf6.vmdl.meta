@@ -1,0 +1,30 @@
+{
+  "guid": "fe649a55-7a80-4892-bfaf-9f05253f75c9",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "16Ed 6486Eff 7Abf 6",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "16ed6486eff7abf6",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_painted_c#441002"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

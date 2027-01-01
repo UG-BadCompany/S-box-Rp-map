@@ -1,0 +1,31 @@
+{
+  "guid": "ab144b63-bb2c-4349-891f-5788f47b8a4e",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ade 05E 338C 2E 2618",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ade05e338c2e2618",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_painted_c#441002",
+        "facepunch.floor_painted_asphalt#440973"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

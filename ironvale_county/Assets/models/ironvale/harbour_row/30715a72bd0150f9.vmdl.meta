@@ -1,0 +1,30 @@
+{
+  "guid": "f7ff3ec8-3e0e-47f0-adc4-59d9e8e804b2",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "30715A 72Bd 0150F 9",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "30715a72bd0150f9",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.stone_brick_tile_01#441286"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

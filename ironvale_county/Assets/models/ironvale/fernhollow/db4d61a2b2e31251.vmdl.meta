@@ -1,0 +1,30 @@
+{
+  "guid": "8789c45a-25ee-4b35-877a-817c5eadabba",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Db 4D 61A 2B 2E 31251",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "db4d61a2b2e31251",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.plasterbark#441255"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

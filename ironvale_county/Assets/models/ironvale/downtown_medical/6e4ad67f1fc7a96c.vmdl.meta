@@ -1,3 +1,30 @@
 {
-  "guid": "0ba6e840-494b-4828-8148-2ba087697a56"
+  "guid": "0ba6e840-494b-4828-8148-2ba087697a56",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "6E 4Ad 67F 1Fc 7A 96C",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "6e4ad67f1fc7a96c",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.roof_metal_panels_a1_hs#441205"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

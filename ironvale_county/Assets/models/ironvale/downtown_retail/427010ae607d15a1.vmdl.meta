@@ -1,4 +1,5 @@
 {
+  "guid": "5781c781-36ec-4cab-9051-4102cc3856f6",
   "publish": {
     "Enabled": false,
     "ProjectConfig": {
@@ -13,8 +14,8 @@
       "PublishUsedAssetsOnly": false,
       "PackageReferences": null,
       "EditorReferences": [
-        "facepunch.glass_opaque_a#465353",
-        "facepunch.fridge#441833"
+        "facepunch.fridge#441833",
+        "facepunch.glass_opaque_a#465353"
       ],
       "Mounts": null,
       "IsStandaloneOnly": false,
@@ -26,6 +27,5 @@
       }
     },
     "HammerAutoPackageReferences": null
-  },
-  "guid": "5781c781-36ec-4cab-9051-4102cc3856f6"
+  }
 }

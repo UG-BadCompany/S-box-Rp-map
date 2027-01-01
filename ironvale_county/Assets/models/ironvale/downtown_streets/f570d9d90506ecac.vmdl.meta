@@ -1,0 +1,30 @@
+{
+  "guid": "30e46905-63a3-4a07-9a85-ab550cb5073e",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "F 570D 9D 90506Ecac",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "f570d9d90506ecac",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.conc_pol_pnt_01#440793"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "guid": "ee49ff57-cf3c-4ef8-b88d-1b2d98542c5a",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "E 6134060Fbd 812B 7",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "e6134060fbd812b7",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.woodenflooringa#441433",
+        "facepunch.wood_trim_painted#441400",
+        "facepunch.wood_trim_03#441396",
+        "facepunch.wood_trim_weathered_blend_01#441407",
+        "facepunch.wood_trim_weathered_blend_02#441406",
+        "facepunch.metal_trim_galvanized#441358"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

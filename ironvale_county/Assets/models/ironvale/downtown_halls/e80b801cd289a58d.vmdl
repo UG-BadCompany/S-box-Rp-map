@@ -1,0 +1,47 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "PhysicsShapeList"
+				children = 
+				[
+					{
+						_class = "PhysicsMeshFromRender"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[ { _class = "RenderPrimitiveMesh" name = "gone" physics_hint = "None" mesh = {
+vertices_stream_data = { num_values = 3 streams = [ { name = "position" type = "position_3d" values = [ [ 41.2384, 39.3700, -28.4448 ], [ 41.4384, 39.3700, -28.4448 ], [ 41.3384, 39.3700, -28.2448 ] ] }, ] }
+face_vertices_stream_data = { num_values = 3 streams = [ { name = "normal" type = "normal_3d" values = [ [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ 0.0, 0.0 ], [ 1.0, 0.0 ], [ 0.5, 1.0 ] ] }, ] }
+face_groups = [ "materials/generic/floor_dirt_a.vmat" ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2 ] } ] }
+}, 
+					{ _class = "RenderPrimitiveMesh"
+						name = "m0" physics_hint = "Mesh" mesh = {
+vertices_stream_data = { num_values = 20 streams = [ { name = "position" type = "position_3d" values = [ [ -11.810547, -877.952881, -19.685059 ], [ 90.550781, -877.952881, -19.685059 ], [ 90.550781, -775.590576, -19.685059 ], [ -11.810547, -775.590576, -19.685059 ], [ -11.810547, 854.33075, -19.685059 ], [ 90.550781, 854.33075, -19.685059 ], [ 90.550781, 956.692871, -19.685059 ], [ -11.810547, 956.692871, -19.685059 ], [ -988.188477, 248.031494, -37.20459 ], [ -767.716797, 248.031494, -37.20459 ], [ -767.716797, 444.881836, -37.20459 ], [ -988.188477, 444.881836, -37.20459 ], [ -696.851562, -539.370117, -37.20459 ], [ -500.000977, -539.370117, -37.20459 ], [ -500.000977, -318.897705, -37.20459 ], [ -696.851562, -318.897705, -37.20459 ], [ 850.392578, 145.669312, -37.20459 ], [ 1070.865234, 145.669312, -37.20459 ], [ 1070.865234, 342.519653, -37.20459 ], [ 850.392578, 342.519653, -37.20459 ] ] }, ] }
+face_vertices_stream_data = { num_values = 20 streams = [ { name = "normal" type = "normal_3d" values = [ [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ -85.29158, 20.70005 ], [ -84.491882, 20.70005 ], [ -84.491882, 19.900343 ], [ -85.29158, 19.900343 ], [ -85.29158, 7.166584 ], [ -84.491882, 7.166584 ], [ -84.491882, 6.36688 ], [ -85.29158, 6.36688 ], [ -94.406242, 12.09375 ], [ -92.65625, 12.09375 ], [ -92.65625, 10.53125 ], [ -94.406242, 10.53125 ], [ -92.09375, 18.34375 ], [ -90.53125, 18.34375 ], [ -90.53125, 16.59375 ], [ -92.09375, 16.59375 ], [ -79.8125, 12.90625 ], [ -78.0625, 12.90625 ], [ -78.0625, 11.34375 ], [ -79.8125, 11.34375 ] ] }, ] }
+face_groups = [ "materials/generic/floor_dirt_a.vmat", "materials/dev/reflectivity_30.vmat", "materials/concrete/floor/concrete_polished_01.vmat", ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2, 3 ] }, { group_index = 0 vertices = [ 4, 5, 6, 7 ] }, { group_index = 2 vertices = [ 8, 9, 10, 11 ] }, { group_index = 2 vertices = [ 12, 13, 14, 15 ] }, { group_index = 2 vertices = [ 16, 17, 18, 19 ] } ] } },
+]
+			},
+		{ _class = "BodyGroupList" children = [ { _class = "BodyGroup" name = "far" children = [ { _class = "BodyGroupChoice" name = "nothing" meshes = [ ] }, { _class = "BodyGroupChoice" name = "dot" meshes = [ "gone", ] }, ] }, ] },
+{ _class = "LODGroupList" children = [ { _class = "LODGroup" switch_threshold = 0.0 meshes = [ "m0", ] }, { _class = "LODGroup" switch_threshold = 416.4 meshes = [ "gone", ] }, ] },
+]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}

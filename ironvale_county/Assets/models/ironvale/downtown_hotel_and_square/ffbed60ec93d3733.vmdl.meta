@@ -1,0 +1,30 @@
+{
+  "guid": "4bb28460-44de-4c22-9d8f-b94c9f6285e5",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ffbed 60Ec 93D 3733",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ffbed60ec93d3733",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_painted_asphalt#440973"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

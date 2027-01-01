@@ -1,0 +1,176 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "RenderMeshList"
+				children = 
+				[ { _class = "RenderPrimitiveMesh" name = "gone" physics_hint = "None" mesh = {
+vertices_stream_data = { num_values = 3 streams = [ { name = "position" type = "position_3d" values = [ [ 118.3404, 292.4956, 6.1222 ], [ 118.5404, 292.4956, 6.1222 ], [ 118.4404, 292.4956, 6.3222 ] ] }, ] }
+face_vertices_stream_data = { num_values = 3 streams = [ { name = "normal" type = "normal_3d" values = [ [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ 0.0, 0.0 ], [ 1.0, 0.0 ], [ 0.5, 1.0 ] ] }, ] }
+face_groups = [ "materials/concrete/floor/concrete_polished_painted_01.vmat" ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2 ] } ] }
+}, 
+					{
+						_class = "RenderPrimitiveMesh"
+						name = "m0"
+						physics_hint = "None"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 24
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ -1033.464844, -387.795898, 6.122192 ],
+											[ -974.410156, -387.795898, 6.122192 ],
+											[ -974.410156, -321.849609, 6.122192 ],
+											[ -1033.464844, -321.849609, 6.122192 ],
+											[ 679.134766, -321.849609, 6.122192 ],
+											[ 738.189453, -321.849609, 6.122192 ],
+											[ 738.189453, -255.905273, 6.122192 ],
+											[ 679.134766, -255.905273, 6.122192 ],
+											[ 915.353516, -387.795898, 6.122192 ],
+											[ 974.410156, -387.795898, 6.122192 ],
+											[ 974.410156, -321.849609, 6.122192 ],
+											[ 915.353516, -321.849609, 6.122192 ],
+											[ 1683.070312, -387.795898, 6.122192 ],
+											[ 1739.833984, -387.079102, 6.122192 ],
+											[ 1736.556641, -321.492188, 6.122192 ],
+											[ 1683.070312, -321.849609, 6.122192 ],
+											[ -712.199219, 972.787109, 6.122192 ],
+											[ -764.398438, 945.154297, 6.122192 ],
+											[ -733.542969, 886.873047, 6.122192 ],
+											[ -681.349609, 914.50293, 6.122192 ],
+											[ -1502.953125, 495.478516, 6.122192 ],
+											[ -1502.953125, 436.422852, 6.122192 ],
+											[ -1437.007812, 436.423828, 6.122192 ],
+											[ -1437.007812, 495.478516, 6.122192 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 24
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ -0.0, 0.0, 1.0 ],
+											[ -0.0, 0.0, 1.0 ],
+											[ -0.0, 0.0, 1.0 ],
+											[ -0.0, 0.0, 1.0 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ -170.083328, 94.616669 ],
+											[ -169.583328, 94.616669 ],
+											[ -169.583328, 94.058327 ],
+											[ -170.083328, 94.058327 ],
+											[ -155.583328, 94.058327 ],
+											[ -155.083328, 94.058327 ],
+											[ -155.083328, 93.5 ],
+											[ -155.583328, 93.5 ],
+											[ -153.583328, 94.616669 ],
+											[ -153.083328, 94.616669 ],
+											[ -153.083328, 94.058327 ],
+											[ -153.583328, 94.058327 ],
+											[ -147.083328, 94.616669 ],
+											[ -146.602737, 94.610603 ],
+											[ -146.630493, 94.055298 ],
+											[ -147.083328, 94.058327 ],
+											[ -167.363281, 83.097069 ],
+											[ -167.805237, 83.331024 ],
+											[ -167.543991, 83.824471 ],
+											[ -167.102097, 83.590546 ],
+											[ -174.058334, 87.138283 ],
+											[ -174.058334, 87.638283 ],
+											[ -173.5, 87.638275 ],
+											[ -173.5, 87.138283 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/concrete/floor/concrete_polished_painted_01.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 4, 5, 6, 7 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 8, 9, 10, 11 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 12, 13, 14, 15 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 16, 17, 18, 19 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 20, 21, 22, 23 ]
+								},
+							]
+						}
+					},
+				]
+			},
+		{ _class = "BodyGroupList" children = [ { _class = "BodyGroup" name = "far" children = [ { _class = "BodyGroupChoice" name = "nothing" meshes = [ ] }, { _class = "BodyGroupChoice" name = "dot" meshes = [ "gone", ] }, ] }, ] },
+{ _class = "LODGroupList" children = [ { _class = "LODGroup" switch_threshold = 0.0 meshes = [ "m0", ] }, { _class = "LODGroup" switch_threshold = 379.9 meshes = [ "gone", ] }, ] },
+]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}

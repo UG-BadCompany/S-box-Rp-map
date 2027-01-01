@@ -1,0 +1,30 @@
+{
+  "guid": "65ae76bf-c2b5-406f-a5f8-78ce6e0c032a",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "E 05081672Bb 9C 4B 2",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "e05081672bb9c4b2",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.fridge#441833"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

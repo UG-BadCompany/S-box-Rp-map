@@ -1,0 +1,30 @@
+{
+  "guid": "0edb24cf-9721-428b-ab8d-de1d80580cbc",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Fc 75Fc 3D 43A 8489C",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "fc75fc3d43a8489c",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_painted_c#441002"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

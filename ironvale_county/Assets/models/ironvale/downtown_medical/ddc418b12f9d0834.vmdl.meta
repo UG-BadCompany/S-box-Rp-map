@@ -1,3 +1,30 @@
 {
-  "guid": "c7537584-4233-454a-ab9a-a43d6400628e"
+  "guid": "c7537584-4233-454a-ab9a-a43d6400628e",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ddc 418B 12F 9D 0834",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ddc418b12f9d0834",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_painted_c#441002"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

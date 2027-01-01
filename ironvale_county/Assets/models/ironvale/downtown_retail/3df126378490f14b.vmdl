@@ -1,0 +1,47 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "PhysicsShapeList"
+				children = 
+				[
+					{
+						_class = "PhysicsMeshFromRender"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[ { _class = "RenderPrimitiveMesh" name = "gone" physics_hint = "None" mesh = {
+vertices_stream_data = { num_values = 3 streams = [ { name = "position" type = "position_3d" values = [ [ -398.7221, 283.2534, 2.7559 ], [ -398.5221, 283.2534, 2.7559 ], [ -398.6221, 283.2534, 2.9559 ] ] }, ] }
+face_vertices_stream_data = { num_values = 3 streams = [ { name = "normal" type = "normal_3d" values = [ [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ 0.0, 0.0 ], [ 1.0, 0.0 ], [ 0.5, 1.0 ] ] }, ] }
+face_groups = [ "materials/sbox/floor/tile_b.vmat" ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2 ] } ] }
+}, 
+					{ _class = "RenderPrimitiveMesh"
+						name = "m0" physics_hint = "Mesh" mesh = {
+vertices_stream_data = { num_values = 18 streams = [ { name = "position" type = "position_3d" values = [ [ -18.503906, -6.692383, -150.787476 ], [ 451.574219, -6.692383, -150.787476 ], [ 451.574219, 494.881836, -150.787476 ], [ 352.076172, 573.199219, -150.787476 ], [ -18.503906, 483.071289, -150.787476 ], [ -15.748047, -3.936523, 156.299194 ], [ 448.818359, -3.936523, 156.299194 ], [ 448.818359, 492.125, 156.299194 ], [ 349.320312, 570.442383, 156.299194 ], [ -15.748047, 480.314453, 156.299194 ], [ -1248.818359, 70.079102, -136.220459 ], [ -1160.630859, 70.079102, -136.220459 ], [ -1160.630859, 205.511719, -136.220459 ], [ -1248.818359, 205.511719, -136.220459 ], [ -563.779297, 70.079102, -136.220459 ], [ -475.591797, 70.079102, -136.220459 ], [ -475.591797, 276.37793, -136.220459 ], [ -563.779297, 276.37793, -136.220459 ] ] }, ] }
+face_vertices_stream_data = { num_values = 18 streams = [ { name = "normal" type = "normal_3d" values = [ [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ], [ 0.0, 0.0, 1.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ -173.642319, 96.603851 ], [ -169.050003, 96.603851 ], [ -169.050003, 91.70385 ], [ -170.022018, 90.938751 ], [ -173.642319, 91.819229 ], [ -138.841049, 77.233017 ], [ -135.211624, 77.233017 ], [ -135.211624, 73.357536 ], [ -135.988953, 72.745682 ], [ -138.841049, 73.449806 ], [ -148.474411, 76.654778 ], [ -147.785431, 76.654778 ], [ -147.785431, 75.596703 ], [ -148.474411, 75.596703 ], [ -143.122543, 76.654778 ], [ -142.433563, 76.654778 ], [ -142.433563, 75.04306 ], [ -143.122543, 75.04306 ] ] }, ] }
+face_groups = [ "materials/sbox/floor/tile_b.vmat", "materials/roofing/roof_bitumen_panels.vmat", "materials/dev/reflectivity_30.vmat", "materials/generic/floor_dirt_a.vmat", ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2, 3, 4 ] }, { group_index = 1 vertices = [ 5, 6, 7, 8, 9 ] }, { group_index = 3 vertices = [ 10, 11, 12, 13 ] }, { group_index = 3 vertices = [ 14, 15, 16, 17 ] } ] } },
+]
+			},
+		{ _class = "BodyGroupList" children = [ { _class = "BodyGroup" name = "far" children = [ { _class = "BodyGroupChoice" name = "nothing" meshes = [ ] }, { _class = "BodyGroupChoice" name = "dot" meshes = [ "gone", ] }, ] }, ] },
+{ _class = "LODGroupList" children = [ { _class = "LODGroup" switch_threshold = 0.0 meshes = [ "m0", ] }, { _class = "LODGroup" switch_threshold = 439.5 meshes = [ "gone", ] }, ] },
+]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}

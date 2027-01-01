@@ -1,3 +1,30 @@
 {
-  "guid": "e95b8324-001e-4788-b93c-48c84f7258a4"
+  "guid": "e95b8324-001e-4788-b93c-48c84f7258a4",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "2Fc 811F 9Ba 139150",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "2fc811f9ba139150",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.constructionzonesign#442019"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

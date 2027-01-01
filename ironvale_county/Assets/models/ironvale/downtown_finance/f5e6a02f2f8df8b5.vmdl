@@ -20,174 +20,23 @@
 			{
 				_class = "RenderMeshList"
 				children = 
-				[
-					{
-						_class = "RenderPrimitiveMesh"
-						physics_hint = "Mesh"
-						mesh = 
-						{
-							vertices_stream_data = 
-							{
-								num_values = 8
-								streams = 
-								[
-									{
-										name = "position"
-										type = "position_3d"
-										values = 
-										[
-											[ -15.905273, 472.441406, -1.968506 ],
-											[ -15.905273, -492.125977, -1.968506 ],
-											[ -15.905273, -492.125977, 824.803101 ],
-											[ -15.905273, 472.441406, 824.803101 ],
-											[ -15.59082, -492.125977, -1.968506 ],
-											[ -15.59082, 472.441406, -1.968506 ],
-											[ -15.59082, 472.441406, 824.803101 ],
-											[ -15.59082, -492.125977, 824.803101 ],
-										]
-									},
-								]
-							}
-							face_vertices_stream_data = 
-							{
-								num_values = 8
-								streams = 
-								[
-									{
-										name = "normal"
-										type = "normal_3d"
-										values = 
-										[
-											[ -1.0, 0.0, 0.0 ],
-											[ -1.0, 0.0, 0.0 ],
-											[ -1.0, 0.0, 0.0 ],
-											[ -1.0, 0.0, 0.0 ],
-											[ 1.0, 0.0, 0.0 ],
-											[ 1.0, 0.0, 0.0 ],
-											[ 1.0, 0.0, 0.0 ],
-											[ 1.0, 0.0, 0.0 ],
-										]
-									},
-									{
-										name = "texcoord"
-										type = "texcoord_2d"
-										values = 
-										[
-											[ 78.740158, -14.748401 ],
-											[ 86.275841, -14.748401 ],
-											[ 86.275841, -21.207554 ],
-											[ 78.740158, -21.207554 ],
-											[ 86.275841, -14.748401 ],
-											[ 78.740158, -14.748401 ],
-											[ 78.740158, -21.207554 ],
-											[ 86.275841, -21.207554 ],
-										]
-									},
-								]
-							}
-							face_groups = 
-							[
-								"materials/sbox/glass/glass_a.vmat",
-								"materials/dev/reflectivity_30.vmat",
-							]
-							faces = 
-							[
-								{
-									group_index = 0
-									vertices = [ 0, 1, 2, 3 ]
-								},
-								{
-									group_index = 0
-									vertices = [ 4, 5, 6, 7 ]
-								},
-							]
-						}
-					},
-					{
-						_class = "RenderPrimitiveMesh"
-						physics_hint = "Mesh"
-						mesh = 
-						{
-							vertices_stream_data = 
-							{
-								num_values = 8
-								streams = 
-								[
-									{
-										name = "position"
-										type = "position_3d"
-										values = 
-										[
-											[ 1633.859375, 468.661133, -1.968506 ],
-											[ -19.68457, 468.661133, -1.968506 ],
-											[ -19.68457, 468.661133, 824.803101 ],
-											[ 1633.859375, 468.661133, 824.803101 ],
-											[ -19.68457, 468.34668, -1.968506 ],
-											[ 1633.859375, 468.34668, -1.968506 ],
-											[ 1633.859375, 468.34668, 824.803101 ],
-											[ -19.68457, 468.34668, 824.803101 ],
-										]
-									},
-								]
-							}
-							face_vertices_stream_data = 
-							{
-								num_values = 8
-								streams = 
-								[
-									{
-										name = "normal"
-										type = "normal_3d"
-										values = 
-										[
-											[ 0.0, 1.0, 0.0 ],
-											[ 0.0, 1.0, 0.0 ],
-											[ 0.0, 1.0, 0.0 ],
-											[ 0.0, 1.0, 0.0 ],
-											[ 0.0, -1.0, 0.0 ],
-											[ 0.0, -1.0, 0.0 ],
-											[ 0.0, -1.0, 0.0 ],
-											[ 0.0, -1.0, 0.0 ],
-										]
-									},
-									{
-										name = "texcoord"
-										type = "texcoord_2d"
-										values = 
-										[
-											[ 85.353104, -14.748401 ],
-											[ 98.271408, -14.748401 ],
-											[ 98.271408, -21.207554 ],
-											[ 85.353104, -21.207554 ],
-											[ 98.271408, -14.748401 ],
-											[ 85.353104, -14.748401 ],
-											[ 85.353104, -21.207554 ],
-											[ 98.271408, -21.207554 ],
-										]
-									},
-								]
-							}
-							face_groups = 
-							[
-								"materials/sbox/glass/glass_a.vmat",
-								"materials/dev/reflectivity_30.vmat",
-							]
-							faces = 
-							[
-								{
-									group_index = 0
-									vertices = [ 0, 1, 2, 3 ]
-								},
-								{
-									group_index = 0
-									vertices = [ 4, 5, 6, 7 ]
-								},
-							]
-						}
-					},
-				]
+				[ { _class = "RenderPrimitiveMesh" name = "gone" physics_hint = "None" mesh = {
+vertices_stream_data = { num_values = 3 streams = [ { name = "position" type = "position_3d" values = [ [ 806.9874, -9.8423, 411.4173 ], [ 807.1874, -9.8423, 411.4173 ], [ 807.0874, -9.8423, 411.6173 ] ] }, ] }
+face_vertices_stream_data = { num_values = 3 streams = [ { name = "normal" type = "normal_3d" values = [ [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ 0.0, 0.0 ], [ 1.0, 0.0 ], [ 0.5, 1.0 ] ] }, ] }
+face_groups = [ "materials/sbox/glass/glass_a.vmat" ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2 ] } ] }
+}, 
+					{ _class = "RenderPrimitiveMesh"
+						name = "m0" physics_hint = "Mesh" mesh = {
+vertices_stream_data = { num_values = 16 streams = [ { name = "position" type = "position_3d" values = [ [ -15.905273, 472.441406, -1.968506 ], [ -15.905273, -492.125977, -1.968506 ], [ -15.905273, -492.125977, 824.803101 ], [ -15.905273, 472.441406, 824.803101 ], [ -15.59082, -492.125977, -1.968506 ], [ -15.59082, 472.441406, -1.968506 ], [ -15.59082, 472.441406, 824.803101 ], [ -15.59082, -492.125977, 824.803101 ], [ 1633.859375, 468.661133, -1.968506 ], [ -19.68457, 468.661133, -1.968506 ], [ -19.68457, 468.661133, 824.803101 ], [ 1633.859375, 468.661133, 824.803101 ], [ -19.68457, 468.34668, -1.968506 ], [ 1633.859375, 468.34668, -1.968506 ], [ 1633.859375, 468.34668, 824.803101 ], [ -19.68457, 468.34668, 824.803101 ] ] }, ] }
+face_vertices_stream_data = { num_values = 16 streams = [ { name = "normal" type = "normal_3d" values = [ [ -1.0, 0.0, 0.0 ], [ -1.0, 0.0, 0.0 ], [ -1.0, 0.0, 0.0 ], [ -1.0, 0.0, 0.0 ], [ 1.0, 0.0, 0.0 ], [ 1.0, 0.0, 0.0 ], [ 1.0, 0.0, 0.0 ], [ 1.0, 0.0, 0.0 ], [ 0.0, 1.0, 0.0 ], [ 0.0, 1.0, 0.0 ], [ 0.0, 1.0, 0.0 ], [ 0.0, 1.0, 0.0 ], [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ 78.740158, -14.748401 ], [ 86.275841, -14.748401 ], [ 86.275841, -21.207554 ], [ 78.740158, -21.207554 ], [ 86.275841, -14.748401 ], [ 78.740158, -14.748401 ], [ 78.740158, -21.207554 ], [ 86.275841, -21.207554 ], [ 85.353104, -14.748401 ], [ 98.271408, -14.748401 ], [ 98.271408, -21.207554 ], [ 85.353104, -21.207554 ], [ 98.271408, -14.748401 ], [ 85.353104, -14.748401 ], [ 85.353104, -21.207554 ], [ 98.271408, -21.207554 ] ] }, ] }
+face_groups = [ "materials/sbox/glass/glass_a.vmat", "materials/dev/reflectivity_30.vmat", ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2, 3 ] }, { group_index = 0 vertices = [ 4, 5, 6, 7 ] }, { group_index = 0 vertices = [ 8, 9, 10, 11 ] }, { group_index = 0 vertices = [ 12, 13, 14, 15 ] } ] } },
+]
 			},
-		]
+		{ _class = "BodyGroupList" children = [ { _class = "BodyGroup" name = "far" children = [ { _class = "BodyGroupChoice" name = "nothing" meshes = [ ] }, { _class = "BodyGroupChoice" name = "dot" meshes = [ "gone", ] }, ] }, ] },
+{ _class = "LODGroupList" children = [ { _class = "LODGroup" switch_threshold = 0.0 meshes = [ "m0", ] }, { _class = "LODGroup" switch_threshold = 364.1 meshes = [ "gone", ] }, ] },
+]
 		model_archetype = ""
 		primary_associated_entity = ""
 		anim_graph_name = ""

@@ -1,0 +1,346 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "PhysicsShapeList"
+				children = 
+				[
+					{
+						_class = "PhysicsMeshFromRender"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					{
+						_class = "RenderPrimitiveMesh"
+						physics_hint = "Mesh"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 4
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ 15.749023, 17.716309, -9.842529 ],
+											[ 612.204102, 17.716309, -9.842529 ],
+											[ 612.204102, 779.527832, -9.842529 ],
+											[ 15.749023, 779.527832, -9.842529 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 4
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ -127.214561, 62.300076 ],
+											[ -122.554756, 62.300076 ],
+											[ -122.554756, 56.348427 ],
+											[ -127.214561, 56.348427 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/wood/floor/wooden_floor_herringbone_a.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+							]
+						}
+					},
+					{
+						_class = "RenderPrimitiveMesh"
+						physics_hint = "Mesh"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 8
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ -210.628906, 17.716309, -9.842529 ],
+											[ 7.875, 17.716309, -9.842529 ],
+											[ 7.875, 354.330566, -9.842529 ],
+											[ -210.628906, 354.330566, -9.842529 ],
+											[ -210.628906, 362.204102, -9.842529 ],
+											[ 7.875, 362.204102, -9.842529 ],
+											[ 7.875, 779.527344, -9.842529 ],
+											[ -210.628906, 779.527344, -9.842529 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 8
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ -128.983139, 62.300076 ],
+											[ -127.276077, 62.300076 ],
+											[ -127.276077, 59.670277 ],
+											[ -128.983139, 59.670277 ],
+											[ -128.983139, 59.608761 ],
+											[ -127.276077, 59.608761 ],
+											[ -127.276077, 56.348427 ],
+											[ -128.983139, 56.348427 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/wood/floor/wooden_floor_herringbone_a.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 4, 5, 6, 7 ]
+								},
+							]
+						}
+					},
+					{
+						_class = "RenderPrimitiveMesh"
+						physics_hint = "Mesh"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 12
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ 15.749023, 787.401367, -9.842529 ],
+											[ 612.205078, 787.401367, -9.842529 ],
+											[ 612.205078, 1181.102051, -9.842529 ],
+											[ 15.749023, 1181.102051, -9.842529 ],
+											[ -210.628906, 905.511719, -9.842529 ],
+											[ -112.597656, 905.511719, -9.842529 ],
+											[ -112.597656, 1181.102051, -9.842529 ],
+											[ -210.628906, 1181.102051, -9.842529 ],
+											[ -106.298828, 905.511719, -9.842529 ],
+											[ 7.874023, 905.511719, -9.842529 ],
+											[ 7.874023, 1181.102051, -9.842529 ],
+											[ -106.298828, 1181.102051, -9.842529 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 12
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ -159.076935, 70.384621 ],
+											[ -153.250015, 70.384621 ],
+											[ -153.250015, 66.538467 ],
+											[ -159.076935, 66.538467 ],
+											[ -161.288452, 69.230774 ],
+											[ -160.330765, 69.230774 ],
+											[ -160.330765, 66.538467 ],
+											[ -161.288452, 66.538467 ],
+											[ -160.269241, 69.230774 ],
+											[ -159.153854, 69.230774 ],
+											[ -159.153854, 66.538467 ],
+											[ -160.269241, 66.538467 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/sbox/floor/tile_b.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 4, 5, 6, 7 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 8, 9, 10, 11 ]
+								},
+							]
+						}
+					},
+					{
+						_class = "RenderPrimitiveMesh"
+						physics_hint = "Mesh"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 4
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ -210.628906, 1188.976562, -9.842529 ],
+											[ 612.205078, 1188.976562, -9.842529 ],
+											[ 612.205078, 1950.787598, -9.842529 ],
+											[ -210.628906, 1950.787598, -9.842529 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 4
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+											[ 0.0, 0.0, 1.0 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ -131.04686, 54.0 ],
+											[ -124.515625, 54.0 ],
+											[ -124.515625, 47.953125 ],
+											[ -131.04686, 47.953125 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/concrete/floor/concrete_polished_01.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+							]
+						}
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}

@@ -1,0 +1,30 @@
+{
+  "guid": "2e048a00-99a7-4181-9cd0-7f4d6b3f0b1b",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "8527A 5D 4F 4A 65A 64",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "8527a5d4f4a65a64",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wooden_door_01a#442138"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

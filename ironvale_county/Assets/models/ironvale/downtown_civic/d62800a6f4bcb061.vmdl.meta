@@ -1,0 +1,31 @@
+{
+  "guid": "0dfe19fe-4040-4c22-a2dc-cc2772069f1d",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "D 62800A 6F 4Bcb 061",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "d62800a6f4bcb061",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_painted_c#441002",
+        "facepunch.floor_painted_asphalt#440973"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

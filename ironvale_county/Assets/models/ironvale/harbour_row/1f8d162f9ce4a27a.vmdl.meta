@@ -1,0 +1,32 @@
+{
+  "guid": "69863500-8061-4cf1-b865-c9d28e8c0642",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "1F 8D 162F 9Ce 4A 27A",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "1f8d162f9ce4a27a",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_trim_weathered_blend_01#441407",
+        "facepunch.wooden_door_01a#442138",
+        "facepunch.constructionzonesign#442019"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

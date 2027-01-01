@@ -1,3 +1,30 @@
 {
-  "guid": "b6066d83-a7fc-40b6-8ff0-d2ffe86f0d47"
+  "guid": "b6066d83-a7fc-40b6-8ff0-d2ffe86f0d47",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ffd 39Db 5F 3F 3D 743",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ffd39db5f3f3d743",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_painted_asphalt#440973"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

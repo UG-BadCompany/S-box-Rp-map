@@ -1,0 +1,31 @@
+{
+  "guid": "b0748531-075d-40e6-bbe7-f3999a90bc63",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Eda 3D 2D 5324C 6Bcb",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "eda3d2d5324c6bcb",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_painted_asphalt#440973",
+        "facepunch.metal_painted_c#441002"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

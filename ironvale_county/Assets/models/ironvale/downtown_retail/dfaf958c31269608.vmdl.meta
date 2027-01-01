@@ -1,0 +1,31 @@
+{
+  "guid": "3609fa4c-983f-478b-8d9f-e71c054e3665",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Dfaf 958C 31269608",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "dfaf958c31269608",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.roof_bitumen_panels#441265",
+        "facepunch.floor_dirt_a#440953"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "guid": "a6c3f4e2-a83e-497e-b0aa-c72cec7bf800",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "E 1941A 28C 2D 71150",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "e1941a28c2d71150",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.constructionzonesign#442019"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

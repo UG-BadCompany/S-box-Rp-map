@@ -1,0 +1,30 @@
+{
+  "guid": "568625e8-aa79-4c19-b360-00a59cbce42a",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "53Adb 131C 875A 890",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "53adb131c875a890",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wall_brick_d#441045"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

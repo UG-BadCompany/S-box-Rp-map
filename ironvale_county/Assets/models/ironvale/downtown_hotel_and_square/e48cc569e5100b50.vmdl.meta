@@ -1,3 +1,30 @@
 {
-  "guid": "0e88383b-5305-4a84-aa32-38608f4b46b0"
+  "guid": "0e88383b-5305-4a84-aa32-38608f4b46b0",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "E 48Cc 569E 5100B 50",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "e48cc569e5100b50",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.fridge#441833"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

@@ -1,0 +1,32 @@
+{
+  "guid": "7dfd9a9a-8759-440a-b6c4-d9ebadf466ec",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "6Df 2Fb 056Aeb 0D 67",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "6df2fb056aeb0d67",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wall_brick_e#441052",
+        "facepunch.roof_bitumen_panels#441265",
+        "facepunch.woodenflooringc#441439"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

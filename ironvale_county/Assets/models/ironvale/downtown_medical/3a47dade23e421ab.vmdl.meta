@@ -1,0 +1,32 @@
+{
+  "guid": "26891705-1685-4e02-b36e-1565575169fb",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "3A 47Dade 23E 421Ab",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "3a47dade23e421ab",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_gravel_a#440956",
+        "facepunch.pavement_tile_01#441241",
+        "facepunch.roof_bitumen_panels#441265"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "guid": "0ceb50bc-49a3-4b58-8e81-93696c87e56a",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ad 5563912A 71F 0Fb",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ad5563912a71f0fb",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_gravel_a#440956",
+        "facepunch.pavement_tile_01#441241",
+        "facepunch.roof_bitumen_panels#441265"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,3 +1,30 @@
 {
-  "guid": "dbe69392-312f-4057-b7ef-40a66622e9cc"
+  "guid": "dbe69392-312f-4057-b7ef-40a66622e9cc",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "0300D 631Fd 3D 9150",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "0300d631fd3d9150",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.constructionzonesign#442019"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

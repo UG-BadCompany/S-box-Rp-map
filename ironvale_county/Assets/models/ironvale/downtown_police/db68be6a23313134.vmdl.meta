@@ -1,3 +1,30 @@
 {
-  "guid": "33ffa68f-bc3c-49d4-8cc9-01f31aee80ba"
+  "guid": "33ffa68f-bc3c-49d4-8cc9-01f31aee80ba",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Db 68Be 6A 23313134",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "db68be6a23313134",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.conc_pol_pnt_01#440793"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

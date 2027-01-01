@@ -1,0 +1,30 @@
+{
+  "guid": "a04bdb40-0c09-40f3-965e-8c4c14ea1b9e",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "3Cab 0260Ff 83A 074",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "3cab0260ff83a074",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.cliff_rock_a#440776"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

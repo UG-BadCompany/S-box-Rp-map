@@ -1,0 +1,32 @@
+{
+  "guid": "07e450ce-8fa8-42c5-b1db-83427255a442",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "68A 566A 862Cb 3E 90",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "68a566a862cb3e90",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.plasterbark#441255",
+        "facepunch.wall_brick_d#441045",
+        "facepunch.floortilec#440991"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

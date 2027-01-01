@@ -1,0 +1,30 @@
+{
+  "guid": "b4883e79-5917-4f94-801c-28a0a148f1a4",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "9811F 4Dc 3D 866119",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "9811f4dc3d866119",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.conc_pol_pnt_01#440793"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

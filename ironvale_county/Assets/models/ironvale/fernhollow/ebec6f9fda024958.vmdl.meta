@@ -1,3 +1,30 @@
 {
-  "guid": "ead461c3-33fe-43d4-87b4-322188288a2f"
+  "guid": "ead461c3-33fe-43d4-87b4-322188288a2f",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ebec 6F 9Fda 024958",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ebec6f9fda024958",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.roof_tile_a#441012"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

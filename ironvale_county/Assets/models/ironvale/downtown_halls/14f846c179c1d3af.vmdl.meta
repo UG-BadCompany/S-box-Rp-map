@@ -1,0 +1,32 @@
+{
+  "guid": "05136f67-f7ba-4511-831f-ab89811697ee",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "14F 846C 179C 1D 3Af",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "14f846c179c1d3af",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_painted_c#441002",
+        "facepunch.roof_metal_panels_a1_hs#441205",
+        "facepunch.floor_painted_asphalt#440973"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

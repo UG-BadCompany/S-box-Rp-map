@@ -1,0 +1,30 @@
+{
+  "guid": "29f37c98-f725-42da-9ed3-07ce07ea263d",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "5090Cda 0862A 9244",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "5090cda0862a9244",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_painted_c#441002"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

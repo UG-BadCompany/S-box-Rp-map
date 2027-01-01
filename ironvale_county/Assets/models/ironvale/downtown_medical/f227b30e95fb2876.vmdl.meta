@@ -1,0 +1,32 @@
+{
+  "guid": "bc2e977a-3f61-4234-b4e0-322bccff34a5",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "F 227B 30E 95Fb 2876",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "f227b30e95fb2876",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_asphalt_b#440941",
+        "facepunch.roof_bitumen_panels#441265",
+        "facepunch.concrete_pol_01#440788"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

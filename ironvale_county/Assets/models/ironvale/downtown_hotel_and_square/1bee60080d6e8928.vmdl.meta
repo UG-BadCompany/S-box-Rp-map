@@ -1,3 +1,30 @@
 {
-  "guid": "81bc23e8-b383-4180-b371-6211660d8fe7"
+  "guid": "81bc23e8-b383-4180-b371-6211660d8fe7",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "1Bee 60080D 6E 8928",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "1bee60080d6e8928",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.roof_bitumen_panels#441265"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

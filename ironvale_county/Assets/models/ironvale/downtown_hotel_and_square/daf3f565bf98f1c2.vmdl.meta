@@ -1,0 +1,31 @@
+{
+  "guid": "83bf14c8-94fb-4dd3-8d22-93fdf1dd439d",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Daf 3F 565Bf 98F 1C 2",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "daf3f565bf98f1c2",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.fridge#441833",
+        "facepunch.glass_opaque_a#465353"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

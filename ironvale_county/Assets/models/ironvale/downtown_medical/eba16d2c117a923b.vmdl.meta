@@ -1,0 +1,32 @@
+{
+  "guid": "884d4327-44ee-427f-99e8-3ef2956e2fce",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Eba 16D 2C 117A 923B",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "eba16d2c117a923b",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.roof_bitumen_panels#441265",
+        "facepunch.floor_gravel_a#440956",
+        "facepunch.pavement_tile_01#441241"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

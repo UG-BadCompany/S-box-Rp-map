@@ -1,0 +1,30 @@
+{
+  "guid": "3981f9f9-4a26-4dc7-bea1-d9a36b492a00",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "64F 3F 14D 5B 36876C",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "64f3f14d5b36876c",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wall_brick_paint_02#441079"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}
