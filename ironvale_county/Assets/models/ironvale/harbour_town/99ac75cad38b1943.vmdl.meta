@@ -1,0 +1,31 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "99Ac 75Cad 38B 1943",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "99ac75cad38b1943",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wooden_door_01a#442138",
+        "facepunch.wood_trim_weathered_blend_02#441406"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  },
+  "guid": "771f320b-e1e3-413b-95dc-03bb410ec2a7"
+}

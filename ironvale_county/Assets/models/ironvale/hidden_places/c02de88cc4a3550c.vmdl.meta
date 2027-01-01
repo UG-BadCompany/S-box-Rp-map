@@ -1,0 +1,31 @@
+{
+  "guid": "9f97e43c-23a1-4fa9-8bec-8e4b533b242e",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "C 02De 88Cc 4A 3550C",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "c02de88cc4a3550c",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_trim_weathered_blend_01#441407",
+        "facepunch.metal_painted_c#441002"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

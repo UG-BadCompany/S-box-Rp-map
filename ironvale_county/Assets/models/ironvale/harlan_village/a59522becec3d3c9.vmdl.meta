@@ -1,0 +1,33 @@
+{
+  "guid": "d0211e41-3d2d-4872-bc8c-9189a36c169d",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "A 59522Becec 3D 3C 9",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "a59522becec3d3c9",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_trim_painted_01#441359",
+        "facepunch.constructionzonesign#442019",
+        "facepunch.roof_tile_a#441012",
+        "facepunch.wooden_door_01a#442138"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

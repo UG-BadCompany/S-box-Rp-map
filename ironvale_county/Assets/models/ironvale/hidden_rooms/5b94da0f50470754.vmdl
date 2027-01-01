@@ -1,0 +1,156 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "PhysicsShapeList"
+				children = 
+				[
+					{
+						_class = "PhysicsMeshFromRender"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[ { _class = "RenderPrimitiveMesh" name = "gone" physics_hint = "None" mesh = {
+vertices_stream_data = { num_values = 3 streams = [ { name = "position" type = "position_3d" values = [ [ 1.2770, -4.9209, 56.1024 ], [ 1.4770, -4.9209, 56.1024 ], [ 1.3770, -4.9209, 56.3024 ] ] }, ] }
+face_vertices_stream_data = { num_values = 3 streams = [ { name = "normal" type = "normal_3d" values = [ [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ 0.0, 0.0 ], [ 1.0, 0.0 ], [ 0.5, 1.0 ] ] }, ] }
+face_groups = [ "materials/plaster/wall/plaster_bark.vmat" ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2 ] } ] }
+}, 
+					{
+						_class = "RenderPrimitiveMesh"
+						name = "m0"
+						physics_hint = "Mesh"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 16
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ -25.589844, -114.173828, -21.653564 ],
+											[ 28.34375, -114.173828, -21.653564 ],
+											[ 28.34375, -114.173828, 133.858398 ],
+											[ -25.589844, -114.173828, 133.858398 ],
+											[ 28.34375, -114.173828, -21.653564 ],
+											[ 28.34375, 61.023438, -21.653564 ],
+											[ 28.34375, 61.023438, 133.858398 ],
+											[ 28.34375, -114.173828, 133.858398 ],
+											[ 28.34375, 98.425781, -21.653564 ],
+											[ 28.34375, 104.332031, -21.653564 ],
+											[ 28.34375, 104.332031, 133.858398 ],
+											[ 28.34375, 98.425781, 133.858398 ],
+											[ 28.34375, 61.023438, 59.055176 ],
+											[ 28.34375, 98.425781, 59.055176 ],
+											[ 28.34375, 98.425781, 133.858398 ],
+											[ 28.34375, 61.023438, 133.858398 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 16
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, -1.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ 874.866516, -62.227264 ],
+											[ 876.111938, -62.227264 ],
+											[ 876.111938, -65.818192 ],
+											[ 874.866516, -65.818192 ],
+											[ -756.275269, -62.227264 ],
+											[ -752.229797, -62.227264 ],
+											[ -752.229797, -65.818192 ],
+											[ -756.275269, -65.818192 ],
+											[ -751.36615, -62.227264 ],
+											[ -751.229736, -62.227264 ],
+											[ -751.229736, -65.818192 ],
+											[ -751.36615, -65.818192 ],
+											[ -752.229797, -64.090912 ],
+											[ -751.36615, -64.090912 ],
+											[ -751.36615, -65.818192 ],
+											[ -752.229797, -65.818192 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/plaster/wall/plaster_bark.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 4, 5, 6, 7 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 8, 9, 10, 11 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 12, 13, 14, 15 ]
+								},
+							]
+						}
+					},
+				]
+			},
+		{ _class = "BodyGroupList" children = [ { _class = "BodyGroup" name = "far" children = [ { _class = "BodyGroupChoice" name = "nothing" meshes = [ ] }, { _class = "BodyGroupChoice" name = "dot" meshes = [ "gone", ] }, ] }, ] },
+{ _class = "LODGroupList" children = [ { _class = "LODGroup" switch_threshold = 0.0 meshes = [ "m0", ] }, { _class = "LODGroup" switch_threshold = 389.8 meshes = [ "gone", ] }, ] },
+]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}

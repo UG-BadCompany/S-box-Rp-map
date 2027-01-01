@@ -1,0 +1,31 @@
+{
+  "guid": "eb64502a-dabb-4131-9f93-bf50d31662a1",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "9C 80Dd 6A 2F 327120",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "9c80dd6a2f327120",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.concrete_aggregate#440786",
+        "facepunch.floor_pavement_tile_a#440972"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

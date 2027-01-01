@@ -1,0 +1,30 @@
+{
+  "guid": "746a934a-15da-4c28-800e-21d1c0179962",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "238F 120Cd 688B 652",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "238f120cd688b652",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_asphalt_b#440941"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

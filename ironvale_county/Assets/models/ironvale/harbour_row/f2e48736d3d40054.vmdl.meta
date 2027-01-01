@@ -1,0 +1,30 @@
+{
+  "guid": "2716a100-9a44-4165-a552-a33551d35b67",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "F 2E 48736D 3D 40054",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "f2e48736d3d40054",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.plasterbark#441255"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

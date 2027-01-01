@@ -1,0 +1,31 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "5936Add 4B 3960A 1F",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "5936add4b3960a1f",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_trim_03#441396",
+        "facepunch.floor_pavement_tile_a#440972"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  },
+  "guid": "43f939b2-8207-4b87-a10c-8c526fb7d694"
+}

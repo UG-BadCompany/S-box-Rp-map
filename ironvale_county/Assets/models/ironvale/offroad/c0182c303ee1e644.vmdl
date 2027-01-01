@@ -1,0 +1,104 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					{
+						_class = "RenderPrimitiveMesh"
+						physics_hint = "None"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 8
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ 22.675781, -12.471344, -15.12207 ],
+											[ 16.617188, -19.200592, -15.12207 ],
+											[ 8.425781, -11.824371, -15.12207 ],
+											[ 14.484375, -5.095093, -15.12207 ],
+											[ -6.582031, 13.872406, -15.12207 ],
+											[ -12.640625, 7.143127, -15.12207 ],
+											[ -20.832031, 14.519379, -15.12207 ],
+											[ -14.773438, 21.248627, -15.12207 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 8
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ 272.691925, 2.250484 ],
+											[ 272.644592, 2.303056 ],
+											[ 272.580597, 2.245429 ],
+											[ 272.62793, 2.192857 ],
+											[ 272.463348, 2.044673 ],
+											[ 272.416016, 2.097245 ],
+											[ 272.35202, 2.039618 ],
+											[ 272.399353, 1.987046 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/sbox/fx/light_100.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 4, 5, 6, 7 ]
+								},
+							]
+						}
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}

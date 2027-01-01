@@ -1,0 +1,30 @@
+{
+  "guid": "e1f6a9b2-3124-4bc3-a53e-512a5b25c639",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Eab 5B 99D 01A 35Ff 1",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "eab5b99d01a35ff1",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_a#441100"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

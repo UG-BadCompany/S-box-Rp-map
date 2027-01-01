@@ -1,0 +1,31 @@
+{
+  "guid": "f82808b7-ec80-4831-b401-47dc04858702",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "65433Abce 8D 64D 91",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "65433abce8d64d91",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_pavement_tile_a#440972",
+        "facepunch.wooden_door_01a#442138"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

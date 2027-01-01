@@ -1,0 +1,30 @@
+{
+  "guid": "b691c1d8-77be-4c21-876b-ad9f70610b0c",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Db 6190C 6Fc 1B 8972",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "db6190c6fc1b8972",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_asphalt_b#440941"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

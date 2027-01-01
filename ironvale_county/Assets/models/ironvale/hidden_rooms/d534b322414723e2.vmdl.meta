@@ -1,0 +1,30 @@
+{
+  "guid": "88764b3f-0b22-4e20-b4eb-8505462a82bf",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "D 534B 322414723E 2",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "d534b322414723e2",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.stonebricktile01dirty#441281"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

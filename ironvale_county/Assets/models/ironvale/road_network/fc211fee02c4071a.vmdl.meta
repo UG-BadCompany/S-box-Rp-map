@@ -1,0 +1,30 @@
+{
+  "guid": "012a2ae0-862c-48fc-bbd8-9c185658bd38",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Fc 211Fee 02C 4071A",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "fc211fee02c4071a",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.constructionzonesign#442019"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

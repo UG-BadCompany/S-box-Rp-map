@@ -1,0 +1,30 @@
+{
+  "guid": "ec4d7121-3a51-420d-a697-33bc31238392",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "0410Ed 4F 801C 73Fc",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "0410ed4f801c73fc",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_a#441100"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

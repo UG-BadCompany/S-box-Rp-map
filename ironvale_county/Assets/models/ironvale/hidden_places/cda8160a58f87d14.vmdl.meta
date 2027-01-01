@@ -1,0 +1,30 @@
+{
+  "guid": "bce6ab30-4c6b-4c23-94ff-4bf34b97842c",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Cda 8160A 58F 87D 14",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "cda8160a58f87d14",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_trim_weathered_blend_01#441407"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

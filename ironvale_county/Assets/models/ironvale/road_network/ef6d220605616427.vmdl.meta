@@ -1,0 +1,30 @@
+{
+  "guid": "d0517ff0-c901-4043-a359-055454afbc43",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ef 6D 220605616427",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ef6d220605616427",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_asphalt_b#440941"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

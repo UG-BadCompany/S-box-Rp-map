@@ -1,0 +1,31 @@
+{
+  "guid": "8a93d085-5af4-472e-8d9e-9c9cffa59b5d",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ace 93Cf 85F 5D 1794",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ace93cf85f5d1794",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wooden_door_01a#442138",
+        "facepunch.metal_trim_painted_01#441359"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

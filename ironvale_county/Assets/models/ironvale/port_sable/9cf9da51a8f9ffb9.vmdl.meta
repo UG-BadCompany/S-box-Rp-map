@@ -1,0 +1,30 @@
+{
+  "guid": "48075bab-63d1-4ad9-8ad3-6cbd9782ae92",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "9Cf 9Da 51A 8F 9Ffb 9",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "9cf9da51a8f9ffb9",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_pavement_tile_a#440972"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

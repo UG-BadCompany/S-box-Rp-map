@@ -1,0 +1,30 @@
+{
+  "guid": "23ddb6bd-fb2e-443f-97e6-2d702802aedf",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "De 3Beb 3648D 6Bb 21",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "de3beb3648d6bb21",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.roof_tile_a#441012"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

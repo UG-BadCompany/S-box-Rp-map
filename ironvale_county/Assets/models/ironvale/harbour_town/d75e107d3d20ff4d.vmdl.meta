@@ -1,0 +1,33 @@
+{
+  "guid": "9a9a491c-a1cd-4137-afb6-b6453a32e248",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "D 75E 107D 3D 20Ff 4D",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "d75e107d3d20ff4d",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_trim_weathered_blend_01#441407",
+        "facepunch.wood_trim_03#441396",
+        "facepunch.floor_pavement_tile_a#440972",
+        "facepunch.woodenflooringa#441433"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

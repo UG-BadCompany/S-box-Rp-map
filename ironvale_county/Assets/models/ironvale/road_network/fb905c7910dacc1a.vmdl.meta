@@ -1,0 +1,30 @@
+{
+  "guid": "f2a95861-b559-48d4-97d9-8f6b116c69c6",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Fb 905C 7910Dacc 1A",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "fb905c7910dacc1a",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.constructionzonesign#442019"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "guid": "67588037-c366-4fa8-8d47-1ffb124f6f19",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "F 90Dcd 321Cbcb 824",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "f90dcd321cbcb824",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_trim_painted_01#441359",
+        "facepunch.constructionzonesign#442019",
+        "facepunch.wooden_door_01a#442138"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "guid": "1bf18f51-6a07-4f5f-80f4-788ece1cf7e7",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "95D 1E 8Cf 94C 04A 4B",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "95d1e8cf94c04a4b",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.woodenflooringa#441433",
+        "facepunch.floor_pavement_tile_a#440972",
+        "facepunch.wooden_door_01a#442138",
+        "facepunch.wood_trim_03#441396",
+        "facepunch.wood_trim_weathered_blend_01#441407"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

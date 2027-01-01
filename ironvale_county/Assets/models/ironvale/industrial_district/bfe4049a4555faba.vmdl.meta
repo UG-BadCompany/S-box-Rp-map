@@ -1,0 +1,30 @@
+{
+  "guid": "8b28ac75-5e16-4c6a-825d-49cff5576dae",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Bfe 4049A 4555Faba",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "bfe4049a4555faba",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_painted_c#441002"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

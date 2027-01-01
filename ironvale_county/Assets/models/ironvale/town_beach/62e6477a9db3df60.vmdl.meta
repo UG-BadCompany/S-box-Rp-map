@@ -1,0 +1,31 @@
+{
+  "guid": "b9722d70-7dca-48aa-8bd4-4b79d5794f2d",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "62E 6477A 9Db 3Df 60",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "62e6477a9db3df60",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wooden_door_01a#442138",
+        "facepunch.wood_trim_weathered_blend_01#441407"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

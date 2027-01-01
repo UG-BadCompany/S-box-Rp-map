@@ -1,0 +1,30 @@
+{
+  "guid": "51969dea-067a-40b1-91a4-41f285da390e",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Cc 1299A 53Fde 0Bcd",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "cc1299a53fde0bcd",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.decal_trim_dirt_b#440888"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

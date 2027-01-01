@@ -1,0 +1,33 @@
+{
+  "guid": "9629f36f-32d4-4df7-9402-c562e78d5218",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "20D 1C 78E 1Cca 1103",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "20d1c78e1cca1103",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_pavement_tile_a#440972",
+        "facepunch.woodfloorherringbonea#441431",
+        "facepunch.woodenfloorchevrona#441427",
+        "facepunch.floor_dirt_a#440953"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

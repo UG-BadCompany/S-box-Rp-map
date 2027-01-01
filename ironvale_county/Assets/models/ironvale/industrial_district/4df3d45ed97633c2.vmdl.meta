@@ -1,0 +1,30 @@
+{
+  "guid": "f1356cf4-5ce0-47be-87da-5685b09cbff6",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "4Df 3D 45Ed 97633C 2",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "4df3d45ed97633c2",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_painted_c#441002"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

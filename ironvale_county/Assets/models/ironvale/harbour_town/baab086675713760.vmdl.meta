@@ -1,0 +1,31 @@
+{
+  "guid": "ebe0ae9b-bc57-4b33-a8ae-58a01a8db0a6",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Baab 086675713760",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "baab086675713760",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wooden_door_01a#442138",
+        "facepunch.plasterbark#441255"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

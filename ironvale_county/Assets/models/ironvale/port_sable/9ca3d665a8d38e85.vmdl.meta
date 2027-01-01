@@ -1,0 +1,30 @@
+{
+  "guid": "59888952-9810-482d-8987-b4d69b02e31b",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "9Ca 3D 665A 8D 38E 85",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "9ca3d665a8d38e85",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_concrete_a#440794"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

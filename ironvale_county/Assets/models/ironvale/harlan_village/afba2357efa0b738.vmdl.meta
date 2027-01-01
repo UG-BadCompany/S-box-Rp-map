@@ -1,0 +1,32 @@
+{
+  "guid": "6e3620d5-d401-4468-be05-c06425e0ea1e",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Afba 2357Efa 0B 738",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "afba2357efa0b738",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_trim_weathered_blend_01#441407",
+        "facepunch.wood_trim_weathered_blend_02#441406",
+        "facepunch.woodenflooringa#441433"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

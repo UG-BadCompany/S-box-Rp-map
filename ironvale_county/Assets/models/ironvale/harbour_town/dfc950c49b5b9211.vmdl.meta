@@ -1,0 +1,31 @@
+{
+  "guid": "a2b5e014-caf9-4285-9d5e-53b40bc905d5",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Dfc 950C 49B 5B 9211",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "dfc950c49b5b9211",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.plasterbark#441255",
+        "facepunch.wooden_door_01a#442138"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

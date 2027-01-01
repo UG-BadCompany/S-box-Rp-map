@@ -1,0 +1,36 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "B 1300F 62E 32D 9773",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "b1300f62e32d9773",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.woodenflooringa#441433",
+        "facepunch.wooden_door_01a#442138",
+        "facepunch.wood_trim_03#441396",
+        "facepunch.floor_pavement_tile_a#440972",
+        "facepunch.wood_trim_weathered_blend_01#441407",
+        "facepunch.plasterbark#441255",
+        "facepunch.wood_trim_weathered_blend_02#441406"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  },
+  "guid": "561ca83c-eda4-4d7f-a4b7-0349b6a4a8d4"
+}

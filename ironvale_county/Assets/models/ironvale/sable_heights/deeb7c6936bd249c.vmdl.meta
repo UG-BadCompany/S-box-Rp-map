@@ -1,0 +1,32 @@
+{
+  "guid": "8afa45fb-8d52-4f05-b44d-cbe7c7d3c339",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Deeb 7C 6936Bd 249C",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "deeb7c6936bd249c",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.concrete_aggregate#440786",
+        "facepunch.floor_pavement_tile_a#440972",
+        "facepunch.woodfloorherringbonea#441431"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

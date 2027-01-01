@@ -1,0 +1,30 @@
+{
+  "guid": "818ec571-ea81-45dd-b52a-5a7fafe0e781",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Fcb 54781A 7C 3B 226",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "fcb54781a7c3b226",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_a#441100"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

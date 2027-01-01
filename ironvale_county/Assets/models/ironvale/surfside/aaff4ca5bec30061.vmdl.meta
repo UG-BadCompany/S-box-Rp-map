@@ -1,0 +1,30 @@
+{
+  "guid": "005217f2-71d1-4376-a541-24d3d06ce28d",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Aaff 4Ca 5Bec 30061",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "aaff4ca5bec30061",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wooden_door_01a#442138"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

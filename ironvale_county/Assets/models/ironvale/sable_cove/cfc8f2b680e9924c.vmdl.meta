@@ -1,0 +1,30 @@
+{
+  "guid": "f0074739-0c3b-45ed-8adc-77f73c691a03",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Cfc 8F 2B 680E 9924C",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "cfc8f2b680e9924c",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_a#441100"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,3 +1,30 @@
 {
-  "guid": "7325bfde-000f-4b54-810e-8afa1cd4507f"
+  "guid": "7325bfde-000f-4b54-810e-8afa1cd4507f",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "F 3902E 558701B 572",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "f3902e558701b572",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_rock_a#440781"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

@@ -1,0 +1,30 @@
+{
+  "guid": "8b5c02cc-15f2-4c6c-b2a9-a1b59f8a16ae",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ee 650D 4Becc 29F 52",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ee650d4becc29f52",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_asphalt_b#440941"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

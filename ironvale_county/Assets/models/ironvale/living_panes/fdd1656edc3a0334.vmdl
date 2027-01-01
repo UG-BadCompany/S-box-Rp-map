@@ -1,0 +1,104 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					{
+						_class = "RenderPrimitiveMesh"
+						physics_hint = "None"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 8
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ 6.186523, -24.556641, 6.692871 ],
+											[ 2.447266, -4.427734, 6.692871 ],
+											[ 2.447266, -4.427734, 81.496094 ],
+											[ 6.186523, -24.556641, 81.496094 ],
+											[ 2.014648, -2.105469, 6.692871 ],
+											[ -1.72168, 18.022461, 6.692871 ],
+											[ -1.72168, 18.022461, 81.496094 ],
+											[ 2.014648, -2.105469, 81.496094 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 8
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.983182, 0.182628, 0.0 ],
+											[ 0.983182, 0.182628, 0.0 ],
+											[ 0.983182, 0.182628, 0.0 ],
+											[ 0.983182, 0.182628, 0.0 ],
+											[ 0.983201, 0.182525, 0.0 ],
+											[ 0.983201, 0.182525, 0.0 ],
+											[ 0.983201, 0.182525, 0.0 ],
+											[ 0.983201, 0.182525, 0.0 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ 0.51, 0.49 ],
+											[ 0.99, 0.49 ],
+											[ 0.99, 0.01 ],
+											[ 0.51, 0.01 ],
+											[ 0.51, 0.49 ],
+											[ 0.99, 0.49 ],
+											[ 0.99, 0.01 ],
+											[ 0.51, 0.01 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/ironvale_living/window_glow.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 4, 5, 6, 7 ]
+								},
+							]
+						}
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}

@@ -1,0 +1,31 @@
+{
+  "guid": "0df51cdb-c8e2-44e9-8fad-0aca5d169cff",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ecfc 4B 9F 93C 20380",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ecfc4b9f93c20380",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_pavement_tile_a#440972",
+        "facepunch.wood_trim_weathered_blend_02#441406"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

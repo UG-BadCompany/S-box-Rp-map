@@ -1,0 +1,30 @@
+{
+  "guid": "5fd71175-515c-4f1c-9a01-ea98f8547353",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "C 40B 2D 3054Fe 227C",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "c40b2d3054fe227c",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.plasterbark#441255"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "guid": "18f83bea-8981-4a80-8b9a-6800b50d54c2",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "84E 9483824C 0Dd 12",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "84e9483824c0dd12",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.tallgrass_a#442483"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

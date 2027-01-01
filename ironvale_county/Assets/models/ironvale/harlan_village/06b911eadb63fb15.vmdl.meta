@@ -1,0 +1,33 @@
+{
+  "guid": "fffff8a1-6e6c-4448-87e5-2d6b54f8b8f9",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "06B 911Eadb 63Fb 15",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "06b911eadb63fb15",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_trim_painted_01#441359",
+        "facepunch.constructionzonesign#442019",
+        "facepunch.roof_tile_a#441012",
+        "facepunch.wooden_door_01a#442138"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

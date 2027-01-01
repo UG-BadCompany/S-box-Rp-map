@@ -1,3 +1,31 @@
 {
-  "guid": "7e9277d1-18e5-4ed6-a5b5-0fa448d32af9"
+  "guid": "7e9277d1-18e5-4ed6-a5b5-0fa448d32af9",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "64669E 63117D 45Ea",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "64669e63117d45ea",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.decal_asphalt_patch_a#440839",
+        "facepunch.decal_asphalt_patch_b#440838"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

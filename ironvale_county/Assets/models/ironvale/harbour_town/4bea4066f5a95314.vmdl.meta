@@ -1,0 +1,30 @@
+{
+  "guid": "d506a3a0-799f-4748-9c3e-6964e156c683",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "4Bea 4066F 5A 95314",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "4bea4066f5a95314",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.plasterbark#441255"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

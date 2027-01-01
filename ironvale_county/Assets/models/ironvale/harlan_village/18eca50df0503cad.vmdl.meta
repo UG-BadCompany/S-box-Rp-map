@@ -1,0 +1,30 @@
+{
+  "guid": "5aed9e2b-1e69-4570-8435-f674ae8101a3",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "18Eca 50Df 0503Cad",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "18eca50df0503cad",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.constructionzonesign#442019"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

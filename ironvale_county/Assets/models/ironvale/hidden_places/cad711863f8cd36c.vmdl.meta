@@ -1,0 +1,30 @@
+{
+  "guid": "9ce61f4e-365e-48d7-be5c-d090f7ec9e21",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Cad 711863F 8Cd 36C",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "cad711863f8cd36c",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_gravel_sand_a#440960"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,188 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "PhysicsShapeList"
+				children = 
+				[
+					{
+						_class = "PhysicsMeshFromRender"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[ { _class = "RenderPrimitiveMesh" name = "gone" physics_hint = "None" mesh = {
+vertices_stream_data = { num_values = 3 streams = [ { name = "position" type = "position_3d" values = [ [ -295.3754, 53.1497, 5.9056 ], [ -295.1754, 53.1497, 5.9056 ], [ -295.2754, 53.1497, 6.1056 ] ] }, ] }
+face_vertices_stream_data = { num_values = 3 streams = [ { name = "normal" type = "normal_3d" values = [ [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ 0.0, 0.0 ], [ 1.0, 0.0 ], [ 0.5, 1.0 ] ] }, ] }
+face_groups = [ "materials/concrete/ceiling/concrete_ceiling.vmat" ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2 ] } ] }
+}, 
+					{
+						_class = "RenderPrimitiveMesh"
+						name = "m0"
+						physics_hint = "Mesh"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 24
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ -1086.614258, -66.929199, -11.811035 ],
+											[ -937.007812, -66.929199, -11.811035 ],
+											[ -937.007812, -291.338867, -11.811035 ],
+											[ -1086.614258, -291.338867, -11.811035 ],
+											[ 208.661621, -183.070801, -11.811035 ],
+											[ 433.070801, -183.070801, -11.811035 ],
+											[ 433.070801, -289.370117, -11.811035 ],
+											[ 208.661621, -289.370117, -11.811035 ],
+											[ 208.661621, -64.960449, -11.811035 ],
+											[ 433.070801, -64.960449, -11.811035 ],
+											[ 433.070801, -175.196777, -11.811035 ],
+											[ 208.661621, -175.196777, -11.811035 ],
+											[ 208.661621, 460.629883, -11.811035 ],
+											[ 464.566895, 460.629883, -11.811035 ],
+											[ 464.566895, 185.039062, -11.811035 ],
+											[ 208.661621, 185.039062, -11.811035 ],
+											[ 208.661621, 177.165527, -11.811035 ],
+											[ 464.566895, 177.165527, -11.811035 ],
+											[ 464.566895, -51.181152, -11.811035 ],
+											[ 208.661621, -51.181152, -11.811035 ],
+											[ 208.661621, -299.212402, 23.622192 ],
+											[ 496.063477, -299.212402, 23.622192 ],
+											[ 496.063477, -354.330566, 23.622192 ],
+											[ 208.661621, -354.330566, 23.622192 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 24
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ -61.700298, 36.509598 ],
+											[ -60.531498, 36.509598 ],
+											[ -60.531498, 38.262794 ],
+											[ -61.700298, 38.262794 ],
+											[ -51.580956, 37.416954 ],
+											[ -49.827755, 37.416954 ],
+											[ -49.827755, 38.247417 ],
+											[ -51.580956, 38.247417 ],
+											[ -51.580956, 36.494217 ],
+											[ -49.827755, 36.494217 ],
+											[ -49.827755, 37.355438 ],
+											[ -51.580956, 37.355438 ],
+											[ -51.580956, 32.388042 ],
+											[ -49.581692, 32.388042 ],
+											[ -49.581692, 34.541096 ],
+											[ -51.580956, 34.541096 ],
+											[ -51.580956, 34.602608 ],
+											[ -49.581692, 34.602608 ],
+											[ -49.581692, 36.386566 ],
+											[ -51.580956, 36.386566 ],
+											[ -51.580956, 38.32431 ],
+											[ -49.335629, 38.32431 ],
+											[ -49.335629, 38.754921 ],
+											[ -51.580956, 38.754921 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/concrete/ceiling/concrete_ceiling.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 4, 5, 6, 7 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 8, 9, 10, 11 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 12, 13, 14, 15 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 16, 17, 18, 19 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 20, 21, 22, 23 ]
+								},
+							]
+						}
+					},
+				]
+			},
+		{ _class = "BodyGroupList" children = [ { _class = "BodyGroup" name = "far" children = [ { _class = "BodyGroupChoice" name = "nothing" meshes = [ ] }, { _class = "BodyGroupChoice" name = "dot" meshes = [ "gone", ] }, ] }, ] },
+{ _class = "LODGroupList" children = [ { _class = "LODGroup" switch_threshold = 0.0 meshes = [ "m0", ] }, { _class = "LODGroup" switch_threshold = 366.5 meshes = [ "gone", ] }, ] },
+]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}

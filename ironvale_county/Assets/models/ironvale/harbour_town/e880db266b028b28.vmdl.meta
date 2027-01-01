@@ -1,0 +1,31 @@
+{
+  "guid": "12958476-3dc9-4779-9701-bba2194d58e5",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "E 880Db 266B 028B 28",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "e880db266b028b28",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_pavement_tile_a#440972",
+        "facepunch.wooden_door_01a#442138"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

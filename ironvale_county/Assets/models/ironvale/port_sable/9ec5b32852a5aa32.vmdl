@@ -20,9 +20,15 @@
 			{
 				_class = "RenderMeshList"
 				children = 
-				[
+				[ { _class = "RenderPrimitiveMesh" name = "gone" physics_hint = "None" mesh = {
+vertices_stream_data = { num_values = 3 streams = [ { name = "position" type = "position_3d" values = [ [ 1220.3727, 322.8359, 11.8110 ], [ 1220.5727, 322.8359, 11.8110 ], [ 1220.4727, 322.8359, 12.0110 ] ] }, ] }
+face_vertices_stream_data = { num_values = 3 streams = [ { name = "normal" type = "normal_3d" values = [ [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ 0.0, 0.0 ], [ 1.0, 0.0 ], [ 0.5, 1.0 ] ] }, ] }
+face_groups = [ "materials/concrete/floor/concrete_polished_01.vmat" ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2 ] } ] }
+}, 
 					{
 						_class = "RenderPrimitiveMesh"
+						name = "m0"
 						physics_hint = "Mesh"
 						mesh = 
 						{
@@ -121,7 +127,9 @@
 					},
 				]
 			},
-		]
+		{ _class = "BodyGroupList" children = [ { _class = "BodyGroup" name = "far" children = [ { _class = "BodyGroupChoice" name = "nothing" meshes = [ ] }, { _class = "BodyGroupChoice" name = "dot" meshes = [ "gone", ] }, ] }, ] },
+{ _class = "LODGroupList" children = [ { _class = "LODGroup" switch_threshold = 0.0 meshes = [ "m0", ] }, { _class = "LODGroup" switch_threshold = 395.8 meshes = [ "gone", ] }, ] },
+]
 		model_archetype = ""
 		primary_associated_entity = ""
 		anim_graph_name = ""

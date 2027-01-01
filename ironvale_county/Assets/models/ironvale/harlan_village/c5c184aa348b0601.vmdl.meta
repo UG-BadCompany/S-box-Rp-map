@@ -1,0 +1,32 @@
+{
+  "guid": "c061c3af-c2d7-45c9-9e26-9bf90887d70d",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "C 5C 184Aa 348B 0601",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "c5c184aa348b0601",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.plasterbark#441255",
+        "facepunch.metal_trim_painted_01#441359",
+        "facepunch.floortilec#440991"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

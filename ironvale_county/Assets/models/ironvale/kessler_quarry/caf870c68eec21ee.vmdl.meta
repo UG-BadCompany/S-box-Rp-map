@@ -1,3 +1,30 @@
 {
-  "guid": "e08fc85a-0e3d-454c-9f07-5d1e7a4c9091"
+  "guid": "e08fc85a-0e3d-454c-9f07-5d1e7a4c9091",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Caf 870C 68Eec 21Ee",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "caf870c68eec21ee",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.chipboard_a#441165"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

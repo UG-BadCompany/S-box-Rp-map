@@ -1,0 +1,144 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "RenderMeshList"
+				children = 
+				[ { _class = "RenderPrimitiveMesh" name = "gone" physics_hint = "None" mesh = {
+vertices_stream_data = { num_values = 3 streams = [ { name = "position" type = "position_3d" values = [ [ -19.7851, 0.0000, -53.2480 ], [ -19.5851, 0.0000, -53.2480 ], [ -19.6851, 0.0000, -53.0480 ] ] }, ] }
+face_vertices_stream_data = { num_values = 3 streams = [ { name = "normal" type = "normal_3d" values = [ [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ 0.0, 0.0 ], [ 1.0, 0.0 ], [ 0.5, 1.0 ] ] }, ] }
+face_groups = [ "materials/trimsheets/wood/wood_trim_weathered_blend_01.vmat" ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2 ] } ] }
+}, 
+					{
+						_class = "RenderPrimitiveMesh"
+						name = "m0"
+						physics_hint = "None"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 16
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ -28.346436, -8.660156, -4.527527 ],
+											[ -11.023682, -8.660156, -4.527527 ],
+											[ 120.078613, -139.761719, -101.968506 ],
+											[ -159.44873, -139.761719, -101.968506 ],
+											[ -11.023682, -8.660156, -4.527527 ],
+											[ -11.023682, 8.660156, -4.527527 ],
+											[ 120.078613, 139.761719, -101.968506 ],
+											[ 120.078613, -139.761719, -101.968506 ],
+											[ -11.023682, 8.660156, -4.527527 ],
+											[ -28.346436, 8.660156, -4.527527 ],
+											[ -159.44873, 139.761719, -101.968506 ],
+											[ 120.078613, 139.761719, -101.968506 ],
+											[ -28.346436, 8.660156, -4.527527 ],
+											[ -28.346436, -8.660156, -4.527527 ],
+											[ -159.44873, -139.761719, -101.968506 ],
+											[ -159.44873, 139.761719, -101.968506 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 16
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.0, 0.596522, -0.802597 ],
+											[ 0.0, 0.596522, -0.802597 ],
+											[ 0.0, 0.596522, -0.802597 ],
+											[ 0.0, 0.596522, -0.802597 ],
+											[ -0.596524, 0.0, -0.802595 ],
+											[ -0.596524, 0.0, -0.802595 ],
+											[ -0.596524, 0.0, -0.802595 ],
+											[ -0.596524, 0.0, -0.802595 ],
+											[ 0.0, -0.596522, -0.802597 ],
+											[ 0.0, -0.596522, -0.802597 ],
+											[ 0.0, -0.596522, -0.802597 ],
+											[ 0.0, -0.596522, -0.802597 ],
+											[ 0.596524, 0.0, -0.802595 ],
+											[ 0.596524, 0.0, -0.802595 ],
+											[ 0.596524, 0.0, -0.802595 ],
+											[ 0.596524, 0.0, -0.802595 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ 17.002953, 279.349152 ],
+											[ 17.138288, 279.349152 ],
+											[ 18.162525, 280.373413 ],
+											[ 15.978716, 280.373413 ],
+											[ 17.138288, 279.349152 ],
+											[ 17.138288, 279.213837 ],
+											[ 18.162525, 278.189606 ],
+											[ 18.162525, 280.373413 ],
+											[ 17.138288, 279.213837 ],
+											[ 17.002953, 279.213837 ],
+											[ 15.978716, 278.189606 ],
+											[ 18.162525, 278.189606 ],
+											[ 17.002953, 279.213837 ],
+											[ 17.002953, 279.349152 ],
+											[ 15.978716, 280.373413 ],
+											[ 15.978716, 278.189606 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/trimsheets/wood/wood_trim_weathered_blend_01.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 4, 5, 6, 7 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 8, 9, 10, 11 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 12, 13, 14, 15 ]
+								},
+							]
+						}
+					},
+				]
+			},
+		{ _class = "BodyGroupList" children = [ { _class = "BodyGroup" name = "far" children = [ { _class = "BodyGroupChoice" name = "nothing" meshes = [ ] }, { _class = "BodyGroupChoice" name = "dot" meshes = [ "gone", ] }, ] }, ] },
+{ _class = "LODGroupList" children = [ { _class = "LODGroup" switch_threshold = 0.0 meshes = [ "m0", ] }, { _class = "LODGroup" switch_threshold = 375.3 meshes = [ "gone", ] }, ] },
+]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}

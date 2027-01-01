@@ -1,0 +1,30 @@
+{
+  "guid": "56500c7a-cc7e-4574-b601-409d75205630",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Bed 9A 9B 1410Fa 5Ac",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "bed9a9b1410fa5ac",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.constructionzonesign#442019"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

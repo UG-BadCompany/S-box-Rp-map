@@ -1,0 +1,30 @@
+{
+  "guid": "e6675a3d-0b1b-44b5-be84-0f4b3cb29f68",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Deb 313A 1B 299Ee 71",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "deb313a1b299ee71",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.plasterbark#441255"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

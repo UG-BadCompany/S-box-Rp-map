@@ -1,0 +1,33 @@
+{
+  "guid": "1c5ac96b-3e1b-49f4-878f-5e3c629dbd95",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "3D 33C 741A 040E 40F",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "3d33c741a040e40f",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.woodfloorherringbonea#441431",
+        "facepunch.woodenfloorchevrona#441427",
+        "facepunch.floor_dirt_a#440953",
+        "facepunch.floor_pavement_tile_a#440972"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "guid": "49da4437-401e-486d-af62-977ce4c034f2",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Faec 93795C 5D 4968",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "faec93795c5d4968",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_painted_c#441002"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

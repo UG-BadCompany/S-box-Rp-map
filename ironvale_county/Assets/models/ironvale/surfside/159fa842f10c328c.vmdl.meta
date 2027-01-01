@@ -1,0 +1,31 @@
+{
+  "guid": "33b14a84-7e1b-419b-a7b3-04f1992f04c4",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "159Fa 842F 10C 328C",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "159fa842f10c328c",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wooden_door_01a#442138",
+        "facepunch.plasterbark#441255"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

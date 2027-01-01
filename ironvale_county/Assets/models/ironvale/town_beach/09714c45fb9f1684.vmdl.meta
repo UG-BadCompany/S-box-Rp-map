@@ -1,0 +1,30 @@
+{
+  "guid": "5be6e6fa-f45b-454e-8d48-19bfb9969fea",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "09714C 45Fb 9F 1684",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "09714c45fb9f1684",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_trim_painted_01#441359"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

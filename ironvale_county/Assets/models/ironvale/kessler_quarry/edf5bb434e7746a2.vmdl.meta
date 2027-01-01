@@ -1,0 +1,30 @@
+{
+  "guid": "4e060a91-f7a2-4021-9c12-a9450f143e34",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Edf 5Bb 434E 7746A 2",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "edf5bb434e7746a2",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_rock_a#440781"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

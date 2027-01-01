@@ -20,9 +20,15 @@
 			{
 				_class = "RenderMeshList"
 				children = 
-				[
+				[ { _class = "RenderPrimitiveMesh" name = "gone" physics_hint = "None" mesh = {
+vertices_stream_data = { num_values = 3 streams = [ { name = "position" type = "position_3d" values = [ [ -78.8401, -19.6846, -26.5168 ], [ -78.6401, -19.6846, -26.5168 ], [ -78.7401, -19.6846, -26.3168 ] ] }, ] }
+face_vertices_stream_data = { num_values = 3 streams = [ { name = "normal" type = "normal_3d" values = [ [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ 0.0, 0.0 ], [ 1.0, 0.0 ], [ 0.5, 1.0 ] ] }, ] }
+face_groups = [ "materials/sbox/metal/corrugated_wall_b_rust_blend.vmat" ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2 ] } ] }
+}, 
 					{
 						_class = "RenderPrimitiveMesh"
+						name = "m0"
 						physics_hint = "Mesh"
 						mesh = 
 						{
@@ -266,7 +272,9 @@
 					},
 				]
 			},
-		]
+		{ _class = "BodyGroupList" children = [ { _class = "BodyGroup" name = "far" children = [ { _class = "BodyGroupChoice" name = "nothing" meshes = [ ] }, { _class = "BodyGroupChoice" name = "dot" meshes = [ "gone", ] }, ] }, ] },
+{ _class = "LODGroupList" children = [ { _class = "LODGroup" switch_threshold = 0.0 meshes = [ "m0", ] }, { _class = "LODGroup" switch_threshold = 308.5 meshes = [ "gone", ] }, ] },
+]
 		model_archetype = ""
 		primary_associated_entity = ""
 		anim_graph_name = ""

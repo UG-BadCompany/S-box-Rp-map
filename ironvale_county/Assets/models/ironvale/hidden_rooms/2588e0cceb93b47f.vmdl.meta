@@ -1,0 +1,30 @@
+{
+  "guid": "0ecf4b61-db0a-4458-8cc3-9bd2aa42faa2",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "2588E 0Cceb 93B 47F",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "2588e0cceb93b47f",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.woodfloorherringbonea#441431"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

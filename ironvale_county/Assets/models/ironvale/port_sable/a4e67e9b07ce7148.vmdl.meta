@@ -1,0 +1,30 @@
+{
+  "guid": "93bb30c9-7a7e-455e-884a-8d59eeab6458",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "A 4E 67E 9B 07Ce 7148",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "a4e67e9b07ce7148",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_trim_weathered_blend_01#441407"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

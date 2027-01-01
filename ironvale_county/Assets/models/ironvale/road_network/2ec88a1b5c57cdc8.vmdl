@@ -1,0 +1,160 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "PhysicsShapeList"
+				children = 
+				[
+					{
+						_class = "PhysicsMeshFromRender"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[ { _class = "RenderPrimitiveMesh" name = "gone" physics_hint = "None" mesh = {
+vertices_stream_data = { num_values = 3 streams = [ { name = "position" type = "position_3d" values = [ [ -48.3656, -24.7051, 6.1580 ], [ -48.1656, -24.7051, 6.1580 ], [ -48.2656, -24.7051, 6.3580 ] ] }, ] }
+face_vertices_stream_data = { num_values = 3 streams = [ { name = "normal" type = "normal_3d" values = [ [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ 0.0, 0.0 ], [ 1.0, 0.0 ], [ 0.5, 1.0 ] ] }, ] }
+face_groups = [ "materials/generic/floor_asphalt_b.vmat" ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2 ] } ] }
+}, 
+					{
+						_class = "RenderPrimitiveMesh"
+						name = "m0"
+						physics_hint = "Mesh"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 8
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ -211.430664, -99.878906, -1.519165 ],
+											[ -218.228516, -81.40625, 11.079254 ],
+											[ -236.702148, -88.203125, -1.519165 ],
+											[ -41.467773, -37.34375, 1.236725 ],
+											[ -48.265625, -18.867188, 13.835144 ],
+											[ 128.495117, 25.195312, -1.519165 ],
+											[ 121.696289, 43.667969, 11.079254 ],
+											[ 140.170898, 50.46875, -1.519165 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 18
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ -0.055269, -0.576355, 0.815328 ],
+											[ 0.022835, -0.557519, 0.82985 ],
+											[ -0.281448, -0.609176, 0.741412 ],
+											[ 0.182131, -0.507366, 0.842263 ],
+											[ 0.022835, -0.557519, 0.82985 ],
+											[ -0.055269, -0.576355, 0.815328 ],
+											[ 0.182131, -0.507366, 0.842263 ],
+											[ 0.19015, -0.504416, 0.842264 ],
+											[ 0.022835, -0.557519, 0.82985 ],
+											[ 0.343969, -0.439351, 0.829853 ],
+											[ 0.19015, -0.504416, 0.842264 ],
+											[ 0.182131, -0.507366, 0.842263 ],
+											[ 0.343969, -0.439351, 0.829853 ],
+											[ 0.415658, -0.403067, 0.815331 ],
+											[ 0.19015, -0.504416, 0.842264 ],
+											[ 0.609176, -0.281448, 0.741412 ],
+											[ 0.415658, -0.403067, 0.815331 ],
+											[ 0.343969, -0.439351, 0.829853 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ 101.407417, 214.884232 ],
+											[ 101.36425, 214.766922 ],
+											[ 101.246941, 214.810089 ],
+											[ 102.486679, 214.487122 ],
+											[ 101.36425, 214.766922 ],
+											[ 101.407417, 214.884232 ],
+											[ 102.486679, 214.487122 ],
+											[ 102.443512, 214.369812 ],
+											[ 101.36425, 214.766922 ],
+											[ 103.565941, 214.090012 ],
+											[ 102.443512, 214.369812 ],
+											[ 102.486679, 214.487122 ],
+											[ 103.565941, 214.090012 ],
+											[ 103.522774, 213.972702 ],
+											[ 102.443512, 214.369812 ],
+											[ 103.640083, 213.929535 ],
+											[ 103.522774, 213.972702 ],
+											[ 103.565941, 214.090012 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/generic/floor_asphalt_b.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 3, 1, 0 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 3, 4, 1 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 5, 4, 3 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 5, 6, 4 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 7, 6, 5 ]
+								},
+							]
+						}
+					},
+				]
+			},
+		{ _class = "BodyGroupList" children = [ { _class = "BodyGroup" name = "far" children = [ { _class = "BodyGroupChoice" name = "nothing" meshes = [ ] }, { _class = "BodyGroupChoice" name = "dot" meshes = [ "gone", ] }, ] }, ] },
+{ _class = "LODGroupList" children = [ { _class = "LODGroup" switch_threshold = 0.0 meshes = [ "m0", ] }, { _class = "LODGroup" switch_threshold = 287.6 meshes = [ "gone", ] }, ] },
+]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}
