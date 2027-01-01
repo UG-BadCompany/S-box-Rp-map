@@ -1,0 +1,34 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "7A 488B 25E 59D 34E 5",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "7a488b25e59d34e5",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wallpaperpatternc#441412",
+        "facepunch.woodenflooringa#441433",
+        "facepunch.floortilec#440991",
+        "facepunch.woodfloorherringbonea#441431",
+        "facepunch.woodenflooringc#441439"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  },
+  "guid": "c0544c01-c2b7-4d99-8e62-791f8c2eae67"
+}

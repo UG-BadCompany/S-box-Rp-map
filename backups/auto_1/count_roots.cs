@@ -1,1 +1,0 @@
-var s = Game.ActiveScene; return new { s.Name, Game.IsPlaying, total = s.GetAllObjects( true ).Count(), roots = s.Children.Select( c => $"{c.Name}: {c.GetAllObjects( true ).Count()} ({c.NetworkMode})" ).ToArray(), renderers = s.GetAllComponents<ModelRenderer>().Count(), meshes = s.GetAllComponents<MeshComponent>().Count(), terrain = s.GetAllComponents<Terrain>().Count() };

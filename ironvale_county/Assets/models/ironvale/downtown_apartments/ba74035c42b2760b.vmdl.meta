@@ -1,0 +1,31 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ba 74035C 42B 2760B",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ba74035c42b2760b",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.woodenflooringa#441433",
+        "facepunch.woodenflooringc#441439"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  },
+  "guid": "d71e8d20-b60d-43c1-8468-6a2e9c9c159f"
+}

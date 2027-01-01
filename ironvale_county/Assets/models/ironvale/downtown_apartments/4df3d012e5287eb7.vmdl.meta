@@ -1,0 +1,30 @@
+{
+  "guid": "e97c0236-797a-4a0a-8a0e-25dd97daa21e",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "4Df 3D 012E 5287Eb 7",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "4df3d012e5287eb7",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.roof_bitumen_panels#441265"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

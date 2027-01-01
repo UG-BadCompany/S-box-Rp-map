@@ -1,0 +1,15 @@
+{
+  "AlbedoImage": "materials/ironvale_terrain/ironvale_rock_color.png",
+  "RoughnessImage": "materials/ironvale_terrain/ironvale_rock_rough.png",
+  "NormalImage": "materials/ironvale_terrain/ironvale_rock_normal.png",
+  "HeightImage": "materials/ironvale_terrain/ironvale_rock_height.png",
+  "AOImage": "materials/ironvale_terrain/ironvale_rock_ao.png",
+  "UVScale": 120,
+  "Metalness": 0,
+  "NoTiling": true,
+  "NormalStrength": 1.0,
+  "HeightBlendStrength": 1,
+  "Surface": "surfaces/ironvale/tw_concrete.surface",
+  "__references": [],
+  "__version": 0
+}

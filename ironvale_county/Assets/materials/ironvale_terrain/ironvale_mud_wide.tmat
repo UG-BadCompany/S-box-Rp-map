@@ -1,0 +1,15 @@
+{
+  "AlbedoImage": "materials/ironvale_terrain/ironvale_mud_color.png",
+  "RoughnessImage": "materials/ironvale_terrain/ironvale_mud_rough.png",
+  "NormalImage": "materials/ironvale_terrain/ironvale_mud_normal.png",
+  "HeightImage": "materials/ironvale_terrain/ironvale_mud_height.png",
+  "AOImage": "materials/ironvale_terrain/ironvale_mud_ao.png",
+  "UVScale": 11,
+  "Metalness": 0,
+  "NoTiling": false,
+  "NormalStrength": 1.0,
+  "HeightBlendStrength": 1,
+  "Surface": "surfaces/ironvale/tw_mud.surface",
+  "__references": [],
+  "__version": 0
+}

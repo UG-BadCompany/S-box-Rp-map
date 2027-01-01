@@ -1,0 +1,30 @@
+{
+  "guid": "a9cbc27c-812e-4c3f-ac72-640be466a632",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "A 02Ea 3D 8131D 9F 82",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "a02ea3d8131d9f82",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_trim_02#441393"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,20 @@
+// Cave rock, see shaders/ironvale_cave.shader
+Layer0
+{
+	shader "shaders/ironvale_cave.shader"
+	TextureColorA "materials/ironvale_caves/cave_rock_b_color.png"
+	TextureNormalA "materials/ironvale_caves/cave_rock_b_normal.png"
+	TextureRoughnessA "materials/ironvale_terrain/ironvale_rock_rough.png"
+	g_flTintColorA "[1 .93 .84 0]"
+	g_flMetresA "4.4"
+	TextureColorB "materials/ironvale_terrain/ironvale_sand_color.png"
+	TextureNormalB "materials/ironvale_terrain/ironvale_sand_normal.png"
+	TextureRoughnessB "materials/ironvale_terrain/ironvale_scree_rough.png"
+	g_flTintColorB "[.92 .88 .82 0]"
+	g_flMetresB "3.4"
+	TextureColorC "materials/ironvale_terrain/ironvale_rock_color.png"
+	TextureNormalC "materials/ironvale_terrain/ironvale_rock_normal.png"
+	TextureRoughnessC "materials/ironvale_terrain/ironvale_rock_rough.png"
+	g_flTintColorC "[1 1 1 0]"
+	g_flMetresC "22.8"
+}

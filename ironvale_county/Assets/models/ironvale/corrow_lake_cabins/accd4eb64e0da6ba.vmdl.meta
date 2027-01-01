@@ -1,0 +1,31 @@
+{
+  "guid": "e24bac84-b394-4dd7-bade-91a1399b73c5",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Accd 4Eb 64E 0Da 6Ba",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "accd4eb64e0da6ba",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_rock_a#440781",
+        "facepunch.wood_trim_weathered_blend_01#441407"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "guid": "b59da6d2-dc82-4684-9241-f6dfbc285d85",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "D 9B 56B 484D 15F 259",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "d9b56b484d15f259",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.corrugated_roof_a#441264"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

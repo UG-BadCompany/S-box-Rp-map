@@ -1,0 +1,38 @@
+{
+  "guid": "d83a8528-3190-4256-b21e-ad75687c40c2",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "E 315A 9D 391Ac 1Dd 6",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "e315a9d391ac1dd6",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wall_brick_e#441052",
+        "facepunch.woodenflooringa#441433",
+        "facepunch.roof_bitumen_panels#441265",
+        "facepunch.floortilec#440991",
+        "facepunch.wall_brick_new#441067",
+        "facepunch.pavement_tile_01#441241",
+        "facepunch.floor_dirt_a#440953",
+        "facepunch.wallpaperstripes#441415",
+        "facepunch.wallpaperpatterna#441408"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

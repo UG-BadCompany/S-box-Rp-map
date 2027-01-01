@@ -1,0 +1,30 @@
+{
+  "guid": "2620c6ac-ea1c-480a-9e7d-1f7789f06734",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "561B 0A 426510B 2A 9",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "561b0a426510b2a9",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.woodenceilinga#441420"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

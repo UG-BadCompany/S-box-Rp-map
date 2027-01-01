@@ -1,0 +1,176 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "RenderMeshList"
+				children = 
+				[ { _class = "RenderPrimitiveMesh" name = "gone" physics_hint = "None" mesh = {
+vertices_stream_data = { num_values = 3 streams = [ { name = "position" type = "position_3d" values = [ [ 15.6485, -45.2759, 14.4883 ], [ 15.8485, -45.2759, 14.4883 ], [ 15.7485, -45.2759, 14.6883 ] ] }, ] }
+face_vertices_stream_data = { num_values = 3 streams = [ { name = "normal" type = "normal_3d" values = [ [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ 0.0, 0.0 ], [ 1.0, 0.0 ], [ 0.5, 1.0 ] ] }, ] }
+face_groups = [ "materials/ironvale_kit/kit_casino_mer_glow.vmat" ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2 ] } ] }
+}, 
+					{
+						_class = "RenderPrimitiveMesh"
+						name = "m0"
+						physics_hint = "None"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 24
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ 417.323242, -218.740234, 13.81897 ],
+											[ -385.826172, -218.740234, 13.81897 ],
+											[ -385.826172, -219.606445, 15.157593 ],
+											[ 417.323242, -219.606445, 15.157593 ],
+											[ -385.826172, 128.188477, 13.81897 ],
+											[ 121.260742, 128.188477, 13.81897 ],
+											[ 121.260742, 129.054688, 15.157593 ],
+											[ -385.826172, 129.054688, 15.157593 ],
+											[ 233.071289, 128.188477, 13.81897 ],
+											[ 417.323242, 128.188477, 13.81897 ],
+											[ 417.323242, 129.054688, 15.157593 ],
+											[ 233.071289, 129.054688, 15.157593 ],
+											[ -384.09375, -220.472656, 13.81897 ],
+											[ -384.09375, -192.913086, 13.81897 ],
+											[ -384.959961, -192.913086, 15.157593 ],
+											[ -384.959961, -220.472656, 15.157593 ],
+											[ -384.09375, -59.054688, 13.81897 ],
+											[ -384.09375, 129.920898, 13.81897 ],
+											[ -384.959961, 129.920898, 15.157593 ],
+											[ -384.959961, -59.054688, 15.157593 ],
+											[ 415.59082, 129.920898, 13.81897 ],
+											[ 415.59082, -220.472656, 13.81897 ],
+											[ 416.457031, -220.472656, 15.157593 ],
+											[ 416.457031, 129.920898, 15.157593 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 24
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.0, 0.839534, 0.543307 ],
+											[ 0.0, 0.839534, 0.543307 ],
+											[ 0.0, 0.839534, 0.543307 ],
+											[ 0.0, 0.839534, 0.543307 ],
+											[ 0.0, -0.839535, 0.543306 ],
+											[ 0.0, -0.839535, 0.543306 ],
+											[ 0.0, -0.839535, 0.543306 ],
+											[ 0.0, -0.839535, 0.543306 ],
+											[ 0.0, -0.839537, 0.543303 ],
+											[ 0.0, -0.839537, 0.543303 ],
+											[ 0.0, -0.839537, 0.543303 ],
+											[ 0.0, -0.839537, 0.543303 ],
+											[ 0.839536, 0.0, 0.543304 ],
+											[ 0.839536, 0.0, 0.543304 ],
+											[ 0.839536, 0.0, 0.543304 ],
+											[ 0.839536, 0.0, 0.543304 ],
+											[ 0.839536, 0.0, 0.543304 ],
+											[ 0.839536, 0.0, 0.543304 ],
+											[ 0.839536, 0.0, 0.543304 ],
+											[ 0.839536, 0.0, 0.543304 ],
+											[ -0.839536, 0.0, 0.543304 ],
+											[ -0.839536, 0.0, 0.543304 ],
+											[ -0.839536, 0.0, 0.543304 ],
+											[ -0.839536, 0.0, 0.543304 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ 0.0, 0.232422 ],
+											[ 0.5, 0.232422 ],
+											[ 0.5, 0.205078 ],
+											[ 0.0, 0.205078 ],
+											[ 0.0, 0.232422 ],
+											[ 0.5, 0.232422 ],
+											[ 0.5, 0.205078 ],
+											[ 0.0, 0.205078 ],
+											[ 0.0, 0.232422 ],
+											[ 0.5, 0.232422 ],
+											[ 0.5, 0.205078 ],
+											[ 0.0, 0.205078 ],
+											[ 0.0, 0.232422 ],
+											[ 0.5, 0.232422 ],
+											[ 0.5, 0.205078 ],
+											[ 0.0, 0.205078 ],
+											[ 0.0, 0.232422 ],
+											[ 0.5, 0.232422 ],
+											[ 0.5, 0.205078 ],
+											[ 0.0, 0.205078 ],
+											[ 0.0, 0.232422 ],
+											[ 0.5, 0.232422 ],
+											[ 0.5, 0.205078 ],
+											[ 0.0, 0.205078 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/ironvale_kit/kit_casino_mer_glow.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 4, 5, 6, 7 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 8, 9, 10, 11 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 12, 13, 14, 15 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 16, 17, 18, 19 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 20, 21, 22, 23 ]
+								},
+							]
+						}
+					},
+				]
+			},
+		{ _class = "BodyGroupList" children = [ { _class = "BodyGroup" name = "far" children = [ { _class = "BodyGroupChoice" name = "nothing" meshes = [ ] }, { _class = "BodyGroupChoice" name = "dot" meshes = [ "gone", ] }, ] }, ] },
+{ _class = "LODGroupList" children = [ { _class = "LODGroup" switch_threshold = 0.0 meshes = [ "m0", ] }, { _class = "LODGroup" switch_threshold = 405.7 meshes = [ "gone", ] }, ] },
+]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}

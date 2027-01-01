@@ -1,0 +1,30 @@
+{
+  "guid": "70ffed9e-2eff-4207-9a0e-ae761ad8f1c9",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "60669F 4186B 23710",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "60669f4186b23710",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_trim_02#441393"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

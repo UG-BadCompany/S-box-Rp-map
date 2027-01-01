@@ -1,0 +1,30 @@
+{
+  "guid": "077d676d-2656-41a8-a342-4e41ce19e2d6",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "946Fe 3D 658De 3220",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "946fe3d658de3220",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_trim_weathered_blend_01#441407"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

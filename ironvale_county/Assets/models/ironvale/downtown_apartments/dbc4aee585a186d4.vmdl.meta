@@ -1,0 +1,30 @@
+{
+  "guid": "1818b4ad-55f2-4546-95a0-68ed0fa95fe3",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Dbc 4Aee 585A 186D 4",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "dbc4aee585a186d4",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.metal_painted_c#441002"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "guid": "701aac4f-2c93-414a-b47f-a56d262e84a1",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "3D 715585E 4Cb 8664",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "3d715585e4cb8664",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.constructionzonesign#442019"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

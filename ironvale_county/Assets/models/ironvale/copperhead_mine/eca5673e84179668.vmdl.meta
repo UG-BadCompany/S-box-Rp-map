@@ -1,0 +1,30 @@
+{
+  "guid": "4f93189d-42cd-41b8-a756-271737ea5ce7",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Eca 5673E 84179668",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "eca5673e84179668",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_gravel_sand_a#440960"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "guid": "27ccf958-6e86-486e-9670-e1babf9ec075",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "51092E 805920F 100",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "51092e805920f100",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.roof_metal_panels_copper_hs#441207",
+        "facepunch.floortilec#440991",
+        "facepunch.constructionzonesign#442019",
+        "facepunch.roof_tile_a#441012"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

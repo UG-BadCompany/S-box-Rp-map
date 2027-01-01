@@ -1,0 +1,30 @@
+{
+  "guid": "279f6aee-dbe6-45d4-9b24-88328435183e",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "852B 722D 371F 4F 16",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "852b722d371f4f16",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.decal_trim_dirt_b#440888"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

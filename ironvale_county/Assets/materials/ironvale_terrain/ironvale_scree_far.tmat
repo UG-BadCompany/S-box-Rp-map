@@ -1,0 +1,15 @@
+{
+  "AlbedoImage": "materials/ironvale_terrain/ironvale_scree_color.png",
+  "RoughnessImage": "materials/ironvale_terrain/ironvale_scree_rough.png",
+  "NormalImage": "materials/ironvale_terrain/ironvale_scree_normal.png",
+  "HeightImage": "materials/ironvale_terrain/ironvale_scree_height.png",
+  "AOImage": "materials/ironvale_terrain/ironvale_scree_ao.png",
+  "UVScale": 64,
+  "Metalness": 0,
+  "NoTiling": true,
+  "NormalStrength": 0.9,
+  "HeightBlendStrength": 1,
+  "Surface": "surfaces/ironvale/tw_gravel.surface",
+  "__references": [],
+  "__version": 0
+}

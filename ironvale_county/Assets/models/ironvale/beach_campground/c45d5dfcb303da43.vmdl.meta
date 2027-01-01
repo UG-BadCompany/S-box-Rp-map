@@ -1,0 +1,32 @@
+{
+  "guid": "ed65a663-0f24-4f86-b47b-4bff66c4470e",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "C 45D 5Dfcb 303Da 43",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "c45d5dfcb303da43",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.roof_tile_a#441012",
+        "facepunch.wooden_door_01a#442138",
+        "facepunch.wood_trim_weathered_blend_01#441407"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

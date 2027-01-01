@@ -6,9 +6,10 @@
   "AOImage": "materials/ironvale_terrain/ironvale_sand_ao.png",
   "UVScale": 5,
   "Metalness": 0,
+  "NoTiling": true,
   "NormalStrength": 0.6,
   "HeightBlendStrength": 1,
-  "Surface": "surfaces/sand.surface",
+  "Surface": "surfaces/ironvale/tw_sand.surface",
   "__references": [],
   "__version": 0
 }

@@ -1,0 +1,255 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "PhysicsShapeList"
+				children = 
+				[
+					{
+						_class = "PhysicsMeshFromRender"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[ { _class = "RenderPrimitiveMesh" name = "gone" physics_hint = "None" mesh = {
+vertices_stream_data = { num_values = 3 streams = [ { name = "position" type = "position_3d" values = [ [ 19.5851, -3.5435, 18.7007 ], [ 19.7851, -3.5435, 18.7007 ], [ 19.6851, -3.5435, 18.9007 ] ] }, ] }
+face_vertices_stream_data = { num_values = 3 streams = [ { name = "normal" type = "normal_3d" values = [ [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ], [ 0.0, -1.0, 0.0 ] ] }, { name = "texcoord" type = "texcoord_2d" values = [ [ 0.0, 0.0 ], [ 1.0, 0.0 ], [ 0.5, 1.0 ] ] }, ] }
+face_groups = [ "materials/generic/metal_painted_c.vmat" ]
+faces = [ { group_index = 0 vertices = [ 0, 1, 2 ] } ] }
+}, 
+					{
+						_class = "RenderPrimitiveMesh"
+						name = "m0"
+						physics_hint = "Mesh"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 8
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ -34.251953, -26.771484, 17.125854 ],
+											[ 73.62207, -26.771484, 17.125854 ],
+											[ 73.62207, -26.771484, 20.275513 ],
+											[ -34.251953, -26.771484, 20.275513 ],
+											[ -34.251953, 19.68457, 17.125854 ],
+											[ 73.62207, 19.68457, 17.125854 ],
+											[ -34.251953, 19.68457, 20.275513 ],
+											[ 73.62207, 19.68457, 20.275513 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 16
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ -1.0, 0.0, 0.0 ],
+											[ -1.0, 0.0, 0.0 ],
+											[ -1.0, 0.0, 0.0 ],
+											[ -1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ 4.315, -23.217499 ],
+											[ 5.685, -23.217499 ],
+											[ 5.685, -23.2575 ],
+											[ 4.315, -23.2575 ],
+											[ 4.315, 0.0 ],
+											[ 5.685, 0.0 ],
+											[ 5.685, 0.59 ],
+											[ 4.315, 0.59 ],
+											[ 0.0, -23.217499 ],
+											[ 0.59, -23.217499 ],
+											[ 0.59, -23.2575 ],
+											[ 0.0, -23.2575 ],
+											[ 0.59, -23.217499 ],
+											[ 0.0, -23.217499 ],
+											[ 0.0, -23.2575 ],
+											[ 0.59, -23.2575 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/generic/metal_painted_c.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 4, 5, 1, 0 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 4, 0, 3, 6 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 1, 5, 7, 2 ]
+								},
+							]
+						}
+					},
+					{
+						_class = "RenderPrimitiveMesh"
+						name = "m1"
+						physics_hint = "Mesh"
+						mesh = 
+						{
+							vertices_stream_data = 
+							{
+								num_values = 8
+								streams = 
+								[
+									{
+										name = "position"
+										type = "position_3d"
+										values = 
+										[
+											[ 753.149414, -26.771484, 17.125854 ],
+											[ 861.023438, -26.771484, 17.125854 ],
+											[ 861.023438, -26.771484, 20.275513 ],
+											[ 753.149414, -26.771484, 20.275513 ],
+											[ 753.149414, 19.68457, 17.125854 ],
+											[ 861.023438, 19.68457, 17.125854 ],
+											[ 753.149414, 19.68457, 20.275513 ],
+											[ 861.023438, 19.68457, 20.275513 ],
+										]
+									},
+								]
+							}
+							face_vertices_stream_data = 
+							{
+								num_values = 16
+								streams = 
+								[
+									{
+										name = "normal"
+										type = "normal_3d"
+										values = 
+										[
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, -1.0, 0.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ 0.0, 0.0, -1.0 ],
+											[ -1.0, 0.0, 0.0 ],
+											[ -1.0, 0.0, 0.0 ],
+											[ -1.0, 0.0, 0.0 ],
+											[ -1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+											[ 1.0, 0.0, 0.0 ],
+										]
+									},
+									{
+										name = "texcoord"
+										type = "texcoord_2d"
+										values = 
+										[
+											[ 4.315, -23.217499 ],
+											[ 5.685, -23.217499 ],
+											[ 5.685, -23.2575 ],
+											[ 4.315, -23.2575 ],
+											[ 4.315, 0.0 ],
+											[ 5.685, 0.0 ],
+											[ 5.685, 0.59 ],
+											[ 4.315, 0.59 ],
+											[ 0.0, -23.217499 ],
+											[ 0.59, -23.217499 ],
+											[ 0.59, -23.2575 ],
+											[ 0.0, -23.2575 ],
+											[ 0.59, -23.217499 ],
+											[ 0.0, -23.217499 ],
+											[ 0.0, -23.2575 ],
+											[ 0.59, -23.2575 ],
+										]
+									},
+								]
+							}
+							face_groups = 
+							[
+								"materials/generic/metal_painted_c.vmat",
+								"materials/dev/reflectivity_30.vmat",
+							]
+							faces = 
+							[
+								{
+									group_index = 0
+									vertices = [ 0, 1, 2, 3 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 4, 5, 1, 0 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 4, 0, 3, 6 ]
+								},
+								{
+									group_index = 0
+									vertices = [ 1, 5, 7, 2 ]
+								},
+							]
+						}
+					},
+				]
+			},
+		{ _class = "BodyGroupList" children = [ { _class = "BodyGroup" name = "far" children = [ { _class = "BodyGroupChoice" name = "nothing" meshes = [ ] }, { _class = "BodyGroupChoice" name = "dot" meshes = [ "gone", ] }, ] }, ] },
+{ _class = "LODGroupList" children = [ { _class = "LODGroup" switch_threshold = 0.0 meshes = [ "m0", "m1", ] }, { _class = "LODGroup" switch_threshold = 351.1 meshes = [ "gone", ] }, ] },
+]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		animation_graph_name = resource:""
+		skeleton_name = resource:""
+		base_model_name = ""
+	}
+}

@@ -1,6 +1,0 @@
-﻿const string MS="materials/sbox/";
-var ids = new[]{ "wall_brick_d","wall_brick_e","wall_brick_c","wall_brick_new","wallbrickb3","wall_brick_paint_02",MS+"wall/block_a.vmat",MS+"wall/block_b.vmat",MS+"wall/block_c.vmat",MS+"wall/concrete_rough_a.vmat",MS+"wall/concrete_painted_a.vmat",MS+"wall/concrete_painted_b.vmat",MS+"wall/concrete_painted_c.vmat","concrete_pol_01","concrete_trim_02_painted","concrete_aggregate","floor_concrete_a","wall_gravel_slab_a","stonebricktile","stone_brick_tile_01","floor_tile_02",MS+"floor/tile_a.vmat",MS+"floor/tile_b.vmat",MS+"floor/tile_c.vmat","floortilec",MS+"wall/tile_a.vmat",MS+"wall/plaster_b.vmat",MS+"wall/plaster_c.vmat","conc_pol_pnt_01","concreterough","floor_painted_asphalt","wired_glass_a" };
-await Mats( ids ); var root = Root( "Downtown Police" ); int i = 0;
-foreach ( var id in ids ) { float y = -60 + (i % 8) * 3.6f, z = 43.3f + (i / 8) * 3.5f; Quad( id, new(-370,y,z), new(-370,y+3.4f,z), new(-370,y+3.4f,z+3.3f), new(-370,y,z+3.3f) ); i++; }
-Flush( "m", root );
-var t = typeof( Sandbox.Mapping.Door ); return t.GetProperties().Select( p => p.Name + ":" + p.PropertyType.FullName + (p.PropertyType.IsEnum ? "=" + string.Join( ",", Enum.GetNames( p.PropertyType ) ) : "") ).ToArray();

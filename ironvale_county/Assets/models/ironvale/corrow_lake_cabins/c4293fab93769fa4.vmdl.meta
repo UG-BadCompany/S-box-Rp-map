@@ -1,0 +1,30 @@
+{
+  "guid": "a921beef-b0cd-43cb-aa25-05ac613bb9c1",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "C 4293Fab 93769Fa 4",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "c4293fab93769fa4",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floortilec#440991"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

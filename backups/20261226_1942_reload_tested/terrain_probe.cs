@@ -1,1 +1,0 @@
-var a = Editor.AssetSystem.FindByPath( "terrain/ironvale.terrain" ); return new { a.AbsolutePath, exists = System.IO.File.Exists( a.AbsolutePath ), assets = Project.Current.GetAssetsPath() };

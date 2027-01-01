@@ -1,4 +1,5 @@
 {
+  "guid": "2aeb60f0-c4f5-42c1-a555-edd03f36ad35",
   "publish": {
     "Enabled": false,
     "ProjectConfig": {
@@ -13,7 +14,7 @@
       "PublishUsedAssetsOnly": false,
       "PackageReferences": null,
       "EditorReferences": [
-        "facepunch.onewaysign#442030"
+        "facepunch.constructionzonesign#442019"
       ],
       "Mounts": null,
       "IsStandaloneOnly": false,
@@ -25,6 +26,5 @@
       }
     },
     "HammerAutoPackageReferences": null
-  },
-  "guid": "2aeb60f0-c4f5-42c1-a555-edd03f36ad35"
+  }
 }

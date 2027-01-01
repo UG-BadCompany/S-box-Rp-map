@@ -1,0 +1,30 @@
+{
+  "guid": "3a204aa7-804e-46be-8091-1c1d099a4a7a",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "4Dab 9F 12C 2505Fa 3",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "4dab9f12c2505fa3",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.floor_painted_asphalt#440973"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

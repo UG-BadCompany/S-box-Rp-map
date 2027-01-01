@@ -1,0 +1,30 @@
+{
+  "guid": "7cb5f1bc-7460-48d5-87f3-23cbc3038293",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "66Bee 711C 76F 69F 1",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "66bee711c76f69f1",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.plasterbark#441255"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

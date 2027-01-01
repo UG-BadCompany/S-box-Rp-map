@@ -1,3 +1,0 @@
-var f = System.IO.Directory.GetFiles( System.IO.Path.Combine( Environment.CurrentDirectory, "logs" ), "sbox.log" ).FirstOrDefault(); string tail = null;
-if ( f != null ) { using var fs = new System.IO.FileStream( f, System.IO.FileMode.Open, System.IO.FileAccess.Read, System.IO.FileShare.ReadWrite ); using var r = new System.IO.StreamReader( fs ); var all = r.ReadToEnd().Split( '\n' ); tail = string.Join( "\n", all.Where( l => !l.Contains( "Borealis" ) ).TakeLast( 40 ).Select( l => l.Length > 260 ? l[..260] : l ) ); }
-return new { Networking.IsClient, Networking.IsActive, Networking.IsConnecting, scenes = Game.ActiveScene?.Children.Select( c => c.Name + " " + c.Flags ).ToArray(), tail };

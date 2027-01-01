@@ -1,0 +1,30 @@
+{
+  "guid": "e6332304-eee0-4805-95d2-3fbc10ab160c",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "9348082322Cbd 334",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "9348082322cbd334",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.roof_bitumen_panels#441265"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

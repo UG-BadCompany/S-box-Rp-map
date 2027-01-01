@@ -1,0 +1,30 @@
+{
+  "guid": "ff84fe42-29af-43b7-b690-b8ceae4a3cf4",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "0E 5B 2Dcd 2Dfcca 64",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "0e5b2dcd2dfcca64",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.roof_metal_panels_copper_hs#441207"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

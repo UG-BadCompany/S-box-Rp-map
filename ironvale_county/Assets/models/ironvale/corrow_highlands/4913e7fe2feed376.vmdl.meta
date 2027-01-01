@@ -1,3 +1,30 @@
 {
-  "guid": "2ec05094-1d44-443f-ae8b-1e0a19a514f9"
+  "guid": "2ec05094-1d44-443f-ae8b-1e0a19a514f9",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "4913E 7Fe 2Feed 376",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "4913e7fe2feed376",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.woodenflooringc#441439"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

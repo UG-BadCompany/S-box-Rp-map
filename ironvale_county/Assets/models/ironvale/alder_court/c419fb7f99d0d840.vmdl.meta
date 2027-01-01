@@ -1,0 +1,30 @@
+{
+  "guid": "fb7a4a6a-c48a-4f27-b440-599de11dfa4e",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "C 419Fb 7F 99D 0D 840",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "c419fb7f99d0d840",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.roof_tile_a#441012"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

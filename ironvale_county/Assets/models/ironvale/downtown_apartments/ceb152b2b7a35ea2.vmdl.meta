@@ -1,0 +1,37 @@
+{
+  "guid": "12668d08-b972-4644-b0c6-9224776b2dde",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Ceb 152B 2B 7A 35Ea 2",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "ceb152b2b7a35ea2",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.pavement_tile_01#441241",
+        "facepunch.floor_asphalt_b#440941",
+        "facepunch.wall_brick_d#441045",
+        "facepunch.floor_dirt_a#440953",
+        "facepunch.woodenflooringa#441433",
+        "facepunch.floortilec#440991",
+        "facepunch.woodfloorherringbonea#441431",
+        "facepunch.woodenflooringc#441439"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

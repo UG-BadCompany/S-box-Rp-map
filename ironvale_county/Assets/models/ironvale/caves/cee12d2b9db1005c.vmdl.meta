@@ -1,0 +1,30 @@
+{
+  "guid": "111a5f91-2336-47db-8314-90bba915952d",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Cee 12D 2B 9Db 1005C",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "cee12d2b9db1005c",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.wood_a#441100"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": ""
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}
